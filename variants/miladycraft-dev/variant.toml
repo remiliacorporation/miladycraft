@@ -21,4 +21,6 @@ remove = [
 override = [
     # DEV restores the registry and random-source checks so faults show at start.
     "config/structureessentials.json",
+    # DEV trials System Milady 0.1.0-alpha.16 Ballroom upgrades before SMP promotion.
+    "mods/system-milady.pw.toml",
 ]
