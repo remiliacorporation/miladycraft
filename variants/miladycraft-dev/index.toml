@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/snowrealmagic-common.yaml"
+hash = "28fb4b1cf84c6740cc4796e6c66b1cefb23ce1735da9e6917b32ac8d1d8a28b8"
+
+[[files]]
+file = "config/snowundertrees-common.toml"
+hash = "8a2db18b99d3836c906911f2a0507f65c3a73fe27822ae46b49d3dd027b6e45d"
+
+[[files]]
 file = "config/structureessentials.json"
 hash = "6e676d82bde12f7e98a7fdc57adaa5ea8079d4656d7082cfe74442b387169ad4"
 
@@ -10,20 +18,90 @@ hash = "ffa80ab737db677474192e7f09f6b1daff0276e2e15c375b332feb3015376580"
 metafile = true
 
 [[files]]
+file = "mods/better-snowy-leaves.pw.toml"
+hash = "1361094e980215d91bafee38975c39b16ff819df36575ae0676b600f38678d6f"
+metafile = true
+
+[[files]]
+file = "mods/macaws-holidays.pw.toml"
+hash = "8acade436959fe60ecc938e9474eaf07935ac842f86137f5e37c39a50c193cad"
+metafile = true
+
+[[files]]
+file = "mods/mannequins.pw.toml"
+hash = "5a3e6b325dc1e6f91b067e68d0cf257ac997cf257eaaa9bfe58860d2b7a2591a"
+metafile = true
+
+[[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "cb3ebe36bcc85d96403c9d69351dd35a51a4fb60fbf38209b5013454387b96bf"
+hash = "822317c5eefb3d992ce67979c75efda71ef2052dfc750558b5094107cc6432c5"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "cf82f01dde2d579ea32fa05b2a59cb83dedfe9c12eba83a11db82d285451ff33"
+hash = "b4800a8c57ea97e8e479c329eb8d0b72209dcf67d7f79a7e8ceee17464a87d94"
+metafile = true
+
+[[files]]
+file = "mods/minevegas-casino.pw.toml"
+hash = "c490c91b6b50e2cd4c3bf7496c515e37a5e56eb746bdca36bb862665bed863e3"
+metafile = true
+
+[[files]]
+file = "mods/moonedit.pw.toml"
+hash = "48ce1b69b4b4f83de452fe29690a645f40377fd5dfe24a2a70dc7d43d081eb87"
+metafile = true
+
+[[files]]
+file = "mods/seasonal-decorations.pw.toml"
+hash = "d7f3948b9a4c964d689d964059e19409e1dcaab05a60c629d60c5e90d5644a7b"
+metafile = true
+
+[[files]]
+file = "mods/seasons-greetings.pw.toml"
+hash = "a6d64aff67216764e24107d0daaed4a094abc9ff2f6d5da60bcdc3cd958846b9"
+metafile = true
+
+[[files]]
+file = "mods/snow-real-magic.pw.toml"
+hash = "d94cd6666a307178d81546a3cdf5f165d52bd4b1801ba5a232b50d17aa37c698"
+metafile = true
+
+[[files]]
+file = "mods/snowy-spirit.pw.toml"
+hash = "ae7042e597d3a09c9414c48601d341e31a0d13ce46d2a7396c6931e1d6088ae1"
+metafile = true
+
+[[files]]
+file = "mods/sweaters.pw.toml"
+hash = "5fa2b40df410fde38fde4ac8ce4f5fd77ef3dd0a06b433b385f1a78e4d8473f3"
 metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "e2bc5a89b501729e7c912c96c06294ff3932c41da1f753bbbaf8ff23c5e3edd9"
+hash = "302dc6f00d559da1046430b49581aa9250641dca73869e0bbba0f371dde6d511"
+metafile = true
+
+[[files]]
+file = "mods/system-milady.pw.toml"
+hash = "138c34ffe69f2699d66cf0d278b98e61ef747ae9996c22da243e31f02e4c29d3"
+metafile = true
+
+[[files]]
+file = "mods/windswept-integration.pw.toml"
+hash = "dea89ff3d2e8aa1e2d6a0c4e2a4d8acc4fa54644e65e8bdff5ab6b7b4048d48f"
+metafile = true
+
+[[files]]
+file = "mods/windsweptmod.pw.toml"
+hash = "1c82d41a1abc2eb5ae0ae74004c0f1af49bcd0a8c73ddf9080d170db142f364e"
+metafile = true
+
+[[files]]
+file = "mods/winterly.pw.toml"
+hash = "34c79089355f9961e53fd7db06f106f03a077ec62605b0d61d0e686ab4c6e289"
 metafile = true
 
 [[files]]
 file = "variant.toml"
-hash = "0e97f2176ae19d359864a9f650a59b08dbd243db4bb760b919887acc5d4c909b"
+hash = "04c76bede3ec9321984e02183498fb5014d1b91977f077b1dfb2964e51bf6955"

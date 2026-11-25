@@ -23,4 +23,6 @@ override = [
     "config/structureessentials.json",
     # DEV trials System Milady 0.1.0-alpha.16 Ballroom upgrades before SMP promotion.
     "mods/system-milady.pw.toml",
+    # DEV trials moonedit 0.1.0-alpha.8 modded block-state and BE transform fidelity.
+    "mods/moonedit.pw.toml",
 ]
