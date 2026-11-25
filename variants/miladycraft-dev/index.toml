@@ -6,7 +6,7 @@ hash = "28fb4b1cf84c6740cc4796e6c66b1cefb23ce1735da9e6917b32ac8d1d8a28b8"
 
 [[files]]
 file = "config/snowundertrees-common.toml"
-hash = "8a2db18b99d3836c906911f2a0507f65c3a73fe27822ae46b49d3dd027b6e45d"
+hash = "31babd40a473f0894c591d4d5a45a8115de9914dd9a45a899370789aa2027179"
 
 [[files]]
 file = "config/structureessentials.json"

@@ -1,4 +1,3 @@
-# Miladycraft DEV: disable natural snow placement under trees so snow is curated by hand.
 #Set this to false to disable snow under trees when first generating chunks.
 enable_biome_feature = false
 #Set this to false to disable snow under trees when it's snowing.
