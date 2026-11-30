@@ -46,7 +46,7 @@ hash = "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a"
 
 [[files]]
 file = "config/default_files/options.txt"
-hash = "63a3ad659a215020d4c077a3392752771f424a02c6405a38b415877ce1050581"
+hash = "7ec78e9a67520f0e52d4150e25fbd2a80caf269f10a504dfbbb350805bde9d26"
 
 [[files]]
 file = "config/desiredservers/desiredservers.json"
@@ -2305,7 +2305,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "options.txt"
-hash = "c0457e5a4ee36498cfdfd5c2da725d8dfec975643540eb599a8f72d2892fac61"
+hash = "bc7c062f2b6b23ea8581152fd98ae15e63a41ed7c9934d16291360f8c4a955a1"
 preserve = true
 
 [[files]]
