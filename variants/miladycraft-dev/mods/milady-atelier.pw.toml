@@ -1,0 +1,8 @@
+name = "Milady Atelier"
+filename = "milady_atelier-neoforge-1.21.1-0.1.0-alpha.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/virtualonno/miladycraft/releases/download/milady-atelier-0.1.0-alpha.1/milady_atelier-neoforge-1.21.1-0.1.0-alpha.1.jar"
+hash-format = "sha512"
+hash = "4aee74b5e3fa0affede0fd0a012e2f16c95504aa9d31f0704a6def1a24f97b90a60f9d34c5472411e4315d52bea7e484dc49e0d63c878729c6f1f29dae9e4a3c"
