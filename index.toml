@@ -1071,6 +1071,11 @@ hash = "c8dc552aab96bc9ab2fcaa0ae5a240f47ae828c934f8eeb5269cfe642ff8ceb5"
 metafile = true
 
 [[files]]
+file = "mods/fairy-lights-neo.pw.toml"
+hash = "69bcfb7632023e18e48adae5cff3772cb20f9eff4a340bae29bfc062c750845a"
+metafile = true
+
+[[files]]
 file = "mods/falling-leaves-forge.pw.toml"
 hash = "f5b029566157fcc63dafcaef401b67821269547cb6fc014e4c0e7394796ea94f"
 metafile = true
@@ -1531,13 +1536,18 @@ hash = "490c62f126037c9258c345e3f2a1c523f004179c7026072d9301391f9c5ecf75"
 metafile = true
 
 [[files]]
+file = "mods/milady-dance.pw.toml"
+hash = "f06250897949dc1dfc729db9e664c7172bd2e184196a11cff398df2cd4cf0088"
+metafile = true
+
+[[files]]
 file = "mods/milady-on-air.pw.toml"
 hash = "822317c5eefb3d992ce67979c75efda71ef2052dfc750558b5094107cc6432c5"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "b4800a8c57ea97e8e479c329eb8d0b72209dcf67d7f79a7e8ceee17464a87d94"
+hash = "cf7fd8b741b9a7a0bb7c70edd7662e689f8ace2e787ddac32a042cc95d66c5c0"
 metafile = true
 
 [[files]]
@@ -1633,6 +1643,11 @@ metafile = true
 [[files]]
 file = "mods/netherportalfix.pw.toml"
 hash = "78cf82fda4c8a7ea9556cf4481b43f38762151bcac0a09fd412f82d5f0883cc7"
+metafile = true
+
+[[files]]
+file = "mods/netspi-lights.pw.toml"
+hash = "8d4ddc412fc58f203d5c098299659e3cb35bfe432338b83a268957736e997dc3"
 metafile = true
 
 [[files]]
