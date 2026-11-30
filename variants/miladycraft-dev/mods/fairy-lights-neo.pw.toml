@@ -1,0 +1,8 @@
+name = "Fairy Lights Neo"
+filename = "fairylights_neo-neoforge-1.21.1-0.1.0-alpha.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/virtualonno/miladycraft/releases/download/fairy-lights-neo-0.1.0-alpha.1/fairylights_neo-neoforge-1.21.1-0.1.0-alpha.1.jar"
+hash-format = "sha512"
+hash = "309d199dfa5baba2a04cbf30b43d45b319f9923b8b236b9d591b3c22b1983c5eeaf51c33ab0f5a932580604276c8f26bf79203145e2c9219a004cad367548599"
