@@ -1536,6 +1536,11 @@ hash = "490c62f126037c9258c345e3f2a1c523f004179c7026072d9301391f9c5ecf75"
 metafile = true
 
 [[files]]
+file = "mods/milady-atelier.pw.toml"
+hash = "7fcf59d8f4c9b7ecd0673d4f2b997e715c062e67c7c1d2872f2c0bd2bce66083"
+metafile = true
+
+[[files]]
 file = "mods/milady-dance.pw.toml"
 hash = "f06250897949dc1dfc729db9e664c7172bd2e184196a11cff398df2cd4cf0088"
 metafile = true
