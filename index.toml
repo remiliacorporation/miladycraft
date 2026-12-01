@@ -1072,7 +1072,7 @@ metafile = true
 
 [[files]]
 file = "mods/fairy-lights-neo.pw.toml"
-hash = "69bcfb7632023e18e48adae5cff3772cb20f9eff4a340bae29bfc062c750845a"
+hash = "0034c32c8fa74b1c04234c6622c3f2828dfe7dd8fa14072215b442b4ee8a4bbe"
 metafile = true
 
 [[files]]
@@ -1652,7 +1652,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-lights.pw.toml"
-hash = "8d4ddc412fc58f203d5c098299659e3cb35bfe432338b83a268957736e997dc3"
+hash = "94f0823f7f1087bd80243cb2e54534281394a8f97a576bb7657cc16b036e914b"
 metafile = true
 
 [[files]]
