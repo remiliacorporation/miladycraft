@@ -166,7 +166,7 @@ hash = "6e676d82bde12f7e98a7fdc57adaa5ea8079d4656d7082cfe74442b387169ad4"
 
 [[files]]
 file = "config/system_milady-startup.toml"
-hash = "6ddea29dd6de184de037840c76f3751019e50c1afb6b8919c38fe4c74d59f607"
+hash = "9cd45d02dff1f432da0886f52b1320c56af77adcad2ae2df2867885ec0dd5e57"
 
 [[files]]
 file = "config/system_milady/bindings/transporter-route-probes.bindings"
