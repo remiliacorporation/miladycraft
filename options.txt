@@ -372,7 +372,6 @@ modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
 key_key.milady_dance.open_picker:key.keyboard.x
-key_key.milady_dance.join_emote:key.keyboard.period
 key_key.miladyvoice.cycle_mode:key.keyboard.f10
 key_key.miladyvoice.deafen:key.keyboard.f8
 key_key.miladyvoice.mute:key.keyboard.apostrophe

@@ -46,7 +46,7 @@ hash = "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a"
 
 [[files]]
 file = "config/default_files/options.txt"
-hash = "e0c15e99d02cc6e5ebc6739a7b657e8aa9de53af020bb1671d46917c98b76b6f"
+hash = "6bad9a872e73cf92c95fa95333efc4e59abc6458d840cad4edd6279c0a11dcc7"
 
 [[files]]
 file = "config/desiredservers/desiredservers.json"
@@ -1542,7 +1542,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "ff6769a7cf40066b6a46b32088adf57baabf78cf9f03356cd68e1b49ff9c5c4b"
+hash = "b5efaa502ec65b8175fbef22ea68cb311b48874082d21f2c3ec162f20476dd19"
 metafile = true
 
 [[files]]
@@ -2310,7 +2310,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "options.txt"
-hash = "8a85bd53d9bcc83dfe3e0c95db7d275be7736cacc987524a25751b1f42e9d640"
+hash = "f37b4aecd453dc5d7e04ac3b52e6309837b409f41e637ff4f4f8e8b37127b4c1"
 preserve = true
 
 [[files]]
