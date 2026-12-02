@@ -1,8 +1,8 @@
 name = "Milady Dance"
-filename = "milady_dance-neoforge-1.21.1-0.1.0-alpha.10.jar"
+filename = "milady_dance-neoforge-1.21.1-0.1.0-alpha.11.jar"
 side = "both"
 
 [download]
-url = "https://github.com/virtualonno/miladycraft/releases/download/milady-dance-0.1.0-alpha.10/milady_dance-neoforge-1.21.1-0.1.0-alpha.10.jar"
+url = "https://github.com/virtualonno/miladycraft/releases/download/milady-dance-0.1.0-alpha.11/milady_dance-neoforge-1.21.1-0.1.0-alpha.11.jar"
 hash-format = "sha512"
-hash = "13d2d14363016ac7db1b902e18b1ba2941f3d32f133ab1bfeaeb7a007c5c7578987b584acbf3f6a4a4b9d7554e6e68669d6826fcd60683165c38e1f7e96cf29f"
+hash = "08b27cce82878e023f83a54b2e77154ac81d1571c8edc4069eecb1804f0a2a2885c5990742a586c3bce93dc62949020954ff7e03cf5f586fd83507ad1cdbfd8e"
