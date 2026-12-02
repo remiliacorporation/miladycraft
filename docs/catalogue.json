@@ -24532,7 +24532,7 @@
       "config/clienttweaks-common.toml": "b1f146dbb9a17a47d1be154c5c26cf6c2396cba5f97790a8f557d300d92210e7",
       "config/cupboard.json": "82507d9ec4ac684154ecfc10792b6c9fca4e71f185116ef0a4b3bcee47683b14",
       "config/default_files/customfov.txt": "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a",
-      "config/default_files/options.txt": "2d1ecd0d9812f258a8475fb2a5a024e0ba7af33ccc914681262fb2c27b6bd7ec",
+      "config/default_files/options.txt": "6bad9a872e73cf92c95fa95333efc4e59abc6458d840cad4edd6279c0a11dcc7",
       "config/desiredservers/desiredservers.json": "3b6f73445eaaed1c6f7709a532658c9fd7acd7566d3737186857f7fe5ceccdb4",
       "config/dokimobs-common.toml": "920191d903b1263555833cd5ccb25a202cbee7d0ddafa84e2bd26ca09bb2a0cf",
       "config/effecttimerplus.json": "611e26624a5623643476375c8be77c71aac47c55900e646fd1043a2232a61ba7",
@@ -24560,7 +24560,7 @@
       "config/simple-rpc/simple-rpc.toml": "94c78ed9d21698d153a64fcd004e9b082c3564158b5e884461e13535fff3b5b4",
       "config/simplebackups-common.toml": "b6af8c0adf33584f0e19ec926178ee5d51053ae2014f715716baf9194f6b5bb6",
       "config/structureessentials.json": "11866e37fdcd966127a9e6b8f4759d7a0be7cbb49e67cc9e581ca9c7c8f32880",
-      "config/system_milady-startup.toml": "6ddea29dd6de184de037840c76f3751019e50c1afb6b8919c38fe4c74d59f607",
+      "config/system_milady-startup.toml": "9cd45d02dff1f432da0886f52b1320c56af77adcad2ae2df2867885ec0dd5e57",
       "config/system_milady/bindings/transporter-route-probes.bindings": "48986e4856ad2115f1bb1231e705a739d7b8028b709bb3890f7667548cc5c886",
       "config/system_milady/launch.properties": "993c1e7888c4a543cce4843a9b76006eadd7c5fb66bab165e5387ae977d38b15",
       "config/touhou_little_maid-common.toml": "66784542373a749b4207078906208d3887b59f4dcfac0342757ca72889a5d6db",
@@ -24986,13 +24986,13 @@
       "mods/zume.pw.toml": "145943325d3b47d7fb916835d8530645e3f5806c72f68f9d75183493b2c68425",
       "moonlight-global-datapacks/miladycraft-hidden-mod-data/pack.mcmeta": "adf0212b75213199ebbda4b9ca0dcd8b8dd730d2ae57a9e4a0f5620b62d81c2e",
       "observable_announce": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "options.txt": "2fd4ce0ae7afdd6ff64d35ac4ff2e8ce44b121bba8fb48888c06a9c3ac8ab972",
+      "options.txt": "f37b4aecd453dc5d7e04ac3b52e6309837b409f41e637ff4f4f8e8b37127b4c1",
       "packwiz-installer-bootstrap.jar": "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c",
       "packwiz-installer.jar": "c9f646908d340d84773948a9a7d98bc1dae250d35e1016dc6e2b8459760b5598",
       "resourcepacks/when-dungeons-arise-loot-tweaks.pw.toml": "69224f25c19c3fce9c58323d98df97e7c12f47448ea35ff27bd802cd3cf7e249",
       "shaderpacks/complementary-reimagined.pw.toml": "fe2fb19ba4d0fec45626237b701d857ac3c7c961efd5b4b7ccfff6cd512872f8"
     },
-    "pack_sha256": "e9c33b468a5363edc4f01c807b72d68c47c6272bb7ffa8841f639b005936e819"
+    "pack_sha256": "5db85582a2303c6fc2c077c0f229eaa035f3a2908a3419aeb1997f45b4892071"
   },
   "pack": {
     "name": "Miladycraft",

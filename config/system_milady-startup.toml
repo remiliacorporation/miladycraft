@@ -180,8 +180,8 @@
 [policy]
 	#What another entity's push on a player sends to its viewers. broadcast: vanilla, motion and position
 	#at once. local: the push stays server-side and viewers follow the player's usual two-tick position
-	#updates; in a dense crowd this removed a third of outbound bytes.
-	#Allowed Values: BROADCAST, LOCAL
+	#updates. none: skip O(N^2) player-push entity collision scans (used by the ballroom event profile).
+	#Allowed Values: BROADCAST, LOCAL, NONE
 	playerPushMotion = "BROADCAST"
 	#Seconds a client may go without answering a keep-alive before disconnect while heartbeats still fire every 15s.
 	# Default: 15
@@ -191,3 +191,16 @@
 	# Default: 0
 	# Range: 0 ~ 10000
 	crowdSoundCap = 0
+	#Stagger interval in ticks for non-core third-party mod PlayerTickEvent/EntityTickEvent listeners
+	#on players (1 = vanilla 20 Hz; ballroom profile uses 8 = 2.5 Hz while keeping core, voice, on-air,
+	#and dance mods at full 20 Hz).
+	# Default: 1
+	# Range: 1 ~ 20
+	playerTickPacing = 1
+	#Named server operating profile applied at startup ("default" or "ballroom"). Switch live at any
+	#time with /sysmil profile ballroom (500p event tuning: crowdSoundCap=0 unlimited, playerPushMotion=none,
+	#playerTickPacing=8, viewDistance<=6, simulationDistance<=4) or /sysmil profile default.
+	profile = "default"
+	#Permanent default datapack function governance rules applied on server start whenever a world's
+	#<world>/systemmilady/governance.json does not explicitly override that pattern.
+	defaultFunctionRules = ["incendium:* = when-dimension-occupied minecraft:the_nether"]

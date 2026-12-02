@@ -4,6 +4,15 @@
 
 Release records preserve exact pack inputs. Recording a release does not assert that it has been deployed or published. Earlier unrecorded updates have not been reconstructed.
 
+## Unreleased
+
+### Configuration and other pack files
+
+- Changed: config/default\_files/options.txt.
+- Changed: config/system\_milady-startup.toml.
+- Changed: options.txt.
+
+
 ## 1.6.0-alpha-2026-11-24-1 · 2026-11-24
 
 Pack 1.6.0-alpha · [Recorded mod catalogue](modlist/1.6.0-alpha-2026-11-24-1.md) · [Snapshot](../changelogs/snapshots/1.6.0-alpha-2026-11-24-1.json)
