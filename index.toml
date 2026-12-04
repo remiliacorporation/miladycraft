@@ -1030,7 +1030,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "c7be09f9afd6cf38e1a38ef6e0fc2fbfd9aa7d1fe723292265b9904b9b38ca88"
+hash = "23bea8147b4eda62c4bc3d8946597bcdc2a9ce559434a6d0cf84580c98f93ae6"
 metafile = true
 
 [[files]]
@@ -1040,12 +1040,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "51d7361280d59572f1faa76220e86a74f88bee1b816c9cd9aef3f45ca5499a9e"
+hash = "ac420656255bbd15cd7c7a9d0d774ff0ff233333abce1e8ca53faa55a1561781"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "1056c928567e599a56c4c92d8f62c05252b8948c3e23b459c399a004488964b7"
+hash = "d04d4c7f409e3b6b185a416fd4d0eaec4fca483105d989f48c90ff1b8b041095"
 metafile = true
 
 [[files]]
