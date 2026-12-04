@@ -26,7 +26,7 @@ hash = "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a"
 
 [[files]]
 file = "config/default_files/options.txt"
-hash = "6bad9a872e73cf92c95fa95333efc4e59abc6458d840cad4edd6279c0a11dcc7"
+hash = "52ecf360000edad2d204da9270000b425dd381296eed1756c8097e2eb54cb3e8"
 
 [[files]]
 file = "config/desiredservers/desiredservers.json"
@@ -389,11 +389,6 @@ hash = "682fd4aef38fca5a2dee7cb858d6f64f81637b25f3f251e70a2b04b1a70aea5c"
 metafile = true
 
 [[files]]
-file = "mods/atlasviewer.pw.toml"
-hash = "52b346f578db2574d763a80498ff3009b271d4507a670a33c216e575eab4a6e8"
-metafile = true
-
-[[files]]
 file = "mods/attributefix.pw.toml"
 hash = "a445471ac6843bcf9fb76eabb4357de0357dfa7782be536a7827a26764fe45c1"
 metafile = true
@@ -696,11 +691,6 @@ metafile = true
 [[files]]
 file = "mods/embeddium.pw.toml"
 hash = "f3ae4c6cea3288a0c0d1c6f5c1a18992f45c38559908e84c774c9f49ad91b74e"
-metafile = true
-
-[[files]]
-file = "mods/emotecraft-forge.pw.toml"
-hash = "41da9deeec5e9e6f3369f890a9f459d3dae3edf59c7072cb7c5dd26b953bf7d7"
 metafile = true
 
 [[files]]
@@ -1040,7 +1030,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "6ab4363a892975a1e656eafd7a2f654691b9e40b605136613fb7f5220dec9b09"
+hash = "0244ccb0e1a3f832467057d2b43309fb7ce13fed442c0ddfa1412cc6c088c6d7"
 metafile = true
 
 [[files]]
@@ -1050,12 +1040,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "6bb36ad572e69be24b5220f93b4757670e92e77bf438249f513e4b619d3da8bd"
+hash = "51d7361280d59572f1faa76220e86a74f88bee1b816c9cd9aef3f45ca5499a9e"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "bd8bab82c123554c7d2c8eb017bf8b9f7ec7d805c4f94a9fee23da5a3119eb45"
+hash = "1056c928567e599a56c4c92d8f62c05252b8948c3e23b459c399a004488964b7"
 metafile = true
 
 [[files]]
@@ -1344,11 +1334,6 @@ hash = "8cd22120886f2d33a664b8856c3e7265ef8846e9fb5a82d76e359b44412f56b5"
 metafile = true
 
 [[files]]
-file = "mods/simple-music-control.pw.toml"
-hash = "b6a3a48500f124713b521313c57898d36ea156d9b4d41a43ca0a21ad35c1a47a"
-metafile = true
-
-[[files]]
 file = "mods/simple-snowy-fix-forge-fabric.pw.toml"
 hash = "a77a5c811e89f70077c8a2fb72f6c77bebe018a3713d90266a4454fac4d1a8c4"
 metafile = true
@@ -1553,7 +1538,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "options.txt"
-hash = "f37b4aecd453dc5d7e04ac3b52e6309837b409f41e637ff4f4f8e8b37127b4c1"
+hash = "52ecf360000edad2d204da9270000b425dd381296eed1756c8097e2eb54cb3e8"
 preserve = true
 
 [[files]]
