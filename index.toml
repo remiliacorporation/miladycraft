@@ -744,11 +744,6 @@ hash = "c21fdfb4055a25a2658c58995e0088f973b570c0c0b60e3bb8bf8291fa2a8e64"
 metafile = true
 
 [[files]]
-file = "mods/extreme-sound-muffler.pw.toml"
-hash = "c8dc552aab96bc9ab2fcaa0ae5a240f47ae828c934f8eeb5269cfe642ff8ceb5"
-metafile = true
-
-[[files]]
 file = "mods/fairy-lights-neo.pw.toml"
 hash = "19725bbdaa06cf3dd435cc6004abe1f94d930c8a19ee5aa588f6bf4cee1326b6"
 metafile = true
@@ -1055,12 +1050,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "a94c6d5831c260631baaeb7a6654b710b2c02a81631bec2b6cd197d4441e7dd8"
+hash = "a4d04d6c9ad69f75cf8bc6627cf361c0174df72d1d3d2932fcd2127ea4872712"
 metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "7ba02b19a9066bc122b3902cbc3333c9d3b91414e262725a33d55849a32c54f2"
+hash = "b8201c8cdd2450c64fa70c1c2a29fb1e3697b7723ae5eb918aca44117b8c6d46"
 metafile = true
 
 [[files]]
@@ -1075,7 +1070,7 @@ metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "8abda3a7dceab9c0ffa942e6fb4357687803d360ee5e82f7ebb514aab0231c8c"
+hash = "bdb57999f913d467bf0492abeecd3d8e624051969fb503fc97cbc7a9c36741d6"
 metafile = true
 
 [[files]]
