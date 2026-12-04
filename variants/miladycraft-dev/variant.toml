@@ -1,28 +1,199 @@
-# Miladycraft Dev: the pack of the DEV server, the whitelisted flatgrass
-# server for building and for trying mods on production hosting before they
-# reach the SMP. It is this repository's pack plus the files in this
-# directory, minus `remove`. `smoothstone pack derive --variant
-# miladycraft-dev` regenerates the `miladycraft-dev` branch from the committed
-# base; never edit that branch by hand.
+# Miladycraft Dev: the pack of the DEV server (dogfooding the stripped
+# Ball-ready realm pack on live DEV before Sunday's SMP stress test).
+# `smoothstone pack derive --variant miladycraft-dev` regenerates the
+# `miladycraft-dev` branch from the committed base; never edit that branch by hand.
 #
-# Author the overlay with Packwiz from this directory (`packwiz mr add <mod>`).
-# An overlay file that shadows a base file is refused unless it is listed
-# under `override`; a mod promoted to the SMP moves from here to `mods/`.
+# Note: terralith, lithostitched, incendium, and nullscape are intentionally held
+# on live DEV because DEV's existing miladycraft:manor dimension uses large_biomes
+# created with them (removing them on a fresh Ball realm is safe).
 name = "Miladycraft Dev"
 version-label = "dev"
 remove = [
-    # DEV has no Discord connection.
+    # Existing DEV removes (3)
     "mods/simple-discord-link-bot-forge-fabric-spigot.pw.toml",
-    # Whitelist plus online-mode already authenticate; no second password login.
     "mods/neoauth.pw.toml",
-    # DEV trials zero-native Milady On-Air before SMP promotion.
     "mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar",
+
+    # Replaced by official 1.21.1 TaCZ in overlay (1)
+    "mods/tacz-1-21-1.pw.toml",
+
+    # Tech, Automation, Power & Bulk Storage — labels kept (42)
+    "mods/applied-energistics-2.pw.toml",
+    "mods/ae2-crafting-tree.pw.toml",
+    "mods/ae2-import-export-card.pw.toml",
+    "mods/ae2-things-forge.pw.toml",
+    "mods/applied-flux.pw.toml",
+    "mods/applied-mekanistics.pw.toml",
+    "mods/enderdrives.pw.toml",
+    "mods/ex-pattern-provider.pw.toml",
+    "mods/merequester.pw.toml",
+    "mods/polymorphic-energistics.pw.toml",
+    "mods/soulplied-energistics.pw.toml",
+    "mods/mekanism.pw.toml",
+    "mods/mekanism-generators.pw.toml",
+    "mods/industrial-foregoing.pw.toml",
+    "mods/industrial-foregoing-souls.pw.toml",
+    "mods/functional-storage.pw.toml",
+    "mods/more-functional-storage.pw.toml",
+    "mods/rftools-base.pw.toml",
+    "mods/rftools-utility.pw.toml",
+    "mods/xnet.pw.toml",
+    "mods/xnet-gases.pw.toml",
+    "mods/cc-tweaked.pw.toml",
+    "mods/advanced-peripherals.pw.toml",
+    "mods/more-red.pw.toml",
+    "mods/more-red-x-cc-tweaked-compat.pw.toml",
+    "mods/super-factory-manager.pw.toml",
+    "mods/click-machine.pw.toml",
+    "mods/entangled.pw.toml",
+    "mods/powah-rearchitected.pw.toml",
+    "mods/compact-machines.pw.toml",
+    "mods/railcraft-reborn.pw.toml",
+    "mods/charging-gadgets.pw.toml",
+    "mods/cfm-refurbished-circuit-breaker.pw.toml",
+    "mods/laser-bridges-doors.pw.toml",
+    "mods/immersive-machinery.pw.toml",
+    "mods/advanced-shulkerboxes.pw.toml",
+    "mods/bank-storage.pw.toml",
+    "mods/iron-chests.pw.toml",
+    "mods/iron-ender-chests.pw.toml",
+    "mods/sophisticated-backpacks.pw.toml",
+    "mods/storage-delight-forge.pw.toml",
+    "mods/tank-storage.pw.toml",
+
+    # Combat, Bosses & Mobs — Iron's Spells/RPG Tweaks & TaCZ kept (19)
+    "mods/apotheosis.pw.toml",
+    "mods/apothic-attributes.pw.toml",
+    "mods/apothic-enchanting.pw.toml",
+    "mods/apothic-spawners.pw.toml",
+    "mods/artifacts.pw.toml",
+    "mods/axes-are-weapons.pw.toml",
+    "mods/charm-of-undying.pw.toml",
+    "mods/gateways-to-eternity.pw.toml",
+    "mods/hostile-neural-networks.pw.toml",
+    "mods/irons-apothic-invaders.pw.toml",
+    "mods/irons-jewelry.pw.toml",
+    "mods/puffish-skills.pw.toml",
+    "mods/lendercataclysm.pw.toml",
+    "mods/touhou-little-maid.pw.toml",
+    "mods/companion.pw.toml",
+    "mods/goated.pw.toml",
+    "mods/illagers-wear-armor.pw.toml",
+    "mods/mmmmmmmmmmmm.pw.toml",
+    "mods/more-dragon-eggs.pw.toml",
+
+    # Worldgen & Dungeons (20 mods + 1 resourcepack; terralith/lithostitched/incendium/nullscape held for DEV manor save)
+    "mods/formations.pw.toml",
+    "mods/formations-nether.pw.toml",
+    "mods/formations-overworld.pw.toml",
+    "mods/loot-integrations.pw.toml",
+    "mods/lootr.pw.toml",
+    "mods/repeatable-trial-vaults.pw.toml",
+    "mods/respawning-structures-forge-fabric.pw.toml",
+    "mods/underground-bunkers.pw.toml",
+    "mods/when-dungeons-arise.pw.toml",
+    "mods/when-dungeons-arise-seven-seas.pw.toml",
+    "mods/wits.pw.toml",
+    "mods/yungs-api-neoforge.pw.toml",
+    "mods/yungs-better-dungeons-neoforge.pw.toml",
+    "mods/yungs-better-jungle-temples-neoforge.pw.toml",
+    "mods/yungs-better-mineshafts-neoforge.pw.toml",
+    "mods/yungs-better-nether-fortresses-neoforge.pw.toml",
+    "mods/yungs-better-ocean-monuments-neoforge.pw.toml",
+    "mods/yungs-better-strongholds-neoforge.pw.toml",
+    "mods/yungs-better-witch-huts-neoforge.pw.toml",
+    "mods/yungs-extras-neoforge.pw.toml",
+    "resourcepacks/when-dungeons-arise-loot-tweaks.pw.toml",
+
+    # Voice, RPC, Viewers, FTB Quests & Survival Misc — JEI & FTB Chunks/Teams/Ranks/Essentials kept (27)
+    "mods/simple-voice-chat.pw.toml",
+    "mods/simple-discord-rpc.pw.toml",
+    "mods/craterlib.pw.toml",
+    "mods/advanced-loot-info.pw.toml",
+    "mods/jepp.pw.toml",
+    "mods/almost-unified.pw.toml",
+    "mods/polymorph.pw.toml",
+    "mods/one-enough-item.pw.toml",
+    "mods/one-enough-block.pw.toml",
+    "mods/oelib.pw.toml",
+    "mods/ftb-quests-forge.pw.toml",
+    "mods/ftb-quests-lang-splitter.pw.toml",
+    "mods/ftb-filter-system.pw.toml",
+    "mods/ftb-xmod-compat.pw.toml",
+    "mods/horseman.pw.toml",
+    "mods/theobsidianboat.pw.toml",
+    "mods/elytra-slot.pw.toml",
+    "mods/pyrotechnic-elytra.pw.toml",
+    "mods/netherportalfix.pw.toml",
+    "mods/easy-villagers.pw.toml",
+    "mods/animal-pens.pw.toml",
+    "mods/youre-in-grave-danger.pw.toml",
+    "mods/torchmaster.pw.toml",
+    "mods/trade-cycling.pw.toml",
+    "mods/smarter-farmers-farmers-replant.pw.toml",
+    "mods/fastworkbench.pw.toml",
+    "mods/toast-control.pw.toml",
+
+    # Verified orphan libraries (16; lithostitched held with terralith)
+    "mods/glodium.pw.toml",
+    "mods/guideme.pw.toml",
+    "mods/titanium.pw.toml",
+    "mods/mcjtylib.pw.toml",
+    "mods/atlas-api.pw.toml",
+    "mods/lionfish-api.pw.toml",
+    "mods/deimos-fabric-forge-neoforge.pw.toml",
+    "mods/sophisticated-core.pw.toml",
+    "mods/patchouli.pw.toml",
+    "mods/cyclops-core.pw.toml",
+    "mods/common-capabilities.pw.toml",
+    "mods/experiencelib.pw.toml",
+    "mods/caelus.pw.toml",
+    "mods/cobweb.pw.toml",
+    "mods/trenzalore.pw.toml",
+    "mods/placebo.pw.toml",
+
+    # Dead KubeJS scripts, recipes, datapacks & assets for removed mods (21)
+    "kubejs/assets/compactmachines/lang/en_us.json",
+    "kubejs/data/apotheosis/gear_sets/cultist.json",
+    "kubejs/data/apotheosis/gear_sets/various/cultist.json",
+    "kubejs/data/compactmachines/compactmachines/room_templates/big.json",
+    "kubejs/data/compactmachines/compactmachines/room_templates/mini.json",
+    "kubejs/data/compactmachines/compactmachines/room_templates/normal.json",
+    "kubejs/data/compactmachines/compactmachines/room_templates/small.json",
+    "kubejs/data/compactmachines/recipe/new_machine_big.json",
+    "kubejs/data/compactmachines/recipe/new_machine_mini.json",
+    "kubejs/data/compactmachines/recipe/new_machine_normal.json",
+    "kubejs/data/compactmachines/recipe/new_machine_small.json",
+    "kubejs/data/dungeons_arise/advancement/find_fishing_hut.json",
+    "kubejs/data/dungeons_arise/advancement/find_thornborn_towers.json",
+    "kubejs/data/extendedae/loot_table/blocks/ex_emc_interface.json",
+    "kubejs/data/industrialforegoing/curios/entities/entities.json",
+    "kubejs/data/irons_jewelry/loot_table/generate_jewelry_test_materials.json",
+    "kubejs/data/miladycraft/recipe/rftoolsutility_cataclysm_ignis_quarantine.json",
+    "kubejs/data/sfm/loot_table/blocks/buffer.json",
+    "kubejs/data/touhou_little_maid/curios/entities/curios.json",
+    "kubejs/server_scripts/hideItems.js",
+    "kubejs/server_scripts/mekanism-radiation-disabled.js",
+
+    # Dead config files for removed mods (13)
+    "config/Mekanism/common.toml",
+    "config/Mekanism/gear.toml",
+    "config/OEB/replaceAnchor.json",
+    "config/apotheosis/apotheosis.cfg",
+    "config/oneenoughblock-common.toml",
+    "config/railcraft-client.toml",
+    "config/simple-rpc/server-entries.toml",
+    "config/simple-rpc/simple-rpc.toml",
+    "config/system_milady/bindings/transporter-route-probes.bindings",
+    "config/touhou_little_maid-common.toml",
+    "config/voicechat/voicechat-client.properties",
+    "config/voicechat/voicechat-server.properties",
+    "config/yigd.json",
 ]
 override = [
-    # DEV restores the registry and random-source checks so faults show at start.
     "config/structureessentials.json",
-    # DEV trials System Milady 0.1.0-alpha.16 Ballroom upgrades before SMP promotion.
     "mods/system-milady.pw.toml",
-    # DEV trials moonedit 0.1.0-alpha.8 modded block-state and BE transform fidelity.
     "mods/moonedit.pw.toml",
+    "kubejs/server_scripts/protected-event-zones.js",
+    "kubejs/server_scripts/removedRecipes.js",
 ]

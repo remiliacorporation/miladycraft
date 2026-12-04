@@ -1,8 +1,8 @@
 name = "MiladyVoice"
-filename = "miladyvoice-neoforge-1.21.1-0.1.0-alpha.5.jar"
+filename = "miladyvoice-neoforge-1.21.1-0.1.0-alpha.6.jar"
 side = "both"
 
 [download]
-url = "https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.5/miladyvoice-neoforge-1.21.1-0.1.0-alpha.5.jar"
+url = "https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.6/miladyvoice-neoforge-1.21.1-0.1.0-alpha.6.jar"
 hash-format = "sha512"
-hash = "20895c4ff73cd7739923a55c19118cac42729d170c39e592bbc9afb9236236899fb99d5c5d4af4298a98f089815ba89baf8e69a425227d76cd4c374477af98d8"
+hash = "6a30a59688eb50f5314b7ab358849e56d5d9303d7d804404decd6f5052dfdb22abeee9031695253bae0d96cfe6bfd0e9b934e0a4fa253fbe11b3f7f17c20061f"
