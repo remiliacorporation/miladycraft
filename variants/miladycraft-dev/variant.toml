@@ -193,9 +193,15 @@ remove = [
     "mods/extreme-sound-muffler.pw.toml",
     # Removed from DEV/Ball pack — obtuse crash popup menus and false driver blame (1)
     "mods/crash-assistant.pw.toml",
+    # Removed — multi-pass HUD FBO caching causes 3-frame crosshair & hotbar flicker with ImmediatelyFast (1)
+    "mods/gnetum.pw.toml",
+    # Replaced by System Milady flicker-free [atmosphere] day/night & weather controls (2)
+    "mods/betterdays.pw.toml",
+    "config/betterdays-common.toml",
 ]
 override = [
     "config/structureessentials.json",
+    "config/system_milady-startup.toml",
     "mods/system-milady.pw.toml",
     "mods/moonedit.pw.toml",
     "kubejs/server_scripts/protected-event-zones.js",

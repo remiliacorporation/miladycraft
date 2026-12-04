@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/openloader/packs/miladycraft-title.zip"
+hash = "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6"
+
+[[files]]
 file = "config/snowrealmagic-common.yaml"
 hash = "28fb4b1cf84c6740cc4796e6c66b1cefb23ce1735da9e6917b32ac8d1d8a28b8"
 
@@ -13,6 +17,22 @@ file = "config/structureessentials.json"
 hash = "6e676d82bde12f7e98a7fdc57adaa5ea8079d4656d7082cfe74442b387169ad4"
 
 [[files]]
+file = "config/system_milady-startup.toml"
+hash = "7ef1b3fe38bb1de7ee385d24c4385a6d0fbe5b687c4d1233ecea22b6992231dc"
+
+[[files]]
+file = "config/system_milady_crowd-startup.toml"
+hash = "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317"
+
+[[files]]
+file = "kubejs/server_scripts/protected-event-zones.js"
+hash = "435300a376e6d7489983fdd3eea3ef645e166c2d7c6af517da773eea28e7fad9"
+
+[[files]]
+file = "kubejs/server_scripts/removedRecipes.js"
+hash = "fcf2a6df6c5400ff95ece51d15557e9d27a2678bf37a0d3dab6c64601331b330"
+
+[[files]]
 file = "mods/architects-palette.pw.toml"
 hash = "ffa80ab737db677474192e7f09f6b1daff0276e2e15c375b332feb3015376580"
 metafile = true
@@ -20,6 +40,11 @@ metafile = true
 [[files]]
 file = "mods/better-snowy-leaves.pw.toml"
 hash = "1361094e980215d91bafee38975c39b16ff819df36575ae0676b600f38678d6f"
+metafile = true
+
+[[files]]
+file = "mods/fairy-lights-neo.pw.toml"
+hash = "19725bbdaa06cf3dd435cc6004abe1f94d930c8a19ee5aa588f6bf4cee1326b6"
 metafile = true
 
 [[files]]
@@ -33,13 +58,33 @@ hash = "5a3e6b325dc1e6f91b067e68d0cf257ac997cf257eaaa9bfe58860d2b7a2591a"
 metafile = true
 
 [[files]]
+file = "mods/milady-atelier.pw.toml"
+hash = "7fcf59d8f4c9b7ecd0673d4f2b997e715c062e67c7c1d2872f2c0bd2bce66083"
+metafile = true
+
+[[files]]
+file = "mods/milady-dance.pw.toml"
+hash = "161606e95268062c2694c2128672979c40888b006b25aa287ce3beac3c3914c5"
+metafile = true
+
+[[files]]
+file = "mods/milady-drinks.pw.toml"
+hash = "6ab4363a892975a1e656eafd7a2f654691b9e40b605136613fb7f5220dec9b09"
+metafile = true
+
+[[files]]
+file = "mods/milady-npcs.pw.toml"
+hash = "56a1a0634aefdbabcea5ace5d67a93c1ef0ab4a40bef2acff9bf5b46063c236f"
+metafile = true
+
+[[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "822317c5eefb3d992ce67979c75efda71ef2052dfc750558b5094107cc6432c5"
+hash = "6bb36ad572e69be24b5220f93b4757670e92e77bf438249f513e4b619d3da8bd"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "b4800a8c57ea97e8e479c329eb8d0b72209dcf67d7f79a7e8ceee17464a87d94"
+hash = "bd8bab82c123554c7d2c8eb017bf8b9f7ec7d805c4f94a9fee23da5a3119eb45"
 metafile = true
 
 [[files]]
@@ -49,7 +94,17 @@ metafile = true
 
 [[files]]
 file = "mods/moonedit.pw.toml"
-hash = "48ce1b69b4b4f83de452fe29690a645f40377fd5dfe24a2a70dc7d43d081eb87"
+hash = "16d7634ac3f3abdc06891360a68e99c623776ffd2948c4ab56c9dc82c049d33f"
+metafile = true
+
+[[files]]
+file = "mods/netspi-lights.pw.toml"
+hash = "83b0c6da48da0a56bab85a48c415314c686a22b19e528cfcad059c668174f569"
+metafile = true
+
+[[files]]
+file = "mods/reminet-connect.pw.toml"
+hash = "f99e41a354e509943c911fd626863375527a262c916b32cf6d0637b04747b7e3"
 metafile = true
 
 [[files]]
@@ -79,12 +134,17 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "302dc6f00d559da1046430b49581aa9250641dca73869e0bbba0f371dde6d511"
+hash = "7f85e2ab703a6fc2cd8ed7aaee3140e98db3e47dc58e572c17fb6245295b134e"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "138c34ffe69f2699d66cf0d278b98e61ef747ae9996c22da243e31f02e4c29d3"
+hash = "2bc167d348bef26bac8e6e507a2e639917bf3f49498585579b67bd53f864f5b0"
+metafile = true
+
+[[files]]
+file = "mods/timeless-and-classics-zero.pw.toml"
+hash = "e0efef74659a72db9107493d61b70aff4fce30f29c6a751c04d8cf9d40b0d57d"
 metafile = true
 
 [[files]]
@@ -104,4 +164,4 @@ metafile = true
 
 [[files]]
 file = "variant.toml"
-hash = "04c76bede3ec9321984e02183498fb5014d1b91977f077b1dfb2964e51bf6955"
+hash = "045afd40e8044f2d0b423ea4bfc08ed17206df08bbe8d3a10ce1b4a2b0efa343"
