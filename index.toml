@@ -13,10 +13,6 @@ file = "config/bcc-common.toml"
 hash = "76038f56040f7c9afb0cebe62a5a6673374b4e91a88acde36603e32abdf96ae9"
 
 [[files]]
-file = "config/betterdays-common.toml"
-hash = "235351026dadd2d5ea2b058ab6310b1092f6dec7d7226dcdade97d151c6d4256"
-
-[[files]]
 file = "config/clienttweaks-common.toml"
 hash = "b1f146dbb9a17a47d1be154c5c26cf6c2396cba5f97790a8f557d300d92210e7"
 
@@ -138,7 +134,7 @@ hash = "6e676d82bde12f7e98a7fdc57adaa5ea8079d4656d7082cfe74442b387169ad4"
 
 [[files]]
 file = "config/system_milady-startup.toml"
-hash = "9cd45d02dff1f432da0886f52b1320c56af77adcad2ae2df2867885ec0dd5e57"
+hash = "7ef1b3fe38bb1de7ee385d24c4385a6d0fbe5b687c4d1233ecea22b6992231dc"
 
 [[files]]
 file = "config/system_milady/launch.properties"
@@ -450,11 +446,6 @@ metafile = true
 [[files]]
 file = "mods/better-title-screen.pw.toml"
 hash = "2b1c1051ef634b20c409b69494c44f2ced60cf19a1f98c74c8b436ef971fa54c"
-metafile = true
-
-[[files]]
-file = "mods/betterdays.pw.toml"
-hash = "72ca919be55dd04a4d8369ef530427382fe6c4e6df35c4d3d67fbf0ff365622f"
 metafile = true
 
 [[files]]
@@ -853,11 +844,6 @@ hash = "2b527d9cc1b1b919deae4a829f39c71b447a5012332809ade812971eae06bf7d"
 metafile = true
 
 [[files]]
-file = "mods/gnetum.pw.toml"
-hash = "dbfaef6b523d20768a843ca28f0de41912c6d0dc20a124e3bde35b304c0b1ead"
-metafile = true
-
-[[files]]
 file = "mods/heartstone.pw.toml"
 hash = "c69571fa2474077412bfee0166baaa415f0ccdbf2a0179fc6a2cc380185e7123"
 metafile = true
@@ -1139,7 +1125,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-lights.pw.toml"
-hash = "ea6b9424862b4d7592e9b2741bf9d8ff116849aea4633dea90f712f87a9e7689"
+hash = "83b0c6da48da0a56bab85a48c415314c686a22b19e528cfcad059c668174f569"
 metafile = true
 
 [[files]]
@@ -1444,12 +1430,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "4c777453ed4f0d044b70dbbd6e59ba62e52a5cd29bb61d890962279f57c1c4f7"
+hash = "7f85e2ab703a6fc2cd8ed7aaee3140e98db3e47dc58e572c17fb6245295b134e"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "43253d3cfe422fd7d606453a4e57db3f2bbcd9d45de175bc0dad4d319f0d9801"
+hash = "2bc167d348bef26bac8e6e507a2e639917bf3f49498585579b67bd53f864f5b0"
 metafile = true
 
 [[files]]
