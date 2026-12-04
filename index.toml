@@ -141,6 +141,10 @@ file = "config/system_milady/launch.properties"
 hash = "993c1e7888c4a543cce4843a9b76006eadd7c5fb66bab165e5387ae977d38b15"
 
 [[files]]
+file = "config/system_milady_crowd-startup.toml"
+hash = "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317"
+
+[[files]]
 file = "config/transmog.json"
 hash = "6c52249c560629b1cc7a5b4247d9e55e7e92f1923fcfcc37b6318b4d472e8355"
 
@@ -1056,22 +1060,22 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "c63b70a4b3bfab806ef8c27cce7134b922e19e0ae378e748cf5198610b223127"
+hash = "7ba02b19a9066bc122b3902cbc3333c9d3b91414e262725a33d55849a32c54f2"
 metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "91498e255beabbd29713678aa794bbc0a6d1b01326b56a425c4e923b53d6ea2a"
+hash = "56a1a0634aefdbabcea5ace5d67a93c1ef0ab4a40bef2acff9bf5b46063c236f"
 metafile = true
 
 [[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "38dc2dad064fc02168ba8ade03f466ba852ae775379a50e464ad32ed0bcdab78"
+hash = "7c6c9dac6321517e38b70c98d83ad1bf85d1cf3a0da529a91720b5502252f17b"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "a0d811b66a839e301ed3739f866363bfacbd6a0f7979780a380b291428d935b4"
+hash = "8abda3a7dceab9c0ffa942e6fb4357687803d360ee5e82f7ebb514aab0231c8c"
 metafile = true
 
 [[files]]
@@ -1271,7 +1275,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "eff3a989a8590a4e00e4d63759ea8180dbc99afc940acf43d35104516a83d680"
+hash = "597db71169a2a0e5d7428b2640c0aad74b360ac385d49fd4ae9f93a6b0ec8cc6"
 metafile = true
 
 [[files]]
@@ -1446,12 +1450,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "42ea44d05f8fa8eef1ca7891ed163fb037bbd1f43325d26b891e3d292ee7391e"
+hash = "9025baf9727d23ec5694408ce005fdf314be4ef8ac5459f5dc7fd655c5c9729d"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "ee0155a4b5f42f62cf5e51a749cfa4285ce9af7162b8442266de317d7dcc323d"
+hash = "2083852edfa964537ed54eba2b85c895f28a210c7dfee3f678f920d778e64eee"
 metafile = true
 
 [[files]]
