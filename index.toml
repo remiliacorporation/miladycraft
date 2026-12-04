@@ -1056,22 +1056,22 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "e6e2d69d536e71dd59a5f61d5fac88070a2c86225cd47fe818c2194ca3056251"
+hash = "c63b70a4b3bfab806ef8c27cce7134b922e19e0ae378e748cf5198610b223127"
 metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "3215d4bda0984d3808cdf0901fd5ebef0b580dd37981f3cd394d9d5869668b07"
+hash = "91498e255beabbd29713678aa794bbc0a6d1b01326b56a425c4e923b53d6ea2a"
 metafile = true
 
 [[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "0a25a1c97a801faf49c6ea1407862f9771ff968cb5406246530e2182493ffc87"
+hash = "38dc2dad064fc02168ba8ade03f466ba852ae775379a50e464ad32ed0bcdab78"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "e6602b046eefd933ec40aeb1271a2b2469bb4e5f25f778c674cd3085b80c5e27"
+hash = "a0d811b66a839e301ed3739f866363bfacbd6a0f7979780a380b291428d935b4"
 metafile = true
 
 [[files]]
@@ -1271,7 +1271,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "aacb21d3f0c44c8738cd1d843a1056fa433c09aabc23feede03fd2262d01c12e"
+hash = "eff3a989a8590a4e00e4d63759ea8180dbc99afc940acf43d35104516a83d680"
 metafile = true
 
 [[files]]
@@ -1446,12 +1446,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "99dac063acceb13dabd43bbe0968be64d21eaefaba26bbc0d02a107c3e78aaac"
+hash = "42ea44d05f8fa8eef1ca7891ed163fb037bbd1f43325d26b891e3d292ee7391e"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "5797f7ad05a20244a6f1f415d832db36b93d98a75713890b7ff9b96a8e79402a"
+hash = "ee0155a4b5f42f62cf5e51a749cfa4285ce9af7162b8442266de317d7dcc323d"
 metafile = true
 
 [[files]]
