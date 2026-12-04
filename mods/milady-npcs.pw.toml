@@ -1,0 +1,8 @@
+name = "Milady NPCs"
+filename = "milady_npcs-neoforge-1.21.1-0.1.0-alpha.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/virtualonno/miladycraft/releases/download/milady-npcs-0.1.0-alpha.1/milady_npcs-neoforge-1.21.1-0.1.0-alpha.1.jar"
+hash-format = "sha512"
+hash = "6b483c69f04756443e174d6172ea92ec607716c057b0122610b58928b12a646760ab55ba8cd7f407da5751456b776abe2089505f6d4b7e21c75cb8ab77ea7d90"
