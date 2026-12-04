@@ -191,6 +191,8 @@ remove = [
     "config/yigd.json",
     # Replaced by MiladyVoice built-in Sound Muffler + HowlWorldAcoustics (1)
     "mods/extreme-sound-muffler.pw.toml",
+    # Removed from DEV/Ball pack — obtuse crash popup menus and false driver blame (1)
+    "mods/crash-assistant.pw.toml",
 ]
 override = [
     "config/structureessentials.json",
