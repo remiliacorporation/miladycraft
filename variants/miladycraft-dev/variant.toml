@@ -198,12 +198,20 @@ remove = [
     # Replaced by System Milady flicker-free [atmosphere] day/night & weather controls (2)
     "mods/betterdays.pw.toml",
     "config/betterdays-common.toml",
+    # Removed — "Now Playing" HUD overlay above hotbar & M keybind conflict with FTB Chunks Map (1)
+    "mods/simple-music-control.pw.toml",
+    # Removed — developer-only texture atlas inspector (1)
+    "mods/atlasviewer.pw.toml",
+    # Replaced by Milady Dance (playeranimator kept for Iron's Spells 'n Spellbooks) (1)
+    "mods/emotecraft-forge.pw.toml",
 ]
 override = [
+    "config/default_files/options.txt",
     "config/structureessentials.json",
     "config/system_milady-startup.toml",
     "mods/system-milady.pw.toml",
     "mods/moonedit.pw.toml",
     "kubejs/server_scripts/protected-event-zones.js",
     "kubejs/server_scripts/removedRecipes.js",
+    "options.txt",
 ]

@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/default_files/options.txt"
+hash = "52ecf360000edad2d204da9270000b425dd381296eed1756c8097e2eb54cb3e8"
+
+[[files]]
 file = "config/openloader/packs/miladycraft-title.zip"
 hash = "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6"
 
@@ -69,7 +73,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "6ab4363a892975a1e656eafd7a2f654691b9e40b605136613fb7f5220dec9b09"
+hash = "0244ccb0e1a3f832467057d2b43309fb7ce13fed442c0ddfa1412cc6c088c6d7"
 metafile = true
 
 [[files]]
@@ -79,12 +83,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "6bb36ad572e69be24b5220f93b4757670e92e77bf438249f513e4b619d3da8bd"
+hash = "51d7361280d59572f1faa76220e86a74f88bee1b816c9cd9aef3f45ca5499a9e"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "bd8bab82c123554c7d2c8eb017bf8b9f7ec7d805c4f94a9fee23da5a3119eb45"
+hash = "1056c928567e599a56c4c92d8f62c05252b8948c3e23b459c399a004488964b7"
 metafile = true
 
 [[files]]
@@ -163,5 +167,9 @@ hash = "34c79089355f9961e53fd7db06f106f03a077ec62605b0d61d0e686ab4c6e289"
 metafile = true
 
 [[files]]
+file = "options.txt"
+hash = "52ecf360000edad2d204da9270000b425dd381296eed1756c8097e2eb54cb3e8"
+
+[[files]]
 file = "variant.toml"
-hash = "045afd40e8044f2d0b423ea4bfc08ed17206df08bbe8d3a10ce1b4a2b0efa343"
+hash = "821f8b965fa64b076a612959b1bda856623a57d9936b8e4aae8364307a09354c"

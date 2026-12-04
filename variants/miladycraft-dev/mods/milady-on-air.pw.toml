@@ -1,8 +1,8 @@
 name = "Milady On-Air"
-filename = "milady_on_air-neoforge-1.21.1-0.1.0-alpha.11.jar"
+filename = "milady_on_air-neoforge-1.21.1-0.1.0-alpha.12.jar"
 side = "both"
 
 [download]
-url = "https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.11/milady_on_air-neoforge-1.21.1-0.1.0-alpha.11.jar"
+url = "https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.12/milady_on_air-neoforge-1.21.1-0.1.0-alpha.12.jar"
 hash-format = "sha512"
-hash = "09ea403c77d45500e478d41dbfbbc7e080ae1b79bb3c6c130d7473985403b20806032dc27c43cfbd805769ec713473f4e099e7a5f10bfbade1e9ee41e58b233e"
+hash = "218546d50622f4e97ab8808b7cd85f459abcd25da18881e2a4fdb12d9fbcf5d95c8c5e9cb4164ceb752467a995c90ebea459c8c790c161fd97ad360569d8e45e"
