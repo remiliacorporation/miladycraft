@@ -189,6 +189,8 @@ remove = [
     "config/voicechat/voicechat-client.properties",
     "config/voicechat/voicechat-server.properties",
     "config/yigd.json",
+    # Replaced by MiladyVoice built-in Sound Muffler + HowlWorldAcoustics (1)
+    "mods/extreme-sound-muffler.pw.toml",
 ]
 override = [
     "config/structureessentials.json",
