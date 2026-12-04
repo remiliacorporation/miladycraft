@@ -1140,7 +1140,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-lights.pw.toml"
-hash = "295ca71123ee6015227aa8a365b1371f9c06fb85ea5f31b1cfb06812e6844c3a"
+hash = "7cf318f1c0f6961f79a16cb330c43b6aab05a2f054d0e4de777a9bd6cbf7d237"
 metafile = true
 
 [[files]]
@@ -1270,7 +1270,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "597db71169a2a0e5d7428b2640c0aad74b360ac385d49fd4ae9f93a6b0ec8cc6"
+hash = "09647be51b51ecf23c20ddf469668834908cf6b8429fcc1143f3eb3792434c35"
 metafile = true
 
 [[files]]
