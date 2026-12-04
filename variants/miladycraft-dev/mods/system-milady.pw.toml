@@ -1,8 +1,8 @@
 name = "System Milady"
-filename = "system_milady-neoforge-1.21.1-0.1.0-alpha.21.jar"
+filename = "system_milady-neoforge-1.21.1-0.1.0-alpha.22.jar"
 side = "both"
 
 [download]
-url = "https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.21/system_milady-neoforge-1.21.1-0.1.0-alpha.21.jar"
+url = "https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.22/system_milady-neoforge-1.21.1-0.1.0-alpha.22.jar"
 hash-format = "sha512"
-hash = "f4ff73d84524eb81f7f9c358d0fd607fc6015766db8ebf46b6ae2ff353a8d94275c0336688e08f20413c89cb443d39063a1f30173c0bae8f7978831b32807078"
+hash = "58f2bf5fa837ba6060b40f40a3fe63f3ba9c47cb93823480938baa88851ce443c669d0100c4e907084518adc148d9f56fb19b7597a808c4b7c23170b332174b5"

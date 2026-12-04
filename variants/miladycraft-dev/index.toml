@@ -18,7 +18,7 @@ hash = "6e676d82bde12f7e98a7fdc57adaa5ea8079d4656d7082cfe74442b387169ad4"
 
 [[files]]
 file = "config/system_milady-startup.toml"
-hash = "7ef1b3fe38bb1de7ee385d24c4385a6d0fbe5b687c4d1233ecea22b6992231dc"
+hash = "3eb43b5924126329daaa706f730caedc438389dcb2ba5ddde4360c1ab5d52e29"
 
 [[files]]
 file = "config/system_milady_crowd-startup.toml"
@@ -134,12 +134,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "7f85e2ab703a6fc2cd8ed7aaee3140e98db3e47dc58e572c17fb6245295b134e"
+hash = "d1cff663f31636a0d01ce2a52e8782e15bb24d026ef53bccf253c4bca1900dad"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "2bc167d348bef26bac8e6e507a2e639917bf3f49498585579b67bd53f864f5b0"
+hash = "5735939430f4e10bf4b9c07012bcd7a95770f406ebfc4f26cd03bf53027d44a7"
 metafile = true
 
 [[files]]

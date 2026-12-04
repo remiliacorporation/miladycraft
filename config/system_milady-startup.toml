@@ -198,8 +198,8 @@
 	# Range: 1 ~ 20
 	playerTickPacing = 1
 	#Named server operating profile applied at startup ("default" or "ballroom"). Switch live at any
-	#time with /sysmil profile ballroom (500p event tuning: crowdSoundCap=0 unlimited, playerPushMotion=none,
-	#playerTickPacing=8, viewDistance<=6, simulationDistance<=4) or /sysmil profile default.
+	#time with /symi profile ballroom (500p event tuning: crowdSoundCap=0 unlimited, playerPushMotion=none,
+	#playerTickPacing=8, viewDistance<=6, simulationDistance<=4) or /symi profile default.
 	profile = "default"
 	#Permanent default datapack function governance rules applied on server start whenever a world's
 	#<world>/systemmilady/governance.json does not explicitly override that pattern.
