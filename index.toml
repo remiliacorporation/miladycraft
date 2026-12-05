@@ -1030,7 +1030,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "eec5d2b9bc29f62b7adb7516c6708d37d42dea7b28031e5ce2f13624e88b7ef2"
+hash = "b3ca797ab285a6add26abdaa6dae0d60106fcdbc696d91115e4e42ca70c227e0"
 metafile = true
 
 [[files]]
