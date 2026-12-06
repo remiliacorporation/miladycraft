@@ -26,7 +26,7 @@ hash = "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a"
 
 [[files]]
 file = "config/default_files/options.txt"
-hash = "52ecf360000edad2d204da9270000b425dd381296eed1756c8097e2eb54cb3e8"
+hash = "1781c7f6ee922f9be54f117e60d17a51dd10ca3686e608e4a028eeeabcefdc5f"
 
 [[files]]
 file = "config/desiredservers/desiredservers.json"
@@ -135,6 +135,10 @@ hash = "6e676d82bde12f7e98a7fdc57adaa5ea8079d4656d7082cfe74442b387169ad4"
 [[files]]
 file = "config/system_milady-startup.toml"
 hash = "3eb43b5924126329daaa706f730caedc438389dcb2ba5ddde4360c1ab5d52e29"
+
+[[files]]
+file = "config/system_milady/keybind-baseline.properties"
+hash = "5ddde7f51fcc51c1df615fa8e451e478d2c65cb944f39271f7bc3dd51bfd82c5"
 
 [[files]]
 file = "config/system_milady/launch.properties"
@@ -1045,7 +1049,7 @@ metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "70f10eac5328e069d5d6e21cd708f6a115b42e7d9ae11d6ffe9c0f98eaf38893"
+hash = "3e7d8bc3edd6a0d4a5eed717e4d91b874c9a1436dbd00b1550136b0ad12fa9da"
 metafile = true
 
 [[files]]
@@ -1245,7 +1249,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "f99e41a354e509943c911fd626863375527a262c916b32cf6d0637b04747b7e3"
+hash = "888da30dff12fb0499a75076c5f722b43f6987da1f126967542765303eae985a"
 metafile = true
 
 [[files]]
@@ -1415,12 +1419,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "d1cff663f31636a0d01ce2a52e8782e15bb24d026ef53bccf253c4bca1900dad"
+hash = "a0ecfdcd55887eefe2e1215a44b1fc861a39a4fb03c2a75b0f3b2dd7ec0bd4e1"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "5735939430f4e10bf4b9c07012bcd7a95770f406ebfc4f26cd03bf53027d44a7"
+hash = "9c451a9c5a181c2f2e8c1962e745c06b14f0b3af7ba2037b16c1feb9e4c1773b"
 metafile = true
 
 [[files]]
@@ -1538,7 +1542,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "options.txt"
-hash = "52ecf360000edad2d204da9270000b425dd381296eed1756c8097e2eb54cb3e8"
+hash = "04f5020d65e522ef3f4e59ef6842d67619df9c31b9d79d0103718d403724e2c1"
 preserve = true
 
 [[files]]
