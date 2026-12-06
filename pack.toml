@@ -1,11 +1,11 @@
 name = "Miladycraft Dev"
-version = "1.6.0-alpha+dev.545adf2"
+version = "1.6.0-alpha+dev.6f6e81c"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1b38b359a866f0ff4a3950a5150370d488a48cca379947bc00762157a4dd6a00"
+hash = "06c988a3471bc35652862d6ea15409e937c1e4c40b61bc56655635b06f936c1e"
 
 [versions]
 minecraft = "1.21.1"
