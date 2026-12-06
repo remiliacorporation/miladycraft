@@ -18520,23 +18520,23 @@
     },
     {
       "download": {
-        "hash": "f12844bcd6c93608aca1d112e6fe44a451911141c6f9ad9ab24ad31bdac402dff504802c66d9ed8b0cd6fda4fc646596cb6532a2592a43361b9600778d26e3d9",
+        "hash": "da78ed99084cca87ccef48373664aa34c934933df4d9836676de9e834ef934696607c08e89cc1b4bada2a8fb5d6b271fb73302a4b706e9306d0722f15d70868b",
         "hash-format": "sha512",
-        "url": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar"
+        "url": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.9/reminet_connect-neoforge-1.21.1-0.1.0-alpha.9.jar"
       },
       "evidence": [
         {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: reminet_connect\r\nSpecification-Vendor: virtualonno\r\nSpecification-Version: 0.1.0-alpha.8\r\nImplementation-Title: RemiNET Connect\r\nImplementation-Version: 0.1.0-alpha.8\r\nImplementation-Vendor: virtualonno\r\n\r\n",
+          "body": "Manifest-Version: 1.0\r\nSpecification-Title: reminet_connect\r\nSpecification-Vendor: virtualonno\r\nSpecification-Version: 0.1.0-alpha.9\r\nImplementation-Title: RemiNET Connect\r\nImplementation-Version: 0.1.0-alpha.9\r\nImplementation-Vendor: virtualonno\r\n\r\n",
           "path": "META-INF/MANIFEST.MF",
-          "sha256": "9ce6655450d787565cbd8aaaac329d712576dd972149233d649dc425b128a6a5"
+          "sha256": "c2ffa31d07fa0e8afe9da7ef4e8ac9e9175e09d129a098352d5e53f0bb13ef1b"
         },
         {
-          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nlicense=\"LGPL-3.0-or-later\"\n\n[[mods]]\nmodId=\"reminet_connect\"\nversion=\"0.1.0-alpha.8\"\ndisplayName=\"RemiNET Connect\"\nauthors=\"virtualonno\"\ndescription='''Links a Minecraft account to RemiNET, admits players and Ball guests by it, and relays Discord chat.'''\n\n[[dependencies.reminet_connect]]\nmodId=\"neoforge\"\ntype=\"required\"\nversionRange=\"[21.1.244,21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n[[dependencies.reminet_connect]]\nmodId=\"minecraft\"\ntype=\"required\"\nversionRange=\"[1.21.1,1.21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n[[mixins]]\nconfig = \"reminet_connect.mixins.json\"\n",
+          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nlicense=\"LGPL-3.0-or-later\"\n\n[[mods]]\nmodId=\"reminet_connect\"\nversion=\"0.1.0-alpha.9\"\ndisplayName=\"RemiNET Connect\"\nauthors=\"virtualonno\"\ndescription='''Links a Minecraft account to RemiNET, admits players and Ball guests by it, and relays Discord chat.'''\n\n[[dependencies.reminet_connect]]\nmodId=\"neoforge\"\ntype=\"required\"\nversionRange=\"[21.1.244,21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n[[dependencies.reminet_connect]]\nmodId=\"minecraft\"\ntype=\"required\"\nversionRange=\"[1.21.1,1.21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n[[mixins]]\nconfig = \"reminet_connect.mixins.json\"\n",
           "path": "META-INF/neoforge.mods.toml",
-          "sha256": "1fbaabe59b0f0a8e811687d4394af2578001c4c9da943c7e926a2ca3ffe100e0"
+          "sha256": "cb8454480c28e6f6d8782eb61d346a428760ce2c3e6db6f0e098b140f06bc9fd"
         }
       ],
-      "filename": "reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "filename": "reminet_connect-neoforge-1.21.1-0.1.0-alpha.9.jar",
       "key": "local-mod:reminet_connect",
       "kind": "mod",
       "modules": [
@@ -18564,17 +18564,17 @@
           "id": "reminet_connect",
           "issues": "",
           "name": "RemiNET Connect",
-          "version": "0.1.0-alpha.8"
+          "version": "0.1.0-alpha.9"
         }
       ],
       "name": "RemiNET Connect",
       "optional": {},
-      "page": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "page": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.9/reminet_connect-neoforge-1.21.1-0.1.0-alpha.9.jar",
       "path": "mods/reminet-connect.pw.toml",
       "pinned": false,
       "provider_version": "",
-      "release": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar",
-      "sha256": "940c74a91a02bb2cf11990c64f405339c08f6a01128b0e42ef7500491443052a",
+      "release": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.9/reminet_connect-neoforge-1.21.1-0.1.0-alpha.9.jar",
+      "sha256": "a1a0600bb83e4af089c5385be1b207694bfb888c4a73f43513db87e2d0361860",
       "side": "both"
     },
     {
@@ -24295,7 +24295,7 @@
       "mods/rechiseled.pw.toml": "ae8e448fe3c56667203cd20d9e96058594a8e263d96bc64fbcaebd07b89d23c9",
       "mods/recoloured-tooltips.pw.toml": "022cb4235e3275ecc7d811579086053987033e1e242fe165ae63e70b9cdd40ad",
       "mods/refurbished-furniture.pw.toml": "208de52370a896983814bd3f69ed0e2b46ca52d99603656562f3890f96d151da",
-      "mods/reminet-connect.pw.toml": "888da30dff12fb0499a75076c5f722b43f6987da1f126967542765303eae985a",
+      "mods/reminet-connect.pw.toml": "85ba828a46982e5892bd6819b6e0ea9fa8767e07589e12a5512dda2d0d60151f",
       "mods/repeatable-trial-vaults.pw.toml": "ee0200fb345d843a7074fccd4f29566ad99d0dccef2a367df7ed323d7a6e8b5d",
       "mods/resourceful-config.pw.toml": "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95",
       "mods/resourceful-lib.pw.toml": "aa83553db30adc47f86010f6443340251323a62ee3f9415a0c4332cb6d502419",
@@ -24385,7 +24385,7 @@
       "resourcepacks/when-dungeons-arise-loot-tweaks.pw.toml": "69224f25c19c3fce9c58323d98df97e7c12f47448ea35ff27bd802cd3cf7e249",
       "shaderpacks/complementary-reimagined.pw.toml": "fe2fb19ba4d0fec45626237b701d857ac3c7c961efd5b4b7ccfff6cd512872f8"
     },
-    "pack_sha256": "f1a5df4fb81106fd15f9d5170f1449a468c8431c6fcb05144dd3852ffdf17e2f"
+    "pack_sha256": "2d33a7a5129097465a7d034f5783a376ed0f6efee7916f45d5407c662e25062d"
   },
   "pack": {
     "name": "Miladycraft",

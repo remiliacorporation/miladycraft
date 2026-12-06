@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-06",
+  "id": "1.6.0-alpha-2026-12-06-2",
+  "notes": "Hotfix RemiNET Connect to 0.1.0-alpha.9 for cross-platform browser launch reliability and OIDC link fallbacks:\n- Replace Minecraft's silent xdg-open launch with an OS-aware browser opener that scrubs Linux AppImage/Qt library overrides and falls back across xdg-open, gio open, Flatpak OpenURI portal, and system browsers\n- Add one-click Copy login link, live HTTPS-Only 127.0.0.1 detection, and Paste callback URL fallback controls on the RemiNET link screen\n- Add explicit SO_REUSEADDR on the loopback listener, server-side logging for link requests/declines/timeouts, and updated default Discord status/topic text",
+  "previous": "1.6.0-alpha-2026-12-06-1",
+  "schema": "smoothstone.pack_release.v1",
+  "sequence": 30,
+  "snapshot": "changelogs/snapshots/1.6.0-alpha-2026-12-06-2.json",
+  "snapshot_sha256": "2a958b96de6da44bdd9af77b6f4751b1483587724f08e0c7e363e21928db4442"
+}

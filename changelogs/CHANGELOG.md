@@ -4,6 +4,20 @@
 
 Release records preserve exact pack inputs. Recording a release does not assert that it has been deployed or published. Earlier unrecorded updates have not been reconstructed.
 
+## 1.6.0-alpha-2026-12-06-2 · 2026-12-06
+
+Pack 1.6.0-alpha · [Recorded mod catalogue](modlist/1.6.0-alpha-2026-12-06-2.md) · [Snapshot](../changelogs/snapshots/1.6.0-alpha-2026-12-06-2.json)
+
+Hotfix RemiNET Connect to 0.1.0-alpha.9 for cross-platform browser launch reliability and OIDC link fallbacks:
+- Replace Minecraft's silent xdg-open launch with an OS-aware browser opener that scrubs Linux AppImage/Qt library overrides and falls back across xdg-open, gio open, Flatpak OpenURI portal, and system browsers
+- Add one-click Copy login link, live HTTPS-Only 127.0.0.1 detection, and Paste callback URL fallback controls on the RemiNET link screen
+- Add explicit SO_REUSEADDR on the loopback listener, server-side logging for link requests/declines/timeouts, and updated default Discord status/topic text
+
+### Updated
+
+- [RemiNET Connect](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.9/reminet_connect-neoforge-1.21.1-0.1.0-alpha.9.jar): [0.1.0-alpha.8](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar) → [0.1.0-alpha.9](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.9/reminet_connect-neoforge-1.21.1-0.1.0-alpha.9.jar); filename: reminet\_connect-neoforge-1.21.1-0.1.0-alpha.8.jar → reminet\_connect-neoforge-1.21.1-0.1.0-alpha.9.jar.
+
+
 ## 1.6.0-alpha-2026-12-06-1 · 2026-12-06
 
 Pack 1.6.0-alpha · [Recorded mod catalogue](modlist/1.6.0-alpha-2026-12-06-1.md) · [Snapshot](../changelogs/snapshots/1.6.0-alpha-2026-12-06-1.json)

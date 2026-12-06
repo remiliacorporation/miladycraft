@@ -112,11 +112,11 @@ Source: Recoloured-Tooltips-1.1.jar · META-INF/neoforge.mods.toml. Exact descri
 <a id="mod-35519d47dff1304c"></a>
 ### RemiNET Connect
 
-**[0.1.0-alpha.8](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar)** · client and server · [Source](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar) · [Pack entry](../../mods/reminet-connect.pw.toml)
+**[0.1.0-alpha.9](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.9/reminet_connect-neoforge-1.21.1-0.1.0-alpha.9.jar)** · client and server · [Source](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.9/reminet_connect-neoforge-1.21.1-0.1.0-alpha.9.jar) · [Pack entry](../../mods/reminet-connect.pw.toml)
 
 Links a Minecraft account to RemiNET, admits players and Ball guests by it, and relays Discord chat.
 
-Mod IDs and versions: reminet\_connect 0.1.0-alpha.8.
+Mod IDs and versions: reminet\_connect 0.1.0-alpha.9.
 
 **Runtime constraints**
 
@@ -125,7 +125,7 @@ Mod IDs and versions: reminet\_connect 0.1.0-alpha.8.
 | reminet\_connect | neoforge | required | \[21.1.244,21.2) | client and server | runtime |
 | reminet\_connect | minecraft | required | \[1.21.1,1.21.2) | client and server | runtime |
 
-Source: reminet\_connect-neoforge-1.21.1-0.1.0-alpha.8.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
+Source: reminet\_connect-neoforge-1.21.1-0.1.0-alpha.9.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
 <a id="mod-def0c8e696c329b0"></a>
 ### Repeatable Trial Vaults
