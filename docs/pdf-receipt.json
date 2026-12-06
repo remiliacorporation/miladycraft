@@ -1,10 +1,10 @@
 {
   "builder_sha256": "d787f0e9cef5b39735a30d70bd478a34787dbd8313ee59a17be79186de9bc2ff",
-  "catalogue_sha256": "fc8f797090bf4d956bd1cd29a3da984d741616a0fa672fd77250439aad01a692",
+  "catalogue_sha256": "c3795433eaa103ad78e10d34d11fc6e6e4e3a43ac6bb5f2bb05148d869dfddf8",
   "engine": "This is LuaHBTeX, Version 1.22.0 (TeX Live 2025)",
-  "pdf_sha256": "e69ad55d9cfba6340f5189e4665821e5899916a7fe41ea119c637bebc93ef2dd",
+  "pdf_sha256": "57e099c6d585bf37c14a043415c4abc40e4a9916ad23e82392c9c9adf4e4f909",
   "renderer_sha256": "05a5d6e14bcf2a5a6dc08c93080d1822e6680b74c32b2fa51c8987b596f9a887",
   "schema": "smoothstone.pack_pdf.v1",
-  "source_sha256": "689f05376c0bd194ebffb879f1b47f1e6dd1e32dd6d215d1588daf7530be7aca",
+  "source_sha256": "333ad8858a87418b2d110c486d6155bcfbb3536976b2f2041ee994796f24ae40",
   "template_sha256": "c806af39728c63a714c6ec2d89d82e6eb4e94233081e7317a7ef0d4d9c441a43"
 }

@@ -134,7 +134,7 @@ key_iris.keybind.toggleShaders:key.keyboard.i
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_iris.keybind.wireframe:key.keyboard.unknown
 key_key.exposure.camera_controls:key.keyboard.unknown
-key_supplementaries.keybind.quiver:key.keyboard.n
+key_supplementaries.keybind.quiver:key.keyboard.n:ALT
 key_key.industrialforegoing.backpack.desc:key.keyboard.unknown
 key_key.sfm.more_info:key.keyboard.left.shift
 key_key.sfm.container_inspector.activation_key:key.keyboard.i:CONTROL
@@ -152,16 +152,6 @@ key_key.scholar.toggle_book_tools:key.keyboard.f1
 key_key.scholar.import_book:key.keyboard.unknown
 key_key.scholar.export_book:key.keyboard.unknown
 key_key.plonk.place:key.keyboard.p
-key_key.push_to_talk:key.keyboard.caps.lock
-key_key.whisper:key.keyboard.unknown
-key_key.mute_microphone:key.keyboard.m:ALT
-key_key.disable_voice_chat:key.keyboard.n:ALT
-key_key.hide_icons:key.keyboard.unknown
-key_key.voice_chat:key.keyboard.v
-key_key.voice_chat_settings:key.keyboard.unknown
-key_key.voice_chat_group:key.keyboard.unknown
-key_key.voice_chat_toggle_recording:key.keyboard.unknown
-key_key.voice_chat_adjust_volumes:key.keyboard.unknown
 key_key.trade_cycling.cycle_trades:key.keyboard.c
 key_nolijium.toggle_light_level_overlay:key.keyboard.f7
 key_key.sidekick.teleport:key.keyboard.unknown
@@ -187,7 +177,6 @@ key_key.sidekick.power.toggle.super_speed:key.keyboard.unknown
 key_key.sidekick.power.hold.super_speed:key.keyboard.unknown
 key_key.craftingslots.portable_crafting:key.keyboard.unknown
 key_key.craftingslots.back_to_inventory:key.keyboard.unknown
-key_key.open_muffler_gui:key.keyboard.unknown
 key_key.craftingtweaks.rotate:key.keyboard.unknown
 key_key.craftingtweaks.rotate_counter_clockwise:key.keyboard.unknown
 key_key.craftingtweaks.balance:key.keyboard.unknown
@@ -227,8 +216,7 @@ key_key.cataclysm.ability:key.keyboard.l
 key_key.cataclysm.helmet_ability:key.keyboard.unknown
 key_key.cataclysm.chestplate_ability:key.keyboard.y
 key_key.cataclysm.boots_ability:key.keyboard.unknown
-key_key.bridgingmod.toggle_bridging:key.keyboard.comma
-key_key.atlasviewer.open_viewer:key.keyboard.unknown
+key_key.bridgingmod.toggle_bridging:key.keyboard.apostrophe
 key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown
 key_artifacts.key.charm_of_shrinking.toggle:key.keyboard.unknown
 key_artifacts.key.charm_of_sinking.toggle:key.keyboard.unknown
@@ -257,7 +245,7 @@ key_key.irons_spellbooks.spell_quick_cast_12:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_13:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_14:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_15:key.keyboard.unknown
-key_key.buildinggadgets2.settings_menu:key.keyboard.g
+key_key.buildinggadgets2.settings_menu:key.keyboard.g:ALT
 key_key.buildinggadgets2.undo:key.keyboard.u
 key_key.buildinggadgets2.anchor:key.keyboard.h
 key_key.buildinggadgets2.range:key.keyboard.r
@@ -279,7 +267,7 @@ key_key.apotheosis.toggle_radial_mining:key.keyboard.o:CONTROL
 key_key.apotheosis.open_world_tier_select:key.keyboard.t:CONTROL
 key_key.apotheosis.link_item_to_chat:key.keyboard.unknown
 key_key.apotheosis.compare_equipment:key.keyboard.left.shift
-key_key.mekanism.mode:key.keyboard.n
+key_key.mekanism.mode:key.keyboard.m:ALT
 key_key.mekanism.head_mode:key.keyboard.unknown
 key_key.mekanism.chest_mode:key.keyboard.unknown
 key_key.mekanism.legs_mode:key.keyboard.unknown
@@ -307,7 +295,7 @@ key_key.immersive_aircraft.fallback_control_pull:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_control_push:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_use:key.keyboard.unknown
 key_key.immersive_aircraft.dismount:key.keyboard.r
-key_key.immersive_aircraft.boost:key.keyboard.b
+key_key.immersive_aircraft.boost:key.keyboard.unknown
 key_key.immersive_machinery.horn:key.keyboard.h
 key_key.bankstorage.togglebuildmode:key.keyboard.unknown
 key_key.bankstorage.cyclebuildmode:key.keyboard.unknown
@@ -328,7 +316,6 @@ key_key.ftbchunks.minimap.zoomOut:key.keyboard.minus
 key_key.ftbchunks.add_waypoint:key.keyboard.unknown
 key_key.ftbchunks.waypoint_manager:key.keyboard.unknown
 key_key.ftbquests.quests:key.keyboard.unknown
-key_key.simple_music_control.next_music_track:key.keyboard.page.down
 key_key.kubejs.kubedex:key.keyboard.unknown
 key_key.configured.open_mod_list:key.keyboard.unknown
 key_key.openManual:key.keyboard.f1
@@ -372,8 +359,12 @@ modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
 key_key.milady_dance.open_picker:key.keyboard.x
-key_key.miladyvoice.cycle_mode:key.keyboard.f10
-key_key.miladyvoice.deafen:key.keyboard.f8
-key_key.miladyvoice.mute:key.keyboard.apostrophe
-key_key.miladyvoice.open_menu:key.keyboard.semicolon
-key_key.miladyvoice.ptt:key.keyboard.caps.lock
+key_key.miladyvoice.cycle_mode:key.keyboard.g
+key_key.miladyvoice.deafen:key.keyboard.n
+key_key.miladyvoice.mute:key.keyboard.comma
+key_key.miladyvoice.open_menu:key.keyboard.period
+key_key.miladyvoice.ptt:key.keyboard.v
+key_key.milady_on_air.open_mixer:key.keyboard.semicolon
+key_key.milady_on_air.toggle_mute:key.keyboard.unknown
+key_key.tacz.melee.desc:key.keyboard.unknown
+key_key.tacz.zoom.desc:key.keyboard.unknown

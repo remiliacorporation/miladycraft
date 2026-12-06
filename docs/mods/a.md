@@ -823,30 +823,6 @@ Mod IDs and versions: atlas\_api 1.21.1-1.2.0.
 
 Source: atlas\_api-1.21.1-1.2.0.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
-<a id="mod-2d9f7c73827f354c"></a>
-### AtlasViewer
-
-**[9.2.0](https://www.curseforge.com/projects/633577/files/6088094)** · client only · [Source](https://www.curseforge.com/projects/633577) · [Pack entry](../../mods/atlasviewer.pw.toml)
-
-Ingame texture atlas viewer
-
-Description: [author page excerpt](https://www.curseforge.com/minecraft/mc-mods/atlasviewer), observed 2026-09-08 (project summary, not a version-specific claim).
-
-Author links: [https://www.curseforge.com/minecraft/mc-mods/atlasviewer](https://www.curseforge.com/minecraft/mc-mods/atlasviewer)
-
-Mod IDs and versions: atlasviewer 9.2.0.
-
-**Optional dependency of:** [FramedBlocks](f.md#mod-5579653fb727d7c9).
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| atlasviewer | neoforge | required | \[21.0.0-beta,) | client and server | runtime |
-| atlasviewer | minecraft | required | \[1.21, 1.22) | client and server | runtime |
-
-Source: AtlasViewer-neoforge-9.2.0.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
 <a id="mod-6069e3094535a5d2"></a>
 ### AttributeFix
 

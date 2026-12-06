@@ -29,10 +29,6 @@ file = "config/bcc-common.toml"
 hash = "76038f56040f7c9afb0cebe62a5a6673374b4e91a88acde36603e32abdf96ae9"
 
 [[files]]
-file = "config/betterdays-common.toml"
-hash = "235351026dadd2d5ea2b058ab6310b1092f6dec7d7226dcdade97d151c6d4256"
-
-[[files]]
 file = "config/clienttweaks-common.toml"
 hash = "b1f146dbb9a17a47d1be154c5c26cf6c2396cba5f97790a8f557d300d92210e7"
 
@@ -46,7 +42,7 @@ hash = "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a"
 
 [[files]]
 file = "config/default_files/options.txt"
-hash = "6bad9a872e73cf92c95fa95333efc4e59abc6458d840cad4edd6279c0a11dcc7"
+hash = "1781c7f6ee922f9be54f117e60d17a51dd10ca3686e608e4a028eeeabcefdc5f"
 
 [[files]]
 file = "config/desiredservers/desiredservers.json"
@@ -141,14 +137,6 @@ file = "config/sidekick.ini"
 hash = "f492b177c297ee8a8f1713ad898ec470616b992cbe80d2beecf21fdeeff2f25b"
 
 [[files]]
-file = "config/simple-rpc/server-entries.toml"
-hash = "c0f805a22438339d68aacf46339f6f9d47cd9737ab0a6e4c8af3b772f7028849"
-
-[[files]]
-file = "config/simple-rpc/simple-rpc.toml"
-hash = "94c78ed9d21698d153a64fcd004e9b082c3564158b5e884461e13535fff3b5b4"
-
-[[files]]
 file = "config/simplebackups-common.toml"
 hash = "b6af8c0adf33584f0e19ec926178ee5d51053ae2014f715716baf9194f6b5bb6"
 
@@ -158,11 +146,15 @@ hash = "11866e37fdcd966127a9e6b8f4759d7a0be7cbb49e67cc9e581ca9c7c8f32880"
 
 [[files]]
 file = "config/system_milady-startup.toml"
-hash = "e990e2e34fdf92d7e21d966c33e53a75445a6bd61ca16a491071717d302def01"
+hash = "3eb43b5924126329daaa706f730caedc438389dcb2ba5ddde4360c1ab5d52e29"
 
 [[files]]
 file = "config/system_milady/bindings/transporter-route-probes.bindings"
 hash = "48986e4856ad2115f1bb1231e705a739d7b8028b709bb3890f7667548cc5c886"
+
+[[files]]
+file = "config/system_milady/keybind-baseline.properties"
+hash = "5ddde7f51fcc51c1df615fa8e451e478d2c65cb944f39271f7bc3dd51bfd82c5"
 
 [[files]]
 file = "config/system_milady/launch.properties"
@@ -179,14 +171,6 @@ hash = "6c52249c560629b1cc7a5b4247d9e55e7e92f1923fcfcc37b6318b4d472e8355"
 [[files]]
 file = "config/tslatentitystatus-client.toml"
 hash = "982fb084d463bb00a7cc8094815d0d9466a54c94f5795fca53664b540e39ca07"
-
-[[files]]
-file = "config/voicechat/voicechat-client.properties"
-hash = "d13b961bace0f9a5f4f8b650547b0788d6bb7faa6d208bb43d51b6bc0b7c4037"
-
-[[files]]
-file = "config/voicechat/voicechat-server.properties"
-hash = "ddab6fcb752c6e62859ec4947069bf31f919445b26cd853dc11437e2f53dab5b"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -438,10 +422,6 @@ file = "local/ftbchunks/client-config.snbt"
 hash = "d41ad6ba994ee5a5407ba5fa3e4ecb30965a392f6cdf3b5f2559a51321ea67ff"
 
 [[files]]
-file = "mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar"
-hash = "79c8c96a83626147588edeea44fdecddaa5a76d346f3cbe417699586a3fb7d06"
-
-[[files]]
 file = "mods/accelerated-decay.pw.toml"
 hash = "0c31f109b6c4dca94a153fbdd827bbd5f96149fd5c7863ba0ba41fcab801afe0"
 metafile = true
@@ -597,11 +577,6 @@ hash = "8c6d5170ca4f3e42a3ff45ec2891a24fef98ab136f3e427fc34af23564d9e7dc"
 metafile = true
 
 [[files]]
-file = "mods/atlasviewer.pw.toml"
-hash = "52b346f578db2574d763a80498ff3009b271d4507a670a33c216e575eab4a6e8"
-metafile = true
-
-[[files]]
 file = "mods/attributefix.pw.toml"
 hash = "a445471ac6843bcf9fb76eabb4357de0357dfa7782be536a7827a26764fe45c1"
 metafile = true
@@ -659,11 +634,6 @@ metafile = true
 [[files]]
 file = "mods/better-title-screen.pw.toml"
 hash = "2b1c1051ef634b20c409b69494c44f2ced60cf19a1f98c74c8b436ef971fa54c"
-metafile = true
-
-[[files]]
-file = "mods/betterdays.pw.toml"
-hash = "72ca919be55dd04a4d8369ef530427382fe6c4e6df35c4d3d67fbf0ff365622f"
 metafile = true
 
 [[files]]
@@ -867,18 +837,8 @@ hash = "9942062b933fc042f551ff9539c81ca37ef8e97eec7d35f7800805a9d285b956"
 metafile = true
 
 [[files]]
-file = "mods/crash-assistant.pw.toml"
-hash = "8cb7ed61c9d40c9f60a3c7d360f7fba1e3902a75127a6377ce2f0733825982d0"
-metafile = true
-
-[[files]]
 file = "mods/crash-utilities.pw.toml"
 hash = "6457e8702c7c3d603e1e35252bf2388db4ec44c875209af3c4364a79f4c1709c"
-metafile = true
-
-[[files]]
-file = "mods/craterlib.pw.toml"
-hash = "de458df2b3c8254aac109a8f34dbefdf1a1945b09f231aa25ffc9c647c95a78a"
 metafile = true
 
 [[files]]
@@ -1052,11 +1012,6 @@ hash = "c21fdfb4055a25a2658c58995e0088f973b570c0c0b60e3bb8bf8291fa2a8e64"
 metafile = true
 
 [[files]]
-file = "mods/extreme-sound-muffler.pw.toml"
-hash = "c8dc552aab96bc9ab2fcaa0ae5a240f47ae828c934f8eeb5269cfe642ff8ceb5"
-metafile = true
-
-[[files]]
 file = "mods/falling-leaves-forge.pw.toml"
 hash = "f5b029566157fcc63dafcaef401b67821269547cb6fc014e4c0e7394796ea94f"
 metafile = true
@@ -1214,11 +1169,6 @@ metafile = true
 [[files]]
 file = "mods/glodium.pw.toml"
 hash = "9aafdd83668c1b903caf0245b0bf2de3bb743befaa78d39e74a95c9933d624ac"
-metafile = true
-
-[[files]]
-file = "mods/gnetum.pw.toml"
-hash = "dbfaef6b523d20768a843ca28f0de41912c6d0dc20a124e3bde35b304c0b1ead"
 metafile = true
 
 [[files]]
@@ -1507,6 +1457,16 @@ hash = "490c62f126037c9258c345e3f2a1c523f004179c7026072d9301391f9c5ecf75"
 metafile = true
 
 [[files]]
+file = "mods/milady-on-air.pw.toml"
+hash = "731cec59d3281a4518860e897f9d9bcdc3a019b0f63fedefe7e6de3a3b230395"
+metafile = true
+
+[[files]]
+file = "mods/miladyvoice.pw.toml"
+hash = "3e7d8bc3edd6a0d4a5eed717e4d91b874c9a1436dbd00b1550136b0ad12fa9da"
+metafile = true
+
+[[files]]
 file = "mods/misc-tweaks.pw.toml"
 hash = "4775390496a852f1bb9829e52166ec81c4c9cff8f753ee9eafb24bc1cb090a4f"
 metafile = true
@@ -1584,11 +1544,6 @@ metafile = true
 [[files]]
 file = "mods/neo-blahaj.pw.toml"
 hash = "367aa8af482db87d95e212088abc7d48c7872d64c794aa68cba125508454f34f"
-metafile = true
-
-[[files]]
-file = "mods/neoauth.pw.toml"
-hash = "5837e3d15efdd727d7c430494ddf46ed7f303376167ecb962f598aa18365b48d"
 metafile = true
 
 [[files]]
@@ -1782,6 +1737,11 @@ hash = "208de52370a896983814bd3f69ed0e2b46ca52d99603656562f3890f96d151da"
 metafile = true
 
 [[files]]
+file = "mods/reminet-connect.pw.toml"
+hash = "888da30dff12fb0499a75076c5f722b43f6987da1f126967542765303eae985a"
+metafile = true
+
+[[files]]
 file = "mods/repeatable-trial-vaults.pw.toml"
 hash = "ee0200fb345d843a7074fccd4f29566ad99d0dccef2a367df7ed323d7a6e8b5d"
 metafile = true
@@ -1877,28 +1837,8 @@ hash = "8cd22120886f2d33a664b8856c3e7265ef8846e9fb5a82d76e359b44412f56b5"
 metafile = true
 
 [[files]]
-file = "mods/simple-discord-link-bot-forge-fabric-spigot.pw.toml"
-hash = "9efb5beee9c3f2d4ad70a8c7b3b0280a5f9f6da576671a0534541c1e7fc28544"
-metafile = true
-
-[[files]]
-file = "mods/simple-discord-rpc.pw.toml"
-hash = "d404de58c0ccc04a52a9b8d9540b355ee7a77c9c88c58ab1b4ffbf07d0357e7c"
-metafile = true
-
-[[files]]
-file = "mods/simple-music-control.pw.toml"
-hash = "b6a3a48500f124713b521313c57898d36ea156d9b4d41a43ca0a21ad35c1a47a"
-metafile = true
-
-[[files]]
 file = "mods/simple-snowy-fix-forge-fabric.pw.toml"
 hash = "a77a5c811e89f70077c8a2fb72f6c77bebe018a3713d90266a4454fac4d1a8c4"
-metafile = true
-
-[[files]]
-file = "mods/simple-voice-chat.pw.toml"
-hash = "9e324cddedb5c8a25b577a4fcf23cb27e96ae4cb638b57854fac68dda294c20f"
 metafile = true
 
 [[files]]
@@ -1993,12 +1933,7 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "b15f1fc9f4ac4e21ef46b36c1354b178ea665d9ec8135d3b76e1f1ffd2aea652"
-metafile = true
-
-[[files]]
-file = "mods/tacz-1-21-1.pw.toml"
-hash = "8c1a3b4ed3e14490c8c8e1cfe7f000d25727290cd1dd26ce41b029c396f4e885"
+hash = "9c451a9c5a181c2f2e8c1962e745c06b14f0b3af7ba2037b16c1feb9e4c1773b"
 metafile = true
 
 [[files]]
@@ -2019,6 +1954,11 @@ metafile = true
 [[files]]
 file = "mods/theobsidianboat.pw.toml"
 hash = "9980ad99eadf8fe8688c25c8846185cc5fd5bb5ff61516f0f0b932818773574e"
+metafile = true
+
+[[files]]
+file = "mods/timeless-and-classics-zero.pw.toml"
+hash = "e0efef74659a72db9107493d61b70aff4fce30f29c6a751c04d8cf9d40b0d57d"
 metafile = true
 
 [[files]]
@@ -2216,7 +2156,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "options.txt"
-hash = "f37b4aecd453dc5d7e04ac3b52e6309837b409f41e637ff4f4f8e8b37127b4c1"
+hash = "04f5020d65e522ef3f4e59ef6842d67619df9c31b9d79d0103718d403724e2c1"
 preserve = true
 
 [[files]]

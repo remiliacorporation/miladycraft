@@ -519,21 +519,3 @@ Mod IDs and versions: extendedae 1.21-2.2.41-neoforge.
 **Bundled modules:** ae2wtlib\_api 19.2.0.
 
 Source: ExtendedAE-1.21-2.2.41-neoforge.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
-<a id="mod-9f87eb92c2afbd2e"></a>
-### Extreme sound muffler - (Neo)Forge
-
-**[3.57](https://www.curseforge.com/projects/363363/files/9039351)** · client and server · [Source](https://www.curseforge.com/projects/363363) · [Pack entry](../../mods/extreme-sound-muffler.pw.toml)
-
-This mod allows you to muffle (almost) any sound selectively, allowing you to choose the volume of the sound you want between mute and 90%. This mod also works Clientside only.
-
-Mod IDs and versions: extremesoundmuffler 3.57.
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| extremesoundmuffler | neoforge | required | \[21.0.143,) | client and server | runtime |
-| extremesoundmuffler | minecraft | required | \[1.21, 1.21.1) | client and server | runtime |
-
-Source: ExtremeSoundMuffler-3.57\_NeoForge-1.21.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.

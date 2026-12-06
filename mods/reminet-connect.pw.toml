@@ -1,0 +1,8 @@
+name = "RemiNET Connect"
+filename = "reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar"
+side = "both"
+
+[download]
+url = "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar"
+hash-format = "sha512"
+hash = "f12844bcd6c93608aca1d112e6fe44a451911141c6f9ad9ab24ad31bdac402dff504802c66d9ed8b0cd6fda4fc646596cb6532a2592a43361b9600778d26e3d9"

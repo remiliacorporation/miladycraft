@@ -2,6 +2,34 @@
 
 [Catalogue index](../../MODLIST.md) · [Captured metadata](../catalogue.json)
 
+<a id="mod-369405033fb34bf9"></a>
+### \[TaCZ\] Timeless and Classics Zero Guns
+
+**[1.2.0-hotfix](https://www.curseforge.com/projects/1028108/files/9623169)** · client and server · [Source](https://www.curseforge.com/projects/1028108) · [Pack entry](../../mods/timeless-and-classics-zero.pw.toml)
+
+Description not declared in the shipped descriptor.
+
+Mod IDs and versions: tacz 1.2.0-hotfix.
+
+**Dependencies and integrations**
+
+| From | Dependency | Kind | Version range | Side | Found in pack |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| simplebedrockmodel (bundled) | acceleratedrendering | optional | \[1.0.8,) | client only | not indexed |
+
+**Runtime constraints**
+
+| From | Dependency | Kind | Version range | Side | Found in pack |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| tacz | neoforge | required | \[21,) | client and server | runtime |
+| tacz | minecraft | required | \[1.21.1\] | client and server | runtime |
+| simplebedrockmodel (bundled) | neoforge | required | \[21,) | client and server | runtime |
+| simplebedrockmodel (bundled) | minecraft | required | \[1.21.1,1.22) | client and server | runtime |
+
+**Bundled modules:** simplebedrockmodel 2.6.3-neoforge-mc1.21.1.
+
+Source: tacz-neoforge-1.21.1-1.2.0-hotfix.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
+
 <a id="mod-d8cd5b13b4a6f483"></a>
 ### Tank Storage
 

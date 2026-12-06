@@ -319,14 +319,14 @@ Author links: [https://www.curseforge.com/minecraft/mc-mods/framedblocks](https:
 
 Mod IDs and versions: framedblocks 10.6.3.
 
-**Optional integrations:** [Athena](a.md#mod-3e9f570d9ccec11e), [AtlasViewer](a.md#mod-2d9f7c73827f354c), buildinggadgets (not in this catalogue), create (not in this catalogue), diagonalblocks (not in this catalogue), emi (not in this catalogue), [Just Enough Items (JEI)](j.md#mod-1004006ccdc38261), rei (not in this catalogue), [Amendments](a.md#mod-bd590d768da86c55), [Applied Energistics 2](a.md#mod-86db8a3a805756c2), [Searchables](s.md#mod-5680b1c16b1b0611), additionalplacements (not in this catalogue).
+**Optional integrations:** [Athena](a.md#mod-3e9f570d9ccec11e), atlasviewer (not in this catalogue), buildinggadgets (not in this catalogue), create (not in this catalogue), diagonalblocks (not in this catalogue), emi (not in this catalogue), [Just Enough Items (JEI)](j.md#mod-1004006ccdc38261), rei (not in this catalogue), [Amendments](a.md#mod-bd590d768da86c55), [Applied Energistics 2](a.md#mod-86db8a3a805756c2), [Searchables](s.md#mod-5680b1c16b1b0611), additionalplacements (not in this catalogue).
 
 **Dependencies and integrations**
 
 | From | Dependency | Kind | Version range | Side | Found in pack |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | framedblocks | athena | optional | \[4.0.0,) | client only | [Athena](a.md#mod-3e9f570d9ccec11e) |
-| framedblocks | atlasviewer | optional | \[9.1.0,) | client only | [AtlasViewer](a.md#mod-2d9f7c73827f354c) |
+| framedblocks | atlasviewer | optional | \[9.1.0,) | client only | not indexed |
 | framedblocks | buildinggadgets | optional | \[3.14.0,) | client and server | not indexed |
 | framedblocks | create | optional | \[6.0.2,) | client and server | not indexed |
 | framedblocks | diagonalblocks | optional | \[21.1.0,) | client and server | not indexed |
@@ -690,7 +690,7 @@ Mod IDs and versions: fzzy\_config 0.7.7+1.21+neoforge.
 
 **Requires:** [Kotlin for Forge (bundled)](k.md#mod-4fa3a40ab0884ca8).
 
-**Used by:** [Immersive Paintings](i.md#mod-b902f0e528d3fa54), [Misc Tweaks](m.md#mod-169b4446445d3424), [Simple Music Control](s.md#mod-0774b3f3043176d4).
+**Used by:** [Immersive Paintings](i.md#mod-b902f0e528d3fa54), [Misc Tweaks](m.md#mod-169b4446445d3424).
 
 **Dependencies and integrations**
 

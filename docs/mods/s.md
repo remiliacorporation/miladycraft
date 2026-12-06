@@ -237,91 +237,6 @@ Mod IDs and versions: simple\_creative\_menu 1.0.0.
 
 Source: simple\_creative\_menu-1.21.1-1.0.0.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
-<a id="mod-77666bc0f27a57be"></a>
-### Simple Discord Link Bot
-
-**[3.4.5](https://www.curseforge.com/projects/541320/files/8884966)** · server only · [Source](https://www.curseforge.com/projects/541320) · [Pack entry](../../mods/simple-discord-link-bot-forge-fabric-spigot.pw.toml)
-
-A simple Minecraft to Discord Chat bot with Whitelisting
-
-Mod IDs and versions: sdlink 3.4.5.
-
-**Requires:** [CraterLib](c.md#mod-5c55c31c7f9f8444).
-
-**Dependencies and integrations**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| sdlink | craterlib | required | \[3.1,) | server only | [CraterLib](c.md#mod-5c55c31c7f9f8444) |
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| sdlink | neoforge | required | \[20.4,) | client and server | runtime |
-| sdlink | minecraft | required | \[1.20.4,) | client and server | runtime |
-
-Source: SimpleDiscordLink-Universal-3.4.5.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
-<a id="mod-77afefd7a385e1aa"></a>
-### Simple Discord RPC
-
-**[4.1.3+release.0](https://www.curseforge.com/projects/411816/files/8489200)** · client only · [Source](https://www.curseforge.com/projects/411816) · [Pack entry](../../mods/simple-discord-rpc.pw.toml)
-
-A simple discord RPC plugin for modpacks
-
-Author links: [https://www.curseforge.com/minecraft/mc-mods/simple-discord-rpc/](https://www.curseforge.com/minecraft/mc-mods/simple-discord-rpc/)
-
-Mod IDs and versions: simplerpc 4.1.3+release.0.
-
-**Requires:** [CraterLib](c.md#mod-5c55c31c7f9f8444).
-
-**Dependencies and integrations**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| simplerpc | craterlib | required | \[3.0,) | client only | [CraterLib](c.md#mod-5c55c31c7f9f8444) |
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| simplerpc | neoforge | required | \[18.2,) | client and server | runtime |
-| simplerpc | minecraft | required | \[1.18.2,) | client and server | runtime |
-
-Source: SimpleRPC-4.1.4.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
-<a id="mod-0774b3f3043176d4"></a>
-### Simple Music Control
-
-**[1.5.5](https://www.curseforge.com/projects/1185599/files/9130406)** · client and server · [Source](https://www.curseforge.com/projects/1185599) · [Pack entry](../../mods/simple-music-control.pw.toml)
-
-Reduced delay between music tracks, next track keybind, creative music in survival, stop music on jukebox play
-
-Author links: [https://modrinth.com/mod/simple-music-control](https://modrinth.com/mod/simple-music-control)
-
-Mod IDs and versions: simple\_music\_control 1.5.5.
-
-**Requires:** [Fzzy Config](f.md#mod-22255d7f3d4964f7).
-
-**Optional integrations:** sodium (not in this catalogue).
-
-**Dependencies and integrations**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| simple\_music\_control | fzzy\_config | required | \[0.7.6,) | client and server | [Fzzy Config](f.md#mod-22255d7f3d4964f7) |
-| simple\_music\_control | sodium | optional | \[0.8.12,) | client and server | not indexed |
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| simple\_music\_control | neoforge | required | \[21,) | client and server | runtime |
-| simple\_music\_control | minecraft | required | \[1.21, 1.21.1\] | client and server | runtime |
-
-Source: simple\_music\_control-neoforge-1.5.5+1.21.1.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
 <a id="mod-c48ea8be461218e8"></a>
 ### Simple Snowy Fix (Forge / Fabric)
 
@@ -339,34 +254,6 @@ Mod IDs and versions: simple\_snowy\_fix 2.2.1.
 | simple\_snowy\_fix | minecraft | required | \[1.21.1,) | client and server | runtime |
 
 Source: simple\_snowy\_fix-1.21.1-1.21.11-2.2.1-neoforge.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
-<a id="mod-e336c745a872cb1e"></a>
-### Simple Voice Chat
-
-**[1.21.1-2.6.24; 2.6.24](https://www.curseforge.com/projects/416089/files/8928478)** · client and server · [Source](https://www.curseforge.com/projects/416089) · [Pack entry](../../mods/simple-voice-chat.pw.toml)
-
-A working voice chat in Minecraft! The Simple Voice Chat API
-
-Author links: [https://modrepo.de/minecraft/voicechat/overview](https://modrepo.de/minecraft/voicechat/overview) · [https://voicechat.modrepo.de/](https://voicechat.modrepo.de/)
-
-Mod IDs and versions: voicechat 1.21.1-2.6.24, voicechat\_api 2.6.24.
-
-**Optional integrations:** [Cloth Config API (Fabric/Forge/NeoForge)](c.md#mod-54d6ef2c3b5058aa).
-
-**Dependencies and integrations**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| voicechat | cloth\_config | optional | \[15.0.127,) | client and server | [Cloth Config API (Fabric/Forge/NeoForge)](c.md#mod-54d6ef2c3b5058aa) |
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| voicechat | neoforge | required | \[21.0.0-beta,) | client and server | runtime |
-| voicechat | minecraft | required | \[1.21,1.21.1\] | client and server | runtime |
-
-Source: voicechat-neoforge-1.21.1-2.6.24.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
 <a id="mod-021b109fb7579d50"></a>
 ### Smart Completion
@@ -805,11 +692,11 @@ Source: suppsquared-neoforge-1.21-1.2.18.jar · META-INF/neoforge.mods.toml. Exa
 <a id="mod-b31336618d3e276c"></a>
 ### System Milady
 
-**[0.1.0-alpha.15](https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.15/system_milady-neoforge-1.21.1-0.1.0-alpha.15.jar)** · client and server · [Source](https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.15/system_milady-neoforge-1.21.1-0.1.0-alpha.15.jar) · [Pack entry](../../mods/system-milady.pw.toml)
+**[0.1.0-alpha.23](https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.23/system_milady-neoforge-1.21.1-0.1.0-alpha.23.jar)** · client and server · [Source](https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.23/system_milady-neoforge-1.21.1-0.1.0-alpha.23.jar) · [Pack entry](../../mods/system-milady.pw.toml)
 
 Scaling runtime for heavily modded NeoForge servers.
 
-Mod IDs and versions: system\_milady 0.1.0-alpha.15.
+Mod IDs and versions: system\_milady 0.1.0-alpha.23.
 
 **Runtime constraints**
 
@@ -818,4 +705,4 @@ Mod IDs and versions: system\_milady 0.1.0-alpha.15.
 | system\_milady | neoforge | required | \[21.1.264,21.2) | server only | runtime |
 | system\_milady | minecraft | required | \[1.21.1,1.21.2) | server only | runtime |
 
-Source: system\_milady-neoforge-1.21.1-0.1.0-alpha.15.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
+Source: system\_milady-neoforge-1.21.1-0.1.0-alpha.23.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.

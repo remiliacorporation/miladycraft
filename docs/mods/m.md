@@ -142,11 +142,11 @@ Source: MekanismGenerators-1.21.1-10.7.19.85.jar · META-INF/neoforge.mods.toml.
 <a id="mod-7138a5eba96ff51d"></a>
 ### Milady On-Air
 
-**[0.1.0-alpha.1](../../mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar)** · client and server · [Source](../../mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar) · [Pack entry](../../mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar)
+**[0.1.0-alpha.17](https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.17/milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar)** · client and server · [Source](https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.17/milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar) · [Pack entry](../../mods/milady-on-air.pw.toml)
 
-A server-authoritative resizable in-world theatre block for watching Kick streams together.
+Server-authoritative in-world theatre screens, invisible 3D Ballroom speakers, and composable protocol-level media streaming powered by minkcast.
 
-Mod IDs and versions: milady\_on\_air 0.1.0-alpha.1.
+Mod IDs and versions: milady\_on\_air 0.1.0-alpha.17.
 
 **Runtime constraints**
 
@@ -155,7 +155,25 @@ Mod IDs and versions: milady\_on\_air 0.1.0-alpha.1.
 | milady\_on\_air | neoforge | required | \[21.1.244,21.2) | client and server | runtime |
 | milady\_on\_air | minecraft | required | \[1.21.1,1.21.2) | client and server | runtime |
 
-Source: Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
+Source: milady\_on\_air-neoforge-1.21.1-0.1.0-alpha.17.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
+
+<a id="mod-4190a795ed43efe6"></a>
+### MiladyVoice
+
+**[0.1.0-alpha.15](https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.15/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar)** · client and server · [Source](https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.15/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar) · [Pack entry](../../mods/miladyvoice.pw.toml)
+
+Scalable 500-player proximity voice chat mod with howl-derived 3D/FDN reverb DSP and psychoacoustic Top-K spatial SFU.
+
+Mod IDs and versions: miladyvoice 0.1.0-alpha.15.
+
+**Runtime constraints**
+
+| From | Dependency | Kind | Version range | Side | Found in pack |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| miladyvoice | neoforge | required | \[21.1.244,21.2) | client and server | runtime |
+| miladyvoice | minecraft | required | \[1.21.1,1.21.2) | client and server | runtime |
+
+Source: miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
 <a id="mod-169b4446445d3424"></a>
 ### Misc Tweaks

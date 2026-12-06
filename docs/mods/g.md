@@ -119,26 +119,6 @@ Mod IDs and versions: glodium 1.21-2.2-neoforge.
 
 Source: Glodium-1.21-2.2-neoforge.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
-<a id="mod-53cc5dd0fbc2447c"></a>
-### Gnetum
-
-**[3.3.6](https://www.curseforge.com/projects/1220460/files/8312039)** · client only · [Source](https://www.curseforge.com/projects/1220460) · [Pack entry](../../mods/gnetum.pw.toml)
-
-Minecraft mod that distributes HUD updates over multiple frames to improve performance.
-
-Author links: [https://www.curseforge.com/minecraft/mc-mods/gnetum/](https://www.curseforge.com/minecraft/mc-mods/gnetum/)
-
-Mod IDs and versions: gnetum 3.3.6.
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| gnetum | neoforge | required | \[21.1.0,) | client and server | runtime |
-| gnetum | minecraft | required | \[1.21.1,1.21.2) | client and server | runtime |
-
-Source: gnetum-3.3.6.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
 <a id="mod-a17d99fae9e9866b"></a>
 ### GuideME
 

@@ -2,64 +2,6 @@
   "artifacts": [
     {
       "download": {
-        "hash": "79c8c96a83626147588edeea44fdecddaa5a76d346f3cbe417699586a3fb7d06",
-        "hash-format": "sha256"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: milady_on_air\r\nSpecification-Vendor: virtualonno\r\nSpecification-Version: 0.1.0-alpha.1\r\nImplementation-Title: Milady On-Air\r\nImplementation-Version: 0.1.0-alpha.1\r\nImplementation-Vendor: virtualonno\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "0e0678efac78906cdff15a377cf71dc0052d283d6f12ccea975849935665feb6"
-        },
-        {
-          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nlicense=\"LGPL-3.0-or-later\"\n\n[[mods]]\nmodId=\"milady_on_air\"\nversion=\"0.1.0-alpha.1\"\ndisplayName=\"Milady On-Air\"\nauthors=\"virtualonno\"\ndisplayTest=\"MATCH_VERSION\"\ndescription='''A server-authoritative resizable in-world theatre block for watching Kick streams together.'''\n\n[[dependencies.milady_on_air]]\nmodId=\"neoforge\"\ntype=\"required\"\nversionRange=\"[21.1.244,21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n[[dependencies.milady_on_air]]\nmodId=\"minecraft\"\ntype=\"required\"\nversionRange=\"[1.21.1,1.21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "92358be26711c1b553b0e6319d446e208d5e1d05ae423215edf1d2ffaf772cc3"
-        }
-      ],
-      "filename": "Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar",
-      "key": "local-mod:milady_on_air",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21.1.244,21.2)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21.1,1.21.2)",
-              "side": "both"
-            }
-          ],
-          "description": "A server-authoritative resizable in-world theatre block for watching Kick streams together.",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "",
-          "id": "milady_on_air",
-          "issues": "",
-          "name": "Milady On-Air",
-          "version": "0.1.0-alpha.1"
-        }
-      ],
-      "name": "Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal",
-      "optional": {},
-      "page": "mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar",
-      "path": "mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar",
-      "pinned": false,
-      "provider_version": "",
-      "release": "mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar",
-      "sha256": "79c8c96a83626147588edeea44fdecddaa5a76d346f3cbe417699586a3fb7d06",
-      "side": "both"
-    },
-    {
-      "download": {
         "hash": "b023fe4daf1379f0f4233bea02ba112f3854db3e",
         "hash-format": "sha1",
         "mode": "metadata:curseforge"
@@ -2391,71 +2333,6 @@
       "side": "both"
     },
     {
-      "description_source": {
-        "excerpt": "Ingame texture atlas viewer",
-        "excerpt_sha256": "9ee8d2a6cbcfd5311e8ec130005660c6de56d2e0f8f6d5de36991ff0085f2931",
-        "observed": "2026-09-08",
-        "url": "https://www.curseforge.com/minecraft/mc-mods/atlasviewer"
-      },
-      "download": {
-        "hash": "3ac0df359df97769eaf7fa20848d9e7650ba917b",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: AtlasViewer\r\nSpecification-Vendor: XFactHD\r\nImplementation-Title: neoforge\r\nImplementation-Vendor: XFactHD\r\nBuilt-On-Minecraft: 1.21\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "b61ff1606d86851bc489e620eccd95f41277d4930a33cbad8fa61f54a321801d"
-        },
-        {
-          "body": "modLoader=\"javafml\"\nloaderVersion=\"[1,)\"\nlicense=\"LGPL v2.1\"\nissueTrackerURL=\"https://github.com/XFactHD/AtlasViewer/issues\"\n\n[[mods]]\n\tmodId=\"atlasviewer\"\n\tversion=\"9.2.0\"\n\tdisplayName=\"AtlasViewer\"\n\tdisplayURL=\"https://www.curseforge.com/minecraft/mc-mods/atlasviewer\"\n\tlogoFile= \"logo.png\"\n\tauthors=\"XFactHD\"\n    displayTest=\"IGNORE_ALL_VERSION\"\n\tdescription='''\n\t'''\n\n[[mixins]]\n    config=\"atlasviewer.mixin.json\"\n\n[[mixins]]\n    config=\"atlasviewer.neoforge.mixin.json\"\n\n[[dependencies.atlasviewer]]\n    modId=\"neoforge\"\n    type=\"required\"\n    versionRange=\"[21.0.0-beta,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.atlasviewer]]\n    modId=\"minecraft\"\n    type=\"required\"\n    versionRange=\"[1.21, 1.22)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "de9cb5eafee59a6bffc464a19cd2d9d7e6dcbe9c87fa104e8eec50b832d198f3"
-        }
-      ],
-      "filename": "AtlasViewer-neoforge-9.2.0.jar",
-      "key": "curseforge:633577",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21.0.0-beta,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21, 1.22)",
-              "side": "both"
-            }
-          ],
-          "description": "\t",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://www.curseforge.com/minecraft/mc-mods/atlasviewer",
-          "id": "atlasviewer",
-          "issues": "https://github.com/XFactHD/AtlasViewer/issues",
-          "name": "AtlasViewer",
-          "version": "9.2.0"
-        }
-      ],
-      "name": "AtlasViewer",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/633577",
-      "path": "mods/atlasviewer.pw.toml",
-      "pinned": false,
-      "provider_version": "6088094",
-      "release": "https://www.curseforge.com/projects/633577/files/6088094",
-      "sha256": "119545a55199c81dccb3782b6003db03256521cdc140e9212a98c2a97135df17",
-      "side": "client"
-    },
-    {
       "download": {
         "hash": "7aae849f6d2a6cb1368227407ea5deb552e100ba",
         "hash-format": "sha1",
@@ -3296,113 +3173,6 @@
       "release": "https://www.curseforge.com/projects/224223/files/5429697",
       "sha256": "f6948557e7fa559cb724a32430667dfba4e2c538b6394ff10a16f4e0f0ead191",
       "side": "client"
-    },
-    {
-      "download": {
-        "hash": "0beeb796055f8abdebb9304fe26b655068a52a9c",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: BetterDays\r\nSpecification-Vendor: wendall911\r\nSpecification-Version: 3.3.6.3-NEOFORGE\r\nImplementation-Title: NeoForge\r\nImplementation-Version: 3.3.6.3-NEOFORGE\r\nImplementation-Vendor: wendall911\r\nImplementation-Timestamp: 2026-04-24T11:07:06-0700\r\nTimestamp: 1777054026119\r\nBuilt-On-Java: 21.0.10+7 (Red Hat, Inc.)\r\nBuild-On-Minecraft: 1.21.1\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "d0138397c7a5a3e8232bb8b0fc97aca4bd2e06e07da2b707a0490bc7679dd83b"
-        },
-        {
-          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nlicense=\"LGPL-3.0-or-later\"\nissueTrackerURL=\"https://github.com/wendall911/BetterDays/issues\"\n[[mods]]\n    modId=\"betterdays\"\n    version=\"3.3.6.3\"\n    displayName=\"BetterDays\"\n    updateJSONURL=\"https://raw.githubusercontent.com/wendall911/BetterDays/1.21.1/files/updates.json\"\n    displayURL=\"https://github.com/wendall911/BetterDays\"\n    logoFile=\"betterdays_icon.png\"\n    authors=\"wendall911\"\n    credits=\"DuckyCrayfish, Illusive Soulworks\"\n    description='''\n    Gives you control over the passage of time by allowing you to customize the length of the day-night cycle and alters the Minecraft sleep mechanic by accelerating the speed of time.\n    '''\n[[dependencies.betterdays]]\n    modId=\"neoforge\"\n    type=\"required\"\n    versionRange=\"[4,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n[[dependencies.betterdays]]\n    modId=\"minecraft\"\n    type=\"required\"\n    versionRange=\"[1.21.1, 1.21.2)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n[[dependencies.betterdays]]\n    modId=\"whitenoise\"\n    type=\"required\"\n    versionRange=\"[2.2.0,3.0.0)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "1e49691bd8e9102104db631878af3faabe289b2da73c6f40af4dca2432805c9b"
-        },
-        {
-          "body": "{\n  \"jars\": [\n    {\n      \"identifier\": {\n        \"group\": \"technology.roughness.whitenoise\",\n        \"artifact\": \"whitenoise-1.21.1-neoforge\"\n      },\n      \"version\": {\n        \"range\": \"[2.2.0,)\",\n        \"artifactVersion\": \"2.2.0\"\n      },\n      \"path\": \"META-INF/jarjar/whitenoise-1.21.1-neoforge-2.2.0.jar\",\n      \"isObfuscated\": false\n    }\n  ]\n}\n",
-          "path": "META-INF/jarjar/metadata.json",
-          "sha256": "6fad6581298a34311b934d9c6c1ed89f106001ec6991c1f724824f30f789b9ec"
-        },
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: WhiteNoise\r\nSpecification-Vendor: wendall911\r\nSpecification-Version: 2.2.0\r\nImplementation-Title: NeoForge\r\nImplementation-Version: 2.2.0\r\nImplementation-Vendor: wendall911\r\nImplementation-Timestamp: 2026-04-24T09:38:50-0700\r\nTimestamp: 1777048730717\r\nBuilt-On-Java: 21.0.10+7 (Red Hat, Inc.)\r\nBuild-On-Minecraft: 1.21.1\r\n\r\n",
-          "path": "META-INF/jarjar/whitenoise-1.21.1-neoforge-2.2.0.jar!/META-INF/MANIFEST.MF",
-          "sha256": "269e37693b33998c3a104f8186b6fd8ef1b7cc0c994a114b480dd1a01d9e5652"
-        },
-        {
-          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nlicense=\"LGPL-2.1-only\"\nissueTrackerURL=\"https://github.com/wendall911/WhiteNoise/issues\"\n[[mods]]\n    modId=\"whitenoise\"\n    version=\"2.2.0\"\n    displayName=\"WhiteNoise\"\n    displayURL=\"https://github.com/wendall911/WhiteNoise\"\n    logoFile=\"whitenoise_icon.png\"\n    authors=\"wendall911\"\n    credits=\"Illusive Soulworks\"\n    description='''\n    Cross-platform library for wendall911's mods.\n    '''\n[[dependencies.whitenoise]]\n    modId=\"neoforge\"\n    type=\"required\"\n    versionRange=\"[4,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n[[dependencies.whitenoise]]\n    modId=\"minecraft\"\n    type=\"required\"\n    versionRange=\"[1.21.1, 1.21.2)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n",
-          "path": "META-INF/jarjar/whitenoise-1.21.1-neoforge-2.2.0.jar!/META-INF/neoforge.mods.toml",
-          "sha256": "76ad0d6dd5c44177ed17003f90d83f26440b720446fa13ca29586b700c0eb400"
-        }
-      ],
-      "filename": "betterdays-1.21.1-3.3.6.3-NEOFORGE.jar",
-      "key": "curseforge:895618",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[4,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21.1, 1.21.2)",
-              "side": "both"
-            },
-            {
-              "id": "whitenoise",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[2.2.0,3.0.0)",
-              "side": "both"
-            }
-          ],
-          "description": "    Gives you control over the passage of time by allowing you to customize the length of the day-night cycle and alters the Minecraft sleep mechanic by accelerating the speed of time.\n    ",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://github.com/wendall911/BetterDays",
-          "id": "betterdays",
-          "issues": "https://github.com/wendall911/BetterDays/issues",
-          "name": "BetterDays",
-          "version": "3.3.6.3"
-        },
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[4,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21.1, 1.21.2)",
-              "side": "both"
-            }
-          ],
-          "description": "    Cross-platform library for wendall911's mods.\n    ",
-          "descriptor": "META-INF/jarjar/whitenoise-1.21.1-neoforge-2.2.0.jar!/META-INF/neoforge.mods.toml",
-          "embedded": true,
-          "homepage": "https://github.com/wendall911/WhiteNoise",
-          "id": "whitenoise",
-          "issues": "https://github.com/wendall911/WhiteNoise/issues",
-          "name": "WhiteNoise",
-          "version": "2.2.0"
-        }
-      ],
-      "name": "Better Days",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/895618",
-      "path": "mods/betterdays.pw.toml",
-      "pinned": false,
-      "provider_version": "7978626",
-      "release": "https://www.curseforge.com/projects/895618/files/7978626",
-      "sha256": "03acad0637dd5d86361178eb3e87ad8f2ed965e9c84514df4dc4228bb24aa2aa",
-      "side": "both"
     },
     {
       "download": {
@@ -6082,65 +5852,6 @@
     },
     {
       "download": {
-        "hash": "ec9e35065ce3a49ecec6bd6ff7fec6992476f7bb",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: Crash Assistant\r\nSpecification-Vendor: KostromDan\r\nSpecification-Version: 1.11.12\r\nImplementation-Title: neoforge_coremod\r\nImplementation-Version: 1.11.12\r\nImplementation-Vendor: KostromDan\r\nBuilt-On-Minecraft: 1.21.1\r\nAutomatic-Module-Name: dev.kostromdan.mods.crash_assistant.core_mod\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "a7bb541bead55a98ba5cc74baa29da4b00d1f958248417fb1c60187411bf2314"
-        },
-        {
-          "body": "modLoader = \"javafml\" #mandatory\nloaderVersion = \"[3,)\" #mandatory\nlicense = \"KostromDan's Modded Minecraft License (Version 1.1.3)\" # Review your options at https://choosealicense.com/.\nissueTrackerURL=\"https://github.com/KostromDan/Crash-Assistant/issues\"\n[[mods]] #mandatory\nmodId = \"crash_assistant\" #mandatory\nversion = \"1.11.12\" #mandatory\ndisplayName = \"Crash Assistant\" #mandatory\n#updateJSONURL=\"https://change.me.example.invalid/updates.json\" #optional (see https://docs.neoforged.net/docs/misc/updatechecker/)\n#displayURL=\"https://change.me.to.your.mods.homepage.example.invalid/\" #optional (displayed in the mod UI)\nlogoFile=\"crash_assistant_logo.png\" #optional\ncredits=\"\" #optional\nauthors = \"KostromDan\" #optional\ndescription = '''Shows a GUI after Minecraft crashes, immediately showing all affected logs, crash reports, or hs_err files. Provides a one-click solution to upload them, copy the link, and perform other actions for easier reporting, debugging, and troubleshooting, like analysis log for the most common crash reasons.''' #mandatory (Supports multiline text)\n[[mixins]]\nconfig = \"crash_assistant.mixins.json\"\n[[mixins]]\nconfig = \"crash_assistant.neoforge.mixins.json\"\n[[dependencies.crash_assistant]] #optional\nmodId = \"neoforge\" #mandatory\ntype=\"required\" #mandatory (Can be one of \"required\", \"optional\", \"incompatible\" or \"discouraged\")\nversionRange = \"[20.6,)\" #mandatory\nordering = \"NONE\" # The order that this dependency should load in relation to your mod, required to be either 'BEFORE' or 'AFTER' if the dependency is not mandatory\nside = \"BOTH\" # Side this dependency is applied on - 'BOTH', 'CLIENT' or 'SERVER'\n[[dependencies.crash_assistant]]\nmodId = \"minecraft\"\ntype=\"required\" #mandatory (Can be one of \"required\", \"optional\", \"incompatible\" or \"discouraged\")\nversionRange = \"[1.20.6, 1.21.4]\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n# Features are specific properties of the game environment, that you may want to declare you require. This example declares\n# that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't\n# stop your mod loading on the server for example.\n#[features.crash_assistant]\n#openGLVersion=\"[3.2,)\"\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "43c474728a1fa14a16370b3bcb550d18d78b6ae240fc944d5146330d2374befe"
-        }
-      ],
-      "filename": "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
-      "key": "curseforge:1154099",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[20.6,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.20.6, 1.21.4]",
-              "side": "both"
-            }
-          ],
-          "description": "Shows a GUI after Minecraft crashes, immediately showing all affected logs, crash reports, or hs_err files. Provides a one-click solution to upload them, copy the link, and perform other actions for easier reporting, debugging, and troubleshooting, like analysis log for the most common crash reasons.",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "",
-          "id": "crash_assistant",
-          "issues": "https://github.com/KostromDan/Crash-Assistant/issues",
-          "name": "Crash Assistant",
-          "version": "1.11.12"
-        }
-      ],
-      "name": "Crash Assistant",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/1154099",
-      "path": "mods/crash-assistant.pw.toml",
-      "pinned": false,
-      "provider_version": "8636685",
-      "release": "https://www.curseforge.com/projects/1154099/files/8636685",
-      "sha256": "42f582333ffe61366e68a9320d3c205153f2fdc5b53ad715b01543f85828e6b0",
-      "side": "client"
-    },
-    {
-      "download": {
         "hash": "5117a448b0611f60fbe743a4a631e431dd31740e",
         "hash-format": "sha1",
         "mode": "metadata:curseforge"
@@ -6196,65 +5907,6 @@
       "provider_version": "5993450",
       "release": "https://www.curseforge.com/projects/371813/files/5993450",
       "sha256": "67a47d02f7f7c8b291e920416eb96242bd48f0cbc50f947adb439c4212ea39f9",
-      "side": "both"
-    },
-    {
-      "download": {
-        "hash": "b20a3a2ada7f1dbd6e6413e6a287a12f1b53ff66",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: CraterLib\r\nSpecification-Version: 3.1.3\r\nImplementation-Title: Neoforge\r\nImplementation-Version: 3.1.3\r\nImplementation-Timestamp: Tue Sep 15 07:18:42 UTC 2026\r\nBuilt-On-Java: 21.0.3+9-LTS (Azul Systems, Inc.)\r\nBuilt-On-Minecraft: 1.21\r\nMixinConfigs: craterlib.mixins.json,craterlib.neoforge.mixins.json\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "e8dc01c28eca27803aecb1331971e66cfb820f744d40e9e687c48c6499d5533e"
-        },
-        {
-          "body": "modLoader = \"javafml\"\nloaderVersion = \"[1,)\"\nlicense = \"MIT\"\nissueTrackerURL = \"https://github.com/firstdarkdev/craterLib/issues\"\n\n[[mods]]\n    modId = \"craterlib\"\n    version = \"3.1.3\"\n    displayName = \"CraterLib\"\n    displayURL = \"https://modrinth.com/mod/craterlib\"\n    logoFile = \"craterlib_logo.png\"\n    #credits=\"Thanks for this example mod goes to Java\"\n    authors = \"HypherionSA, Zenith\"\n    description = '''\n    A library mod used by First Dark Development and HypherionSA Mods\n    '''\n    displayTest = \"NONE\"\n\n    #[[mixins]]\n    #    config=\"craterlib.neoforge.mixins.json\"\n\n    #[[mixins]]\n    #    config=\"craterlib.mixins.json\"\n\n[[dependencies.craterlib]]\n    modId = \"neoforge\"\n    type=\"required\"\n    versionRange = \"[21.0.0-beta,)\"\n    ordering = \"NONE\"\n    side = \"BOTH\"\n\n[[dependencies.craterlib]]\n    modId = \"minecraft\"\n    type=\"required\"\n    versionRange = \"[1.21,1.21.2)\"\n    ordering = \"NONE\"\n    side = \"BOTH\"\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "c7909cd7472e407f1d11d202e482f1e9715ecc77bea943af240594d0521d511a"
-        }
-      ],
-      "filename": "CraterLib-Neoforge-1.21-3.1.3.jar",
-      "key": "curseforge:867099",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21.0.0-beta,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21,1.21.2)",
-              "side": "both"
-            }
-          ],
-          "description": "    A library mod used by First Dark Development and HypherionSA Mods\n    ",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://modrinth.com/mod/craterlib",
-          "id": "craterlib",
-          "issues": "https://github.com/firstdarkdev/craterLib/issues",
-          "name": "CraterLib",
-          "version": "3.1.3"
-        }
-      ],
-      "name": "CraterLib",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/867099",
-      "path": "mods/craterlib.pw.toml",
-      "pinned": false,
-      "provider_version": "8884785",
-      "release": "https://www.curseforge.com/projects/867099/files/8884785",
-      "sha256": "a0f41b3a262d5f9a6dd090c0aade394a687a613daa70e549210de0834954c51e",
       "side": "both"
     },
     {
@@ -8701,65 +8353,6 @@
     },
     {
       "download": {
-        "hash": "c9f51a7a057230ae06ca1e830cad2752dcbfd08b",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: Extreme Sound Muffler\r\nSpecification-Vendor: LeoBeliik\r\nSpecification-Version: \r\nImplementation-Title: neoforge\r\nImplementation-Version: \r\nImplementation-Vendor: LeoBeliik\r\nBuilt-On-Minecraft: 1.21\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "f10f766609f171c52a15f791224c9432fc2b3fbe579794fda671a52e292c61c3"
-        },
-        {
-          "body": "modLoader = \"javafml\" \nloaderVersion = \"[4,)\" \nlicense = \"GNU LESSER GENERAL PUBLIC LICENSE\" \nlicenseURL = \"https://github.com/LeoBeliik/ExtremeSoundMuffler/blob/master/LICENSE.txt\"\nissueTrackerURL = \"https://github.com/LeoBeliik/ExtremeSoundMuffler/issues\"\n[[mods]] \n    modId = \"extremesoundmuffler\"\n    version = \"3.57\"\n    displayName = \"Extreme Sound Muffler\"\n    logoFile = \"esm_logo.png\"\n    credits=\"\"\n    authors = \"LeoBeliik\"\n    description = '''This mod allows you to muffle (almost) any sound selectively,\nallowing you to choose the volume of the sound you want between mute and 90%.\nThis mod also works Clientside only.'''\n[[mixins]]\n    config = \"extremesoundmuffler.mixins.json\"\n[[dependencies.extremesoundmuffler]] \n    modId = \"neoforge\"\n    type=\"required\"\n    versionRange = \"[21.0.143,)\"\n    ordering = \"NONE\"\n    side = \"BOTH\"\n[[dependencies.extremesoundmuffler]]\n    modId = \"minecraft\"\n    type=\"required\"\n    versionRange = \"[1.21, 1.21.1)\"\n    ordering = \"NONE\"\n    side = \"BOTH\"\n\n\n\n\n\n\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "5570cc999011d492d01b39256d48f4ecaca38113238e4a9e1e201b673fe96b17"
-        }
-      ],
-      "filename": "ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
-      "key": "curseforge:363363",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21.0.143,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21, 1.21.1)",
-              "side": "both"
-            }
-          ],
-          "description": "This mod allows you to muffle (almost) any sound selectively,\nallowing you to choose the volume of the sound you want between mute and 90%.\nThis mod also works Clientside only.",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "",
-          "id": "extremesoundmuffler",
-          "issues": "https://github.com/LeoBeliik/ExtremeSoundMuffler/issues",
-          "name": "Extreme Sound Muffler",
-          "version": "3.57"
-        }
-      ],
-      "name": "Extreme sound muffler - (Neo)Forge",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/363363",
-      "path": "mods/extreme-sound-muffler.pw.toml",
-      "pinned": false,
-      "provider_version": "9039351",
-      "release": "https://www.curseforge.com/projects/363363/files/9039351",
-      "sha256": "25c8af2a13061d6cd77cbaebe15e0c4f880151c2876eadbf4768db8fbaa89613",
-      "side": "both"
-    },
-    {
-      "download": {
         "hash": "c1ae4a2ca27be388d4c2fc75eff208059eaf4cc9",
         "hash-format": "sha1",
         "mode": "metadata:curseforge"
@@ -11017,65 +10610,6 @@
       "release": "https://www.curseforge.com/projects/957920/files/5821676",
       "sha256": "369e99753df0bdc90a38a8c52df4abb37baf6b18c6ca130af4c7bc75fb160a85",
       "side": "both"
-    },
-    {
-      "download": {
-        "hash": "d017e2bb57af33bb8985e759ac929289da05ea4d",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff"
-        },
-        {
-          "body": "# This is an example mods.toml file. It contains the data relating to the loading mods.\n# There are several mandatory fields (#mandatory), and many more that are optional (#optional).\n# The overall format is standard TOML format, v0.5.0.\n# Note that there are a couple of TOML lists in this file.\n# Find more information on toml format here:  https://github.com/toml-lang/toml\n# The name of the mod loader type to load - for regular FML @Mod mods it should be javafml\nmodLoader=\"javafml\" #mandatory\n# A version range to match for said mod loader - for regular FML @Mod it will be the forge version\nloaderVersion=\"[4,)\" #mandatory This is typically bumped every Minecraft version by Forge. See our download page for lists of versions.\nlicense=\"LGPL-3.0-only\"\nissueTrackerURL=\"https://github.com/decce6/Gnetum/issues\" #optional\n[[mixins]]\nconfig=\"gnetum.mixins.json\"\n# A list of mods - how many allowed here is determined by the individual mod loader\n[[mods]] #mandatory\n# The modid of the mod\nmodId=\"gnetum\" #mandatory\n# The version number of the mod\nversion=\"3.3.6\" #mandatory\n# A display name for the mod\ndisplayName=\"Gnetum\" #mandatory\n# A URL to query for updates for this mod. See the JSON update specification https://docs.minecraftforge.net/en/latest/misc/updatechecker/\n#updateJSONURL=\"https://change.me.example.invalid/updates.json\" #optional\n# A URL for the \"homepage\" for this mod, displayed in the mod UI\ndisplayURL=\"https://www.curseforge.com/minecraft/mc-mods/gnetum/\" #optional\n# A file name (in the root of the mod JAR) containing a logo for display\nlogoFile=\"gnetum.png\" #optional\n# A text field displayed in the mod UI\n#credits=\"\" #optional\n# A text field displayed in the mod UI\nauthors=\"decce\" #optional\n# Display Test controls the display for your mod in the server connection screen\n# MATCH_VERSION means that your mod will cause a red X if the versions on client and server differ. This is the default behaviour and should be what you choose if you have server and client elements to your mod.\n# IGNORE_SERVER_VERSION means that your mod will not cause a red X if it's present on the server but not on the client. This is what you should use if you're a server only mod.\n# IGNORE_ALL_VERSION means that your mod will not cause a red X if it's present on the client or the server. This is a special case and should only be used if your mod has no server component.\n# NONE means that no display test is set on your mod. You need to do this yourself, see IExtensionPoint.DisplayTest for more information. You can define any scheme you wish with this value.\n# IMPORTANT NOTE: this is NOT an instruction as to which environments (CLIENT or DEDICATED SERVER) your mod loads on. Your mod should load (and maybe do nothing!) whereever it finds itself.\n#displayTest=\"MATCH_VERSION\" # if nothing is specified, MATCH_VERSION is the default when clientSideOnly=false, otherwise IGNORE_ALL_VERSION when clientSideOnly=true (#optional)\n\n# The description text for the mod (multi line!) (#mandatory)\ndescription='''Minecraft mod that distributes HUD updates over multiple frames to improve performance.'''\n# A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.\n[[dependencies.gnetum]] #optional\n    # the modid of the dependency\n    modId=\"neoforge\" #mandatory\n    # Does this dependency have to exist - if not, ordering below must be specified\n    mandatory=true #mandatory\n    # The version range of the dependency\n    versionRange=\"[21.1.0,)\" #mandatory\n    # An ordering relationship for the dependency - BEFORE or AFTER required if the dependency is not mandatory\n    # BEFORE - This mod is loaded BEFORE the dependency\n    # AFTER - This mod is loaded AFTER the dependency\n    ordering=\"NONE\"\n    # Side this dependency is applied on - BOTH, CLIENT, or SERVER\n    side=\"BOTH\"\n# Here's another dependency\n[[dependencies.gnetum]]\n    modId=\"minecraft\"\n    mandatory=true\n    # This version range declares a minimum of the current minecraft version up to but not including the next major version\n    versionRange=\"[1.21.1,1.21.2)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n[modproperties.gnetum]\n\"sodium:config_api_user\" = \"me.decce.gnetum.compat.sodium.SodiumEntrypoint\"\n\n# Features are specific properties of the game environment, that you may want to declare you require. This example declares\n# that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't\n# stop your mod loading on the server for example.\n#[features.gnetum]\n#openGLVersion=\"[3.2,)\"\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "dafb5e3252505d365a1aa3ffdad927f227b28341d436b7447395e46e76c5e692"
-        }
-      ],
-      "filename": "gnetum-3.3.6.jar",
-      "key": "curseforge:1220460",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21.1.0,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21.1,1.21.2)",
-              "side": "both"
-            }
-          ],
-          "description": "Minecraft mod that distributes HUD updates over multiple frames to improve performance.",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://www.curseforge.com/minecraft/mc-mods/gnetum/",
-          "id": "gnetum",
-          "issues": "https://github.com/decce6/Gnetum/issues",
-          "name": "Gnetum",
-          "version": "3.3.6"
-        }
-      ],
-      "name": "Gnetum",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/1220460",
-      "path": "mods/gnetum.pw.toml",
-      "pinned": false,
-      "provider_version": "8312039",
-      "release": "https://www.curseforge.com/projects/1220460/files/8312039",
-      "sha256": "19471108f3c2d799831ee52bc9d04d99cf745f0c1699b992ee981508befb583b",
-      "side": "client"
     },
     {
       "download": {
@@ -15232,6 +14766,144 @@
     },
     {
       "download": {
+        "hash": "e3cec1db820962b0922d4c3c9589e36355aa9917ba1a18d5f30c297d6df19821ddb64bd2a2bafa582afc15d39f387bd22c912b4df6003e77a60ff75b0fb8cb82",
+        "hash-format": "sha512",
+        "url": "https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.17/milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar"
+      },
+      "evidence": [
+        {
+          "body": "Manifest-Version: 1.0\r\nSpecification-Title: milady_on_air\r\nSpecification-Vendor: virtualonno\r\nSpecification-Version: 0.1.0-alpha.17\r\nImplementation-Title: Milady On-Air\r\nImplementation-Version: 0.1.0-alpha.17\r\nImplementation-Vendor: virtualonno\r\n\r\n",
+          "path": "META-INF/MANIFEST.MF",
+          "sha256": "72d9acee9ae880956313468f4a51c329358f05a10e4840d7233d4463100c53ae"
+        },
+        {
+          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nlicense=\"LGPL-3.0-or-later\"\n\n[[mods]]\nmodId=\"milady_on_air\"\nversion=\"0.1.0-alpha.17\"\ndisplayName=\"Milady On-Air\"\nauthors=\"virtualonno\"\ndisplayTest=\"MATCH_VERSION\"\ndescription='''Server-authoritative in-world theatre screens, invisible 3D Ballroom speakers, and composable protocol-level media streaming powered by minkcast.'''\n\n[[dependencies.milady_on_air]]\nmodId=\"neoforge\"\ntype=\"required\"\nversionRange=\"[21.1.244,21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n[[dependencies.milady_on_air]]\nmodId=\"minecraft\"\ntype=\"required\"\nversionRange=\"[1.21.1,1.21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n",
+          "path": "META-INF/neoforge.mods.toml",
+          "sha256": "aa1fc1d05b114d8c64c80e2356e0a4f74f3e8af4a8bc91d38eb47b79f21ae7c1"
+        },
+        {
+          "body": "{\r\n  \"jars\": [\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"io.github.jaredmdobson\",\r\n        \"artifact\": \"concentus\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[1.0.2,)\",\r\n        \"artifactVersion\": \"1.0.2\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/concentus-1.0.2.jar\",\r\n      \"isObfuscated\": false\r\n    }\r\n  ]\r\n}\r\n",
+          "path": "META-INF/jarjar/metadata.json",
+          "sha256": "66d84a59fcb532b714790d0ccbedd93a5d267898be926c6ef5e147999d2a4793"
+        },
+        {
+          "body": "Manifest-Version: 1.0\r\nArchiver-Version: Plexus Archiver\r\nBuilt-By: runner\r\nCreated-By: Apache Maven 3.8.8\r\nBuild-Jdk: 1.8.0_412\r\n\r\n",
+          "path": "META-INF/jarjar/concentus-1.0.2.jar!/META-INF/MANIFEST.MF",
+          "sha256": "a4221f1dd99f220f69a91c7cbcb2b390a50f67509eb3a5a38e77ee04b321fa6d"
+        }
+      ],
+      "filename": "milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar",
+      "key": "local-mod:milady_on_air",
+      "kind": "mod",
+      "modules": [
+        {
+          "dependencies": [
+            {
+              "id": "neoforge",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[21.1.244,21.2)",
+              "side": "both"
+            },
+            {
+              "id": "minecraft",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[1.21.1,1.21.2)",
+              "side": "both"
+            }
+          ],
+          "description": "Server-authoritative in-world theatre screens, invisible 3D Ballroom speakers, and composable protocol-level media streaming powered by minkcast.",
+          "descriptor": "META-INF/neoforge.mods.toml",
+          "embedded": false,
+          "homepage": "",
+          "id": "milady_on_air",
+          "issues": "",
+          "name": "Milady On-Air",
+          "version": "0.1.0-alpha.17"
+        }
+      ],
+      "name": "Milady On-Air",
+      "optional": {},
+      "page": "https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.17/milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar",
+      "path": "mods/milady-on-air.pw.toml",
+      "pinned": false,
+      "provider_version": "",
+      "release": "https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.17/milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar",
+      "sha256": "24ae5e0155bf96f761234cf4d0bf1897eaa5c13b8abb376c65e9ea16800b061e",
+      "side": "both"
+    },
+    {
+      "download": {
+        "hash": "7f4ba7dc49b1fedd4b8445e6ba1cdb1759ade5aa22fa98f6bc85076f3898246f2bc217e724be8b17e9e72b5aca1c539c2278d01036e076879ae4172354d70edc",
+        "hash-format": "sha512",
+        "url": "https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.15/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar"
+      },
+      "evidence": [
+        {
+          "body": "Manifest-Version: 1.0\r\nSpecification-Title: miladyvoice\r\nSpecification-Vendor: virtualonno\r\nSpecification-Version: 0.1.0-alpha.15\r\nImplementation-Title: MiladyVoice\r\nImplementation-Version: 0.1.0-alpha.15\r\nImplementation-Vendor: virtualonno\r\n\r\n",
+          "path": "META-INF/MANIFEST.MF",
+          "sha256": "4d5bedf8a5351a2be2ea93aee869e6f0da13adf5bbdce9eb891d3105476d9525"
+        },
+        {
+          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nlicense=\"LGPL-3.0-or-later\"\n\n[[mods]]\nmodId=\"miladyvoice\"\nversion=\"0.1.0-alpha.15\"\ndisplayName=\"MiladyVoice\"\nauthors=\"virtualonno\"\ndescription='''Scalable 500-player proximity voice chat mod with howl-derived 3D/FDN reverb DSP and psychoacoustic Top-K spatial SFU.'''\n\n[[mixins]]\nconfig=\"miladyvoice.mixins.json\"\n\n[[dependencies.miladyvoice]]\n    modId=\"neoforge\"\n    type=\"required\"\n    versionRange=\"[21.1.244,21.2)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.miladyvoice]]\n    modId=\"minecraft\"\n    type=\"required\"\n    versionRange=\"[1.21.1,1.21.2)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n",
+          "path": "META-INF/neoforge.mods.toml",
+          "sha256": "2a4ee21f584bb740ff33410abd9f209704df0d43918eb66059ba19aa38673cde"
+        },
+        {
+          "body": "{\r\n  \"jars\": [\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"io.github.jaredmdobson\",\r\n        \"artifact\": \"concentus\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[1.0.2,)\",\r\n        \"artifactVersion\": \"1.0.2\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/concentus-1.0.2.jar\",\r\n      \"isObfuscated\": false\r\n    }\r\n  ]\r\n}\r\n",
+          "path": "META-INF/jarjar/metadata.json",
+          "sha256": "66d84a59fcb532b714790d0ccbedd93a5d267898be926c6ef5e147999d2a4793"
+        },
+        {
+          "body": "Manifest-Version: 1.0\r\nArchiver-Version: Plexus Archiver\r\nBuilt-By: runner\r\nCreated-By: Apache Maven 3.8.8\r\nBuild-Jdk: 1.8.0_412\r\n\r\n",
+          "path": "META-INF/jarjar/concentus-1.0.2.jar!/META-INF/MANIFEST.MF",
+          "sha256": "a4221f1dd99f220f69a91c7cbcb2b390a50f67509eb3a5a38e77ee04b321fa6d"
+        }
+      ],
+      "filename": "miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar",
+      "key": "local-mod:miladyvoice",
+      "kind": "mod",
+      "modules": [
+        {
+          "dependencies": [
+            {
+              "id": "neoforge",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[21.1.244,21.2)",
+              "side": "both"
+            },
+            {
+              "id": "minecraft",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[1.21.1,1.21.2)",
+              "side": "both"
+            }
+          ],
+          "description": "Scalable 500-player proximity voice chat mod with howl-derived 3D/FDN reverb DSP and psychoacoustic Top-K spatial SFU.",
+          "descriptor": "META-INF/neoforge.mods.toml",
+          "embedded": false,
+          "homepage": "",
+          "id": "miladyvoice",
+          "issues": "",
+          "name": "MiladyVoice",
+          "version": "0.1.0-alpha.15"
+        }
+      ],
+      "name": "MiladyVoice",
+      "optional": {},
+      "page": "https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.15/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar",
+      "path": "mods/miladyvoice.pw.toml",
+      "pinned": false,
+      "provider_version": "",
+      "release": "https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.15/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar",
+      "sha256": "0c40e92dd7c0e0eaa6671db21a22009d6ccebfa8281d85e65d11458bd9351a82",
+      "side": "both"
+    },
+    {
+      "download": {
         "hash": "4d442cb30067003f29cd7fe2a5dfcc90842d4cb0",
         "hash-format": "sha1",
         "mode": "metadata:curseforge"
@@ -16297,65 +15969,6 @@
     },
     {
       "download": {
-        "hash": "1eeb2aad79e2d9bac1b1d793768eb0d3483358fe",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: neo_auth\r\nSpecification-Vendor: Mrbysco\r\nSpecification-Version: 1\r\nImplementation-Title: NeoAuth\r\nImplementation-Version: 1.0.1\r\nImplementation-Vendor: Mrbysco\r\nImplementation-Timestamp: 2025-10-05T12:18:48+0000\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "1d8aef71e6f89511f09631407c8fb9da39b7e3e362b1746224ee177bb8bbade2"
-        },
-        {
-          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nissueTrackerURL=\"https://github.com/Mrbysco/NeoAuth/issues\"\nlicense=\"MIT\"\n\n[[mods]]\nmodId=\"neo_auth\"\nversion=\"${file.jarVersion}\"\ndisplayName=\"NeoAuth\"\ndisplayURL=\"https://www.curseforge.com/minecraft/mc-mods/neoauth\"\nauthors=\"Mrbysco, Axieum\"\ncredits=\"Axieum for making Auth Me\"\ndescription='''\nA Neoforge port of AuthMe\n'''\n[[dependencies.neo_auth]]\nmodId=\"minecraft\"\ntype=\"required\"\nversionRange=\"[1.21,1.22)\"\nordering=\"NONE\"\nside=\"BOTH\"\n[[dependencies.neo_auth]]\nmodId=\"neoforge\"\ntype=\"required\"\nversionRange=\"[21.1.1,)\"\nordering=\"NONE\"\nside=\"BOTH\"\n[[mixins]]\nconfig=\"neoauth.mixins.json\"",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "b76da2a047776722d62907bf520c448fb612b0bdca0b3dbe45ea1a1a0256bedf"
-        }
-      ],
-      "filename": "NeoAuth-1.21.1-1.0.1.jar",
-      "key": "curseforge:1140741",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21,1.22)",
-              "side": "both"
-            },
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21.1.1,)",
-              "side": "both"
-            }
-          ],
-          "description": "A Neoforge port of AuthMe\n",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://www.curseforge.com/minecraft/mc-mods/neoauth",
-          "id": "neo_auth",
-          "issues": "https://github.com/Mrbysco/NeoAuth/issues",
-          "name": "NeoAuth",
-          "version": "1.0.1"
-        }
-      ],
-      "name": "NeoAuth",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/1140741",
-      "path": "mods/neoauth.pw.toml",
-      "pinned": false,
-      "provider_version": "7069504",
-      "release": "https://www.curseforge.com/projects/1140741/files/7069504",
-      "sha256": "cd945b64ba805e42ca0b039ba0df69eb087182988ebc35d0bde8e7df400eda72",
-      "side": "both"
-    },
-    {
-      "download": {
         "hash": "f8556c45619b21b95741f340b0eaea48f26b4a6b",
         "hash-format": "sha1",
         "mode": "metadata:curseforge"
@@ -16498,9 +16111,9 @@
     },
     {
       "download": {
-        "hash": "9edfc7861277ff661141304dc8216f83eacdd9af",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
+        "hash": "292a3623b5addb17e9f15681a4f2534562e9882ef809e504f49da4778fafc12e21a71995b5d05554d435201f401ace1e86af50e6e26f6ce9d203a5896a1ece21",
+        "hash-format": "sha512",
+        "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
       },
       "evidence": [
         {
@@ -16515,7 +16128,7 @@
         }
       ],
       "filename": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
-      "key": "curseforge:634062",
+      "key": "modrinth:qQyHxfxd",
       "kind": "mod",
       "modules": [
         {
@@ -16547,11 +16160,11 @@
       ],
       "name": "No Chat Reports",
       "optional": {},
-      "page": "https://www.curseforge.com/projects/634062",
+      "page": "https://modrinth.com/project/qQyHxfxd",
       "path": "mods/no-chat-reports.pw.toml",
       "pinned": false,
-      "provider_version": "5885735",
-      "release": "https://www.curseforge.com/projects/634062/files/5885735",
+      "provider_version": "ZV8eL55E",
+      "release": "https://modrinth.com/project/qQyHxfxd/version/ZV8eL55E",
       "sha256": "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6",
       "side": "both"
     },
@@ -18907,6 +18520,65 @@
     },
     {
       "download": {
+        "hash": "f12844bcd6c93608aca1d112e6fe44a451911141c6f9ad9ab24ad31bdac402dff504802c66d9ed8b0cd6fda4fc646596cb6532a2592a43361b9600778d26e3d9",
+        "hash-format": "sha512",
+        "url": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar"
+      },
+      "evidence": [
+        {
+          "body": "Manifest-Version: 1.0\r\nSpecification-Title: reminet_connect\r\nSpecification-Vendor: virtualonno\r\nSpecification-Version: 0.1.0-alpha.8\r\nImplementation-Title: RemiNET Connect\r\nImplementation-Version: 0.1.0-alpha.8\r\nImplementation-Vendor: virtualonno\r\n\r\n",
+          "path": "META-INF/MANIFEST.MF",
+          "sha256": "9ce6655450d787565cbd8aaaac329d712576dd972149233d649dc425b128a6a5"
+        },
+        {
+          "body": "modLoader=\"javafml\"\nloaderVersion=\"[4,)\"\nlicense=\"LGPL-3.0-or-later\"\n\n[[mods]]\nmodId=\"reminet_connect\"\nversion=\"0.1.0-alpha.8\"\ndisplayName=\"RemiNET Connect\"\nauthors=\"virtualonno\"\ndescription='''Links a Minecraft account to RemiNET, admits players and Ball guests by it, and relays Discord chat.'''\n\n[[dependencies.reminet_connect]]\nmodId=\"neoforge\"\ntype=\"required\"\nversionRange=\"[21.1.244,21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n[[dependencies.reminet_connect]]\nmodId=\"minecraft\"\ntype=\"required\"\nversionRange=\"[1.21.1,1.21.2)\"\nordering=\"NONE\"\nside=\"BOTH\"\n\n[[mixins]]\nconfig = \"reminet_connect.mixins.json\"\n",
+          "path": "META-INF/neoforge.mods.toml",
+          "sha256": "1fbaabe59b0f0a8e811687d4394af2578001c4c9da943c7e926a2ca3ffe100e0"
+        }
+      ],
+      "filename": "reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "key": "local-mod:reminet_connect",
+      "kind": "mod",
+      "modules": [
+        {
+          "dependencies": [
+            {
+              "id": "neoforge",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[21.1.244,21.2)",
+              "side": "both"
+            },
+            {
+              "id": "minecraft",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[1.21.1,1.21.2)",
+              "side": "both"
+            }
+          ],
+          "description": "Links a Minecraft account to RemiNET, admits players and Ball guests by it, and relays Discord chat.",
+          "descriptor": "META-INF/neoforge.mods.toml",
+          "embedded": false,
+          "homepage": "",
+          "id": "reminet_connect",
+          "issues": "",
+          "name": "RemiNET Connect",
+          "version": "0.1.0-alpha.8"
+        }
+      ],
+      "name": "RemiNET Connect",
+      "optional": {},
+      "page": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "path": "mods/reminet-connect.pw.toml",
+      "pinned": false,
+      "provider_version": "",
+      "release": "https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "sha256": "940c74a91a02bb2cf11990c64f405339c08f6a01128b0e42ef7500491443052a",
+      "side": "both"
+    },
+    {
+      "download": {
         "hash": "8bee28857eef39ca7b9c101ecbe361d52c46c308",
         "hash-format": "sha1",
         "mode": "metadata:curseforge"
@@ -20093,211 +19765,6 @@
     },
     {
       "download": {
-        "hash": "6321b1003c1e6df824b1f851a7e5089a53441c41",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: sdlink\r\nSpecification-Vendor: HypherionSA\r\nSpecification-Version: 3.4.5\r\nImplementation-Title: ModLoaders\r\nImplementation-Version: 3.4.5\r\nImplementation-Vendor: HypherionSA\r\nImplementation-Timestamp: 2026-09-15T08:15:23+0000\r\nTimestamp: 1789460123689\r\nBuilt-On-Java: 17.0.11+9-LTS (Azul Systems, Inc.)\r\nBuilt-On-Minecraft: 1.20\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "1908641216c53b25e3eeb20e54593e4d5bcf1239ae957f7befce39cfe1c70f6d"
-        },
-        {
-          "body": "modLoader=\"javafml\"\nloaderVersion=\"[1,)\"\nlicense=\"MIT\"\nissueTrackerURL=\"https://github.com/firstdarkdev/sdlink/issues\"\n\n[[mods]]\n    modId=\"sdlink\"\n    version=\"3.4.5\"\n    displayName=\"Simple Discord Link\"\n    logoFile=\"sdlink_logo.png\"\n    authors=\"HypherionSA\"\n    description='''A simple Minecraft to Discord Chat bot with Whitelisting'''\n    displayTest = \"IGNORE_SERVER_VERSION\"\n\n[[dependencies.sdlink]]\n    modId=\"neoforge\"\n    type=\"required\"\n    versionRange=\"[20.4,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.sdlink]]\n    modId=\"minecraft\"\n    type=\"required\"\n    versionRange=\"[1.20.4,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.sdlink]]\n    modId=\"craterlib\"\n    mandatory=true\n    versionRange=\"[3.1,)\"\n    ordering=\"AFTER\"\n    side=\"SERVER\"",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "4373c0061d73d0189b3549d4a8563d0c7f5c398eb57a352805ac6b919ad99abe"
-        }
-      ],
-      "filename": "SimpleDiscordLink-Universal-3.4.5.jar",
-      "key": "curseforge:541320",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[20.4,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.20.4,)",
-              "side": "both"
-            },
-            {
-              "id": "craterlib",
-              "kind": "required",
-              "ordering": "after",
-              "range": "[3.1,)",
-              "side": "server"
-            }
-          ],
-          "description": "A simple Minecraft to Discord Chat bot with Whitelisting",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "",
-          "id": "sdlink",
-          "issues": "https://github.com/firstdarkdev/sdlink/issues",
-          "name": "Simple Discord Link",
-          "version": "3.4.5"
-        }
-      ],
-      "name": "Simple Discord Link Bot",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/541320",
-      "path": "mods/simple-discord-link-bot-forge-fabric-spigot.pw.toml",
-      "pinned": false,
-      "provider_version": "8884966",
-      "release": "https://www.curseforge.com/projects/541320/files/8884966",
-      "sha256": "947d8389050c91ab7c4c6e1af11ebf2e23a87551551b9e484cdb7f6a795a58d0",
-      "side": "server"
-    },
-    {
-      "download": {
-        "hash": "fe7e47214681cd724c4b8b346bb0aa11bea4e9c7",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: SimpleRPC\r\nSpecification-Vendor: HypherionSA\r\nSpecification-Version: 4.1.4\r\nImplementation-Title: SimpleRPC\r\nImplementation-Version: 4.1.4\r\nImplementation-Vendor: HypherionSA\r\nImplementation-Timestamp: 2026-07-22T21:42:45+0200\r\nTimestamp: 1784749365397\r\nBuilt-On-Java: 17.0.19+10 (Arch Linux)\r\nBuilt-On-Minecraft: 1.20\r\nMixin-Configs: [simplerpc.forge.mixins.json]\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "bd487ed0f57cbd88a8fb1dca709c2ca5ff7fc332df4130d0bc8f071d6c3dd5ce"
-        },
-        {
-          "body": "modLoader=\"javafml\" #mandatory\nloaderVersion=\"[1,)\"\nlicense=\"MIT\"\nissueTrackerURL=\"https://github.com/firstdarkdev/simple-rpc/issues\"\n\n[[mods]]\n    modId=\"simplerpc\"\n    version=\"4.1.3+release.0\"\n    displayName=\"Simple RPC\"\n    #updateJSONURL=\"https://change.me.example.invalid/updates.json\"\n    displayURL=\"https://www.curseforge.com/minecraft/mc-mods/simple-discord-rpc/\"\n    logoFile=\"icon.png\"\n    credits=\"HypherionMC\"\n    authors=\"HypherionMC\"\n    description='''\n    A simple discord RPC plugin for modpacks\n    '''\n    displayTest = \"NONE\"\n    [[mixins]]\n        config=\"simplerpc.forge.mixins.json\"\n\n[[dependencies.simplerpc]]\n    modId=\"neoforge\"\n    type=\"required\"\n    versionRange=\"[18.2,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.simplerpc]]\n    modId=\"minecraft\"\n    type=\"required\"\n    versionRange=\"[1.18.2,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.simplerpc]]\n    modId=\"craterlib\"\n    type=\"required\"\n    versionRange=\"[3.0,)\"\n    ordering=\"AFTER\"\n    side=\"CLIENT\"\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "0a5f9665c11ab829c5b9b2429cbd2b740d2aa52ec047e2ef8a288c124ff9e836"
-        }
-      ],
-      "filename": "SimpleRPC-4.1.4.jar",
-      "key": "curseforge:411816",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[18.2,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.18.2,)",
-              "side": "both"
-            },
-            {
-              "id": "craterlib",
-              "kind": "required",
-              "ordering": "after",
-              "range": "[3.0,)",
-              "side": "client"
-            }
-          ],
-          "description": "    A simple discord RPC plugin for modpacks\n    ",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://www.curseforge.com/minecraft/mc-mods/simple-discord-rpc/",
-          "id": "simplerpc",
-          "issues": "https://github.com/firstdarkdev/simple-rpc/issues",
-          "name": "Simple RPC",
-          "version": "4.1.3+release.0"
-        }
-      ],
-      "name": "Simple Discord RPC",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/411816",
-      "path": "mods/simple-discord-rpc.pw.toml",
-      "pinned": false,
-      "provider_version": "8489200",
-      "release": "https://www.curseforge.com/projects/411816/files/8489200",
-      "sha256": "0ea2d26bb7037edeb6199af562c185bd27211ffbea5ee16b5200b50c4d361cf1",
-      "side": "client"
-    },
-    {
-      "download": {
-        "hash": "ff5096262c068a0836ed810a068a469aa5e35c64",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nStonecutter-Plugin-Version: 0.9.8\r\nStonecutter-Gradle-Version: 9.7.1\r\nStonecutter-Node-Project: 1.21.1-neoforge\r\nStonecutter-Node-Version: 1.21.1\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "6bfd3cbc98e15bfcf57cea984b7ba1cc509b0cbbfe138d86242c97a264016390"
-        },
-        {
-          "body": "license = \"MIT\"\nmodLoader=\"javafml\"\nloaderVersion=\"[1,)\"\n\n[[mods]]\nmodId = \"simple_music_control\"\ndisplayName = \"Simple Music Control\"\nversion = \"1.5.5\"\nauthors = \"pajic\"\ncredits = \"\"\ndescription = \"Reduced delay between music tracks, next track keybind, creative music in survival, stop music on jukebox play\"\nlogoFile = \"icon.png\"\ndisplayURL = \"https://modrinth.com/mod/simple-music-control\"\nissueTrackerURL = \"https://github.com/pajicadvance/simple-music-control/issues\"\n\n[[mixins]]\nconfig = \"simple_music_control.mixins.json\"\n\n[[accessTransformers]]\nfile=\"aw/1.21.1.cfg\"\n\n[[dependencies.simple_music_control]]\n    modId = \"neoforge\"\n    type = \"required\"\n    versionRange = \"[21,)\"\n\n[[dependencies.simple_music_control]]\n    modId = \"minecraft\"\n    type = \"required\"\n    versionRange = \"[1.21, 1.21.1]\"\n\n[[dependencies.simple_music_control]]\n    modId = \"fzzy_config\"\n    type = \"required\"\n    versionRange = \"[0.7.6,)\"\n\n[[dependencies.simple_music_control]]\n    modId = \"sodium\"\n    type = \"optional\"\n    versionRange = \"[0.8.12,)\"\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "d6a4d2fefcfc016b626a6f29c48a2dd53d5176de7234258c352216efd2a364bf"
-        }
-      ],
-      "filename": "simple_music_control-neoforge-1.5.5+1.21.1.jar",
-      "key": "curseforge:1185599",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21, 1.21.1]",
-              "side": "both"
-            },
-            {
-              "id": "fzzy_config",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[0.7.6,)",
-              "side": "both"
-            },
-            {
-              "id": "sodium",
-              "kind": "optional",
-              "ordering": "none",
-              "range": "[0.8.12,)",
-              "side": "both"
-            }
-          ],
-          "description": "Reduced delay between music tracks, next track keybind, creative music in survival, stop music on jukebox play",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://modrinth.com/mod/simple-music-control",
-          "id": "simple_music_control",
-          "issues": "",
-          "name": "Simple Music Control",
-          "version": "1.5.5"
-        }
-      ],
-      "name": "Simple Music Control",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/1185599",
-      "path": "mods/simple-music-control.pw.toml",
-      "pinned": false,
-      "provider_version": "9130406",
-      "release": "https://www.curseforge.com/projects/1185599/files/9130406",
-      "sha256": "430999522d39c0f12d2eb5963bb1462b5ef4443a8fbaf729aafada6675615cdf",
-      "side": "both"
-    },
-    {
-      "download": {
         "hash": "5f4e0b9269662504018a23b291ad65131213336b",
         "hash-format": "sha1",
         "mode": "metadata:curseforge"
@@ -20353,83 +19820,6 @@
       "provider_version": "8274107",
       "release": "https://www.curseforge.com/projects/1211256/files/8274107",
       "sha256": "2d43c17f4cf3d6fa4db4ac26a29af169b5225b22110e75df2ad4fe28c60f42ad",
-      "side": "both"
-    },
-    {
-      "download": {
-        "hash": "436ee200d5192ffda65fcf70c42c086fcdc00826",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\nClass-Path: voicechat-api-2.6.24.jar voicechat-fabric-1.21.1-2.6.24-dev.\r\n jar voicechat-fabric-1.21.1-2.6.24-dev.jar configbuilder-2.1.0.jar Conc\r\n entus-1.0.1.jar opus4j-2.1.3.jar rnnoise4j-2.1.3.jar lame4j-2.1.5.jar s\r\n peex4j-1.0.3.jar native-utils-1.0.2.jar\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "42315317cfbbbda86a54652f8ac4d6288185d1749832d74b350c0124e56f9b3e"
-        },
-        {
-          "body": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/simple-voice-chat/issues\"\n[[mods]]\nmodId = \"voicechat\"\nversion = \"1.21.1-2.6.24\"\ndisplayName = \"Simple Voice Chat\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/voicechat\"\ndisplayURL = \"https://modrepo.de/minecraft/voicechat/overview\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''A working voice chat in Minecraft!'''\ndisplayTest = \"NONE\"\n[[mods]]\nmodId = \"voicechat_api\"\nversion = \"2.6.24\"\ndisplayName = \"Simple Voice Chat API\"\ndisplayURL = \"https://voicechat.modrepo.de/\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The Simple Voice Chat API'''\ndisplayTest = \"NONE\"\n[[dependencies.voicechat]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.0.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.voicechat]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21,1.21.1]\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.voicechat]]\nmodId = \"cloth_config\"\ntype = \"optional\"\nversionRange = \"[15.0.127,)\"\nordering = \"AFTER\"\nside = \"BOTH\"\n",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "f9ec5f4a6a69f40fb4740f89d3ac5c775e93df51459399b0398d35611558e561"
-        }
-      ],
-      "filename": "voicechat-neoforge-1.21.1-2.6.24.jar",
-      "key": "curseforge:416089",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21.0.0-beta,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21,1.21.1]",
-              "side": "both"
-            },
-            {
-              "id": "cloth_config",
-              "kind": "optional",
-              "ordering": "after",
-              "range": "[15.0.127,)",
-              "side": "both"
-            }
-          ],
-          "description": "A working voice chat in Minecraft!",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://modrepo.de/minecraft/voicechat/overview",
-          "id": "voicechat",
-          "issues": "https://github.com/henkelmax/simple-voice-chat/issues",
-          "name": "Simple Voice Chat",
-          "version": "1.21.1-2.6.24"
-        },
-        {
-          "dependencies": [],
-          "description": "The Simple Voice Chat API",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "https://voicechat.modrepo.de/",
-          "id": "voicechat_api",
-          "issues": "https://github.com/henkelmax/simple-voice-chat/issues",
-          "name": "Simple Voice Chat API",
-          "version": "2.6.24"
-        }
-      ],
-      "name": "Simple Voice Chat",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/416089",
-      "path": "mods/simple-voice-chat.pw.toml",
-      "pinned": false,
-      "provider_version": "8928478",
-      "release": "https://www.curseforge.com/projects/416089/files/8928478",
-      "sha256": "7af3bbc34948cc0f833946fd4b0d2db7ed608f67a12702be4df6f731a4b66290",
       "side": "both"
     },
     {
@@ -21687,9 +21077,9 @@
     },
     {
       "download": {
-        "hash": "4a990a77038c2b5d74042c679530800960af8d17a99bcdcff876ac70b66b7ced75c7c633e565bad143cef6f667a1dc5aa53b41a6146533bf90ec0afb8f038e5a",
+        "hash": "fbc8b4429d8e6b6ae77bc1984f44316cff4f56707464e6f4f20f6855177da0bb5b827355062cd2e6cc97f35dbc4ef85797b3833b962337870c5af43e36ae3f60",
         "hash-format": "sha512",
-        "url": "https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.15/system_milady-neoforge-1.21.1-0.1.0-alpha.15.jar"
+        "url": "https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.23/system_milady-neoforge-1.21.1-0.1.0-alpha.23.jar"
       },
       "evidence": [
         {
@@ -21698,22 +21088,22 @@
           "sha256": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff"
         },
         {
-          "body": "modLoader = \"javafml\"\nloaderVersion = \"[4,)\"\nlicense = \"LGPL-3.0-or-later\"\n\n[[mods]]\nmodId = \"system_milady\"\nversion = \"0.1.0-alpha.15\"\ndisplayName = \"System Milady\"\nauthors = \"virtualonno\"\ndescription = '''Scaling runtime for heavily modded NeoForge servers.'''\n# Server-side only: clients connect without it.\ndisplayTest = \"IGNORE_SERVER_VERSION\"\n\n[[dependencies.system_milady]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.1.264,21.2)\"\nordering = \"NONE\"\nside = \"SERVER\"\n\n[[dependencies.system_milady]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.1,1.21.2)\"\nordering = \"NONE\"\nside = \"SERVER\"\n\n[[mixins]]\nconfig = \"system_milady.mixins.json\"\n",
+          "body": "modLoader = \"javafml\"\nloaderVersion = \"[4,)\"\nlicense = \"LGPL-3.0-or-later\"\n\n[[mods]]\nmodId = \"system_milady\"\nversion = \"0.1.0-alpha.23\"\ndisplayName = \"System Milady\"\nauthors = \"virtualonno\"\ndescription = '''Scaling runtime for heavily modded NeoForge servers.'''\n# Server-side only: clients connect without it.\ndisplayTest = \"IGNORE_SERVER_VERSION\"\n\n[[dependencies.system_milady]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.1.264,21.2)\"\nordering = \"NONE\"\nside = \"SERVER\"\n\n[[dependencies.system_milady]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.1,1.21.2)\"\nordering = \"NONE\"\nside = \"SERVER\"\n\n[[mixins]]\nconfig = \"system_milady.mixins.json\"\n\n[[mixins]]\nconfig = \"system_milady.compat.mixins.json\"\n\n[[mixins]]\nconfig = \"system_milady.crowdscale.mixins.json\"\n",
           "path": "META-INF/neoforge.mods.toml",
-          "sha256": "9b5574d2ddb25ba70ce40b09b7bcb353330b1c61de5c0e361cc8940bff37dec0"
+          "sha256": "04c9d1d6fb11740b8c06ec5c6ecdd816401225859c1a7d7a134a941bd8c7915e"
         },
         {
-          "body": "{\"jars\":[{\"identifier\":{\"group\":\"dev.virtualonno.systemmilady\",\"artifact\":\"system-milady-weave\"},\"version\":{\"range\":\"[0.1.0-alpha.15,)\",\"artifactVersion\":\"0.1.0-alpha.15\"},\"path\":\"META-INF/jarjar/system_milady_weave-neoforge-1.21.1-0.1.0-alpha.15.jar\",\"isObfuscated\":false}]}\n",
+          "body": "{\"jars\":[{\"identifier\":{\"group\":\"dev.virtualonno.systemmilady\",\"artifact\":\"system-milady-weave\"},\"version\":{\"range\":\"[0.1.0-alpha.23,)\",\"artifactVersion\":\"0.1.0-alpha.23\"},\"path\":\"META-INF/jarjar/system_milady_weave-neoforge-1.21.1-0.1.0-alpha.23.jar\",\"isObfuscated\":false}]}\n",
           "path": "META-INF/jarjar/metadata.json",
-          "sha256": "fb10d00ec8bcd6274e110afcb546e893ce76b24ea828f61bd68fdbbcf01ad232"
+          "sha256": "9e0d64779e4b578f0199db30dbbeb2df78d203cb7155bc634511e2480139a9b3"
         },
         {
-          "body": "Manifest-Version: 1.0\r\nAutomatic-Module-Name: dev.virtualonno.systemmilady.weave\r\nFMLModType: LIBRARY\r\nImplementation-Version: 0.1.0-alpha.15\r\n\r\n",
-          "path": "META-INF/jarjar/system_milady_weave-neoforge-1.21.1-0.1.0-alpha.15.jar!/META-INF/MANIFEST.MF",
-          "sha256": "b3b805e804b7b97e390366950c91868621af52729fa066df3bb42112def65035"
+          "body": "Manifest-Version: 1.0\r\nAutomatic-Module-Name: dev.virtualonno.systemmilady.weave\r\nFMLModType: LIBRARY\r\nImplementation-Version: 0.1.0-alpha.23\r\n\r\n",
+          "path": "META-INF/jarjar/system_milady_weave-neoforge-1.21.1-0.1.0-alpha.23.jar!/META-INF/MANIFEST.MF",
+          "sha256": "d8b1d94e8f1ac822bd9c1b57319257d812ca25bc3bc284c8cb5a801f2c70f15c"
         }
       ],
-      "filename": "system_milady-neoforge-1.21.1-0.1.0-alpha.15.jar",
+      "filename": "system_milady-neoforge-1.21.1-0.1.0-alpha.23.jar",
       "key": "local-mod:system_milady",
       "kind": "mod",
       "modules": [
@@ -21741,138 +21131,17 @@
           "id": "system_milady",
           "issues": "",
           "name": "System Milady",
-          "version": "0.1.0-alpha.15"
+          "version": "0.1.0-alpha.23"
         }
       ],
       "name": "System Milady",
       "optional": {},
-      "page": "https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.15/system_milady-neoforge-1.21.1-0.1.0-alpha.15.jar",
+      "page": "https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.23/system_milady-neoforge-1.21.1-0.1.0-alpha.23.jar",
       "path": "mods/system-milady.pw.toml",
       "pinned": false,
       "provider_version": "",
-      "release": "https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.15/system_milady-neoforge-1.21.1-0.1.0-alpha.15.jar",
-      "sha256": "5e9c10e372ab77615853a8ce5882d72b66be973e19895ad5abf1462369f6306e",
-      "side": "both"
-    },
-    {
-      "description_source": {
-        "excerpt": "Unofficial port of Timeless and Classics Zero to 1.21.1 NeoForge",
-        "excerpt_sha256": "600f4de1404090fa553ebd4aa2611898b2b4a8938c5324cb02e8f8bea57114d5",
-        "observed": "2026-09-08",
-        "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-1-21-1"
-      },
-      "download": {
-        "hash": "c6ef4976de69a46c4e267bd7f91c730d2dc43a4e",
-        "hash-format": "sha1",
-        "mode": "metadata:curseforge"
-      },
-      "evidence": [
-        {
-          "body": "Manifest-Version: 1.0\r\n\r\n",
-          "path": "META-INF/MANIFEST.MF",
-          "sha256": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff"
-        },
-        {
-          "body": "modLoader = \"javafml\"\nloaderVersion = \"[1,)\"\nlogoFile = \"logo.png\"\nauthors = \"Serene Wave Studio | Timeless Squad\"\nlicense = \"GPL3 / CC BY-NC-ND 4.0\"\n\n[[mods]]\nmodId = \"tacz\"\nversion = \"1.1.8-hotfix-r7\"\ndisplayName = \"Timeless & Classics Guns: Zero\"\ndescription = '''\n'''\n\n[[mixins]]\nconfig = \"tacz.mixins.json\"\n\n[[mixins]]\nconfig = \"tacz.compat.acceleratedrendering.mixins.json\"\n\n[[dependencies.\"{id}\"]]\nmodId = \"neoforge\"\ntype = \"REQUIRED\"\nversionRange = \"[21,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n[[dependencies.\"{id}\"]]\nmodId = \"minecraft\"\ntype = \"REQUIRED\"\nversionRange = \"[1.21.1]\"\nordering = \"NONE\"\nside = \"BOTH\"",
-          "path": "META-INF/neoforge.mods.toml",
-          "sha256": "8120fb01671ab4c25076f26189134f94f9c598ffd3a91d8a54e50282ee1e78e7"
-        },
-        {
-          "body": "{\r\n  \"jars\": [\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"com.github.FiguraMC.luaj\",\r\n        \"artifact\": \"luaj-core\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[3.0.8-figura,)\",\r\n        \"artifactVersion\": \"3.0.8-figura\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/luaj-core-3.0.8-figura.jar\",\r\n      \"isObfuscated\": false\r\n    },\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"com.github.FiguraMC.luaj\",\r\n        \"artifact\": \"luaj-jse\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[3.0.8-figura,)\",\r\n        \"artifactVersion\": \"3.0.8-figura\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/luaj-jse-3.0.8-figura.jar\",\r\n      \"isObfuscated\": false\r\n    },\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"com.github.mcmodderanchor\",\r\n        \"artifact\": \"simplebedrockmodel\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[2.2.1-neoforge+mc1.21.1,)\",\r\n        \"artifactVersion\": \"2.2.1-neoforge+mc1.21.1\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/simplebedrockmodel-2.2.1-neoforge+mc1.21.1.jar\",\r\n      \"isObfuscated\": false\r\n    },\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"org.apache.bcel\",\r\n        \"artifact\": \"bcel\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[6.6.1,)\",\r\n        \"artifactVersion\": \"6.6.1\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/bcel-6.6.1.jar\",\r\n      \"isObfuscated\": false\r\n    },\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"org.apache.commons\",\r\n        \"artifact\": \"commons-math3\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[3.6.1,)\",\r\n        \"artifactVersion\": \"3.6.1\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/commons-math3-3.6.1.jar\",\r\n      \"isObfuscated\": false\r\n    }\r\n  ]\r\n}\r\n",
-          "path": "META-INF/jarjar/metadata.json",
-          "sha256": "6b93f866d1fac84fadb867998aa60104a8a864f44c9577a41c20cba1622390bd"
-        },
-        {
-          "body": "Manifest-Version: 1.0\r\nImplementation-Title: Apache Commons BCEL\r\nBundle-Description: Apache Commons Bytecode Engineering Library\r\nAutomatic-Module-Name: org.apache.bcel\r\nBundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt\r\nBundle-SymbolicName: org.apache.bcel\r\nImplementation-Version: 6.6.1\r\nSpecification-Vendor: The Apache Software Foundation\r\nBundle-ManifestVersion: 2\r\nSpecification-Title: Apache Commons BCEL\r\nBundle-DocURL: https://commons.apache.org/proper/commons-bcel\r\nBundle-Vendor: The Apache Software Foundation\r\nInclude-Resource: META-INF/NOTICE.txt=NOTICE.txt,META-INF/LICENSE.txt=\r\n LICENSE.txt\r\nImport-Package: javax.swing,javax.swing.border,javax.swing.event,org.a\r\n pache.commons.lang3\r\nRequire-Capability: osgi.ee;filter:=\"(&(osgi.ee=JavaSE)(version=1.8))\"\r\nTool: Bnd-6.3.1.202206071316\r\nImplementation-Vendor: The Apache Software Foundation\r\nExport-Package: org.apache.bcel;version=\"6.6.1\",org.apache.bcel.classf\r\n ile;version=\"6.6.1\",org.apache.bcel.generic;version=\"6.6.1\",org.apach\r\n e.bcel.util;version=\"6.6.1\",org.apache.bcel.verifier;version=\"6.6.1\",\r\n org.apache.bcel.verifier.exc;version=\"6.6.1\",org.apache.bcel.verifier\r\n .statics;version=\"6.6.1\",org.apache.bcel.verifier.structurals;version\r\n =\"6.6.1\"\r\nBundle-Name: Apache Commons BCEL\r\nBundle-Version: 6.6.1\r\nBuild-Jdk-Spec: 1.8\r\nCreated-By: Apache Maven Bundle Plugin 5.1.8\r\nSpecification-Version: 6.6\r\n\r\n",
-          "path": "META-INF/jarjar/bcel-6.6.1.jar!/META-INF/MANIFEST.MF",
-          "sha256": "6744a00e03138018cebc442f313b716f483583040a3bfd7fbf0a998d3d4bed96"
-        },
-        {
-          "body": "Manifest-Version: 1.0\r\nExport-Package: org.apache.commons.math3;version=\"3.6.1\",org.apache.co\r\n mmons.math3.analysis;version=\"3.6.1\",org.apache.commons.math3.analysi\r\n s.differentiation;version=\"3.6.1\",org.apache.commons.math3.analysis.f\r\n unction;version=\"3.6.1\",org.apache.commons.math3.analysis.integration\r\n ;version=\"3.6.1\",org.apache.commons.math3.analysis.integration.gauss;\r\n version=\"3.6.1\",org.apache.commons.math3.analysis.interpolation;versi\r\n on=\"3.6.1\",org.apache.commons.math3.analysis.polynomials;version=\"3.6\r\n .1\",org.apache.commons.math3.analysis.solvers;version=\"3.6.1\",org.apa\r\n che.commons.math3.complex;version=\"3.6.1\",org.apache.commons.math3.df\r\n p;version=\"3.6.1\",org.apache.commons.math3.distribution;version=\"3.6.\r\n 1\",org.apache.commons.math3.distribution.fitting;version=\"3.6.1\",org.\r\n apache.commons.math3.exception;version=\"3.6.1\",org.apache.commons.mat\r\n h3.exception.util;version=\"3.6.1\",org.apache.commons.math3.filter;ver\r\n sion=\"3.6.1\",org.apache.commons.math3.fitting;version=\"3.6.1\",org.apa\r\n che.commons.math3.fitting.leastsquares;version=\"3.6.1\",org.apache.com\r\n mons.math3.fraction;version=\"3.6.1\",org.apache.commons.math3.genetics\r\n ;version=\"3.6.1\",org.apache.commons.math3.geometry;version=\"3.6.1\",or\r\n g.apache.commons.math3.geometry.enclosing;version=\"3.6.1\",org.apache.\r\n commons.math3.geometry.euclidean.oned;version=\"3.6.1\",org.apache.comm\r\n ons.math3.geometry.euclidean.threed;version=\"3.6.1\",org.apache.common\r\n s.math3.geometry.euclidean.twod;version=\"3.6.1\",org.apache.commons.ma\r\n th3.geometry.euclidean.twod.hull;version=\"3.6.1\",org.apache.commons.m\r\n ath3.geometry.hull;version=\"3.6.1\",org.apache.commons.math3.geometry.\r\n partitioning;version=\"3.6.1\",org.apache.commons.math3.geometry.partit\r\n ioning.utilities;version=\"3.6.1\",org.apache.commons.math3.geometry.sp\r\n herical.oned;version=\"3.6.1\",org.apache.commons.math3.geometry.spheri\r\n cal.twod;version=\"3.6.1\",org.apache.commons.math3.linear;version=\"3.6\r\n .1\",org.apache.commons.math3.ml.clustering;version=\"3.6.1\",org.apache\r\n .commons.math3.ml.clustering.evaluation;version=\"3.6.1\",org.apache.co\r\n mmons.math3.ml.distance;version=\"3.6.1\",org.apache.commons.math3.ml.n\r\n euralnet;version=\"3.6.1\",org.apache.commons.math3.ml.neuralnet.oned;v\r\n ersion=\"3.6.1\",org.apache.commons.math3.ml.neuralnet.sofm;version=\"3.\r\n 6.1\",org.apache.commons.math3.ml.neuralnet.sofm.util;version=\"3.6.1\",\r\n org.apache.commons.math3.ml.neuralnet.twod;version=\"3.6.1\",org.apache\r\n .commons.math3.ml.neuralnet.twod.util;version=\"3.6.1\",org.apache.comm\r\n ons.math3.ode;version=\"3.6.1\",org.apache.commons.math3.ode.events;ver\r\n sion=\"3.6.1\",org.apache.commons.math3.ode.nonstiff;version=\"3.6.1\",or\r\n g.apache.commons.math3.ode.sampling;version=\"3.6.1\",org.apache.common\r\n s.math3.optim;version=\"3.6.1\",org.apache.commons.math3.optim.linear;v\r\n ersion=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.scalar;versio\r\n n=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.scalar.gradient;ve\r\n rsion=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.scalar.noderiv\r\n ;version=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.vector;vers\r\n ion=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.vector.jacobian;\r\n version=\"3.6.1\",org.apache.commons.math3.optim.univariate;version=\"3.\r\n 6.1\",org.apache.commons.math3.optimization;version=\"3.6.1\",org.apache\r\n .commons.math3.optimization.direct;version=\"3.6.1\",org.apache.commons\r\n .math3.optimization.fitting;version=\"3.6.1\",org.apache.commons.math3.\r\n optimization.general;version=\"3.6.1\",org.apache.commons.math3.optimiz\r\n ation.linear;version=\"3.6.1\",org.apache.commons.math3.optimization.un\r\n ivariate;version=\"3.6.1\",org.apache.commons.math3.primes;version=\"3.6\r\n .1\",org.apache.commons.math3.random;version=\"3.6.1\",org.apache.common\r\n s.math3.special;version=\"3.6.1\",org.apache.commons.math3.stat;version\r\n =\"3.6.1\",org.apache.commons.math3.stat.clustering;version=\"3.6.1\",org\r\n .apache.commons.math3.stat.correlation;version=\"3.6.1\",org.apache.com\r\n mons.math3.stat.descriptive;version=\"3.6.1\",org.apache.commons.math3.\r\n stat.descriptive.moment;version=\"3.6.1\",org.apache.commons.math3.stat\r\n .descriptive.rank;version=\"3.6.1\",org.apache.commons.math3.stat.descr\r\n iptive.summary;version=\"3.6.1\",org.apache.commons.math3.stat.inferenc\r\n e;version=\"3.6.1\",org.apache.commons.math3.stat.interval;version=\"3.6\r\n .1\",org.apache.commons.math3.stat.ranking;version=\"3.6.1\",org.apache.\r\n commons.math3.stat.regression;version=\"3.6.1\",org.apache.commons.math\r\n 3.transform;version=\"3.6.1\",org.apache.commons.math3.util;version=\"3.\r\n 6.1\"\r\nPrivate-Package: assets.org.apache.commons.math3.exception.util,assets\r\n .org.apache.commons.math3.random\r\nImplementation-Title: Apache Commons Math\r\nBuilt-By: ward\r\nTool: Bnd-2.3.0.201405100607\r\nRequire-Capability: osgi.ee;filter:=\"(&(osgi.ee=JavaSE)(version=1.5))\"\r\nImplementation-Vendor: The Apache Software Foundation\r\nImplementation-Vendor-Id: org.apache\r\nSpecification-Title: Apache Commons Math\r\nBundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt\r\nBundle-SymbolicName: org.apache.commons.math3\r\nX-Compile-Target-JDK: 1.5\r\nImplementation-Version: 3.6.1\r\nSpecification-Vendor: The Apache Software Foundation\r\nBundle-Name: Apache Commons Math\r\nCreated-By: Apache Maven Bundle Plugin\r\nImplementation-URL: http://commons.apache.org/proper/commons-math/\r\nX-Compile-Source-JDK: 1.5\r\nBundle-Vendor: The Apache Software Foundation\r\nBuild-Jdk: 1.7.0_95\r\nBundle-Version: 3.6.1\r\nBnd-LastModified: 1458235858159\r\nBundle-ManifestVersion: 2\r\nBundle-Description: The Apache Commons Math project is a library of li\r\n ghtweight, self-contained mathematics and statistics components addre\r\n ssing the most common practical problems not immediately available in\r\n  the Java programming language or commons-lang.\r\nBundle-DocURL: http://commons.apache.org/proper/commons-math/\r\nInclude-Resource: assets/org/apache/commons/math3/random/new-joe-kuo-6\r\n .1000=src/main/resources/assets/org/apache/commons/math3/random/new-j\r\n oe-kuo-6.1000,assets/org/apache/commons/math3/exception/util/Localize\r\n dFormats_fr.properties=src/main/resources/assets/org/apache/commons/m\r\n ath3/exception/util/LocalizedFormats_fr.properties,META-INF/LICENSE.t\r\n xt=LICENSE.txt,META-INF/NOTICE.txt=NOTICE.txt\r\nSpecification-Version: 3.6.1\r\nImplementation-Build: 16abfe5de688cc52fb0396e0609cb33044b15653; 2016-0\r\n 3-17 13:30:43-0400\r\nArchiver-Version: Plexus Archiver\r\n\r\n",
-          "path": "META-INF/jarjar/commons-math3-3.6.1.jar!/META-INF/MANIFEST.MF",
-          "sha256": "0de004203bd6118880882c4cd8e0571455e698911e4b6270aa575c234d74ebc4"
-        },
-        {
-          "body": "Manifest-Version: 1.0\r\nArchiver-Version: Plexus Archiver\r\nBuilt-By: jitpack\r\nCreated-By: Apache Maven 3.6.1\r\nBuild-Jdk: 1.8.0_292\r\n\r\n",
-          "path": "META-INF/jarjar/luaj-core-3.0.8-figura.jar!/META-INF/MANIFEST.MF",
-          "sha256": "827b578626e70af3ad194203a2ebba8aeb60b2f200fe8a16f4b9b9e64618c42b"
-        },
-        {
-          "body": "Manifest-Version: 1.0\r\nArchiver-Version: Plexus Archiver\r\nBuilt-By: jitpack\r\nCreated-By: Apache Maven 3.6.1\r\nBuild-Jdk: 1.8.0_292\r\n\r\n",
-          "path": "META-INF/jarjar/luaj-jse-3.0.8-figura.jar!/META-INF/MANIFEST.MF",
-          "sha256": "827b578626e70af3ad194203a2ebba8aeb60b2f200fe8a16f4b9b9e64618c42b"
-        },
-        {
-          "body": "Manifest-Version: 1.0\r\nSpecification-Title: simplebedrockmodel\r\nSpecification-Vendor: [TartaricAcid, MaydayMemory, MoePus, Hidomatn, xjq\r\n sh]\r\nSpecification-Version: 2.2.1-neoforge+mc1.21.1\r\nImplementation-Title: SimpleBedrockModel\r\nImplementation-Version: 2.2.1-neoforge+mc1.21.1\r\nImplementation-Vendor: [TartaricAcid, MaydayMemory, MoePus, Hidomatn, xj\r\n qsh]\r\nImplementation-Timestamp: 2026-05-06T13:55:23+0900\r\n\r\n",
-          "path": "META-INF/jarjar/simplebedrockmodel-2.2.1-neoforge+mc1.21.1.jar!/META-INF/MANIFEST.MF",
-          "sha256": "4bf2a2b2f5c5cec5c161b002076fc179d43c556222d1b85d2dd6b4b0fdac22d1"
-        },
-        {
-          "body": "modLoader = \"javafml\"\nloaderVersion = \"[4,)\"\nlicense = \"LGPL-3.0\"\nshowAsResourcePack = false\n\n[[mods]]\nmodId = \"simplebedrockmodel\"\nversion = \"2.2.1-neoforge+mc1.21.1\"\ndisplayName = \"SimpleBedrockModel\"\nauthors = \"[TartaricAcid, MaydayMemory, MoePus, Hidomatn, xjqsh]\"\ndescription = '''A library for loading Minecraft Bedrock Edition entity models and animation'''\n\n[[mixins]]\nconfig = \"simplebedrockmodel.mixins.json\"\n\n[[dependencies.\"simplebedrockmodel\"]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n[[dependencies.\"simplebedrockmodel\"]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.1,1.22)\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n",
-          "path": "META-INF/jarjar/simplebedrockmodel-2.2.1-neoforge+mc1.21.1.jar!/META-INF/neoforge.mods.toml",
-          "sha256": "3d8ad1ff65678ccf079e8e36a17266a4e2819276ac328306047e260e07129cc3"
-        },
-        {
-          "body": "{\r\n  \"jars\": [\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"com.maydaymemory\",\r\n        \"artifact\": \"mae\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[1.1.2,)\",\r\n        \"artifactVersion\": \"1.1.2\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/mae-1.1.2.jar\",\r\n      \"isObfuscated\": false\r\n    }\r\n  ]\r\n}\r\n",
-          "path": "META-INF/jarjar/simplebedrockmodel-2.2.1-neoforge+mc1.21.1.jar!/META-INF/jarjar/metadata.json",
-          "sha256": "87fe758211fc9841f0d8f144b383ec1c9d7cdbe3455ba3cd3ff2d16a34a2a9fc"
-        },
-        {
-          "body": "Manifest-Version: 1.0\r\n\r\n",
-          "path": "META-INF/jarjar/simplebedrockmodel-2.2.1-neoforge+mc1.21.1.jar!/META-INF/jarjar/mae-1.1.2.jar!/META-INF/MANIFEST.MF",
-          "sha256": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff"
-        }
-      ],
-      "filename": "tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
-      "key": "curseforge:1353462",
-      "kind": "mod",
-      "modules": [
-        {
-          "dependencies": [],
-          "description": "",
-          "descriptor": "META-INF/neoforge.mods.toml",
-          "embedded": false,
-          "homepage": "",
-          "id": "tacz",
-          "issues": "",
-          "name": "Timeless & Classics Guns: Zero",
-          "version": "1.1.8-hotfix-r7"
-        },
-        {
-          "dependencies": [
-            {
-              "id": "neoforge",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[21,)",
-              "side": "both"
-            },
-            {
-              "id": "minecraft",
-              "kind": "required",
-              "ordering": "none",
-              "range": "[1.21.1,1.22)",
-              "side": "both"
-            }
-          ],
-          "description": "A library for loading Minecraft Bedrock Edition entity models and animation",
-          "descriptor": "META-INF/jarjar/simplebedrockmodel-2.2.1-neoforge+mc1.21.1.jar!/META-INF/neoforge.mods.toml",
-          "embedded": true,
-          "homepage": "",
-          "id": "simplebedrockmodel",
-          "issues": "",
-          "name": "SimpleBedrockModel",
-          "version": "2.2.1-neoforge+mc1.21.1"
-        }
-      ],
-      "name": "[UNOFFICIAL] TaCZ NeoForge Port",
-      "optional": {},
-      "page": "https://www.curseforge.com/projects/1353462",
-      "path": "mods/tacz-1-21-1.pw.toml",
-      "pinned": false,
-      "provider_version": "9027337",
-      "release": "https://www.curseforge.com/projects/1353462/files/9027337",
-      "sha256": "fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470",
+      "release": "https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.23/system_milady-neoforge-1.21.1-0.1.0-alpha.23.jar",
+      "sha256": "0abb88d749900a7d8e5e82de502c35f26b5ea1b784f82106c3ef9ae7791026a4",
       "side": "both"
     },
     {
@@ -22116,6 +21385,143 @@
       "provider_version": "6120652",
       "release": "https://www.curseforge.com/projects/510648/files/6120652",
       "sha256": "1f5ddf931531ef294a3091aa9ddc019cecc03569090489662c368dec56343297",
+      "side": "both"
+    },
+    {
+      "download": {
+        "hash": "760cfbbd52783213567d4d7b167caafd1654854b",
+        "hash-format": "sha1",
+        "mode": "metadata:curseforge"
+      },
+      "evidence": [
+        {
+          "body": "Manifest-Version: 1.0\r\n\r\n",
+          "path": "META-INF/MANIFEST.MF",
+          "sha256": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff"
+        },
+        {
+          "body": "modLoader = \"javafml\"\nloaderVersion = \"[1,)\"\nlogoFile = \"logo.png\"\nauthors = \"Serene Wave Studio | Timeless Squad; NeoForge port contributors: MUKSC/TACZ-1.21.1\"\nlicense = \"GPL3 / CC BY-NC-ND 4.0\"\n\n[[mods]]\nmodId = \"tacz\"\nversion = \"1.2.0-hotfix\"\ndisplayName = \"Timeless & Classics Guns: Zero\"\ndescription = '''\n'''\n\n[[mixins]]\nconfig = \"tacz.mixins.json\"\n\n[[mixins]]\nconfig = \"tacz.compat.acceleratedrendering.mixins.json\"\n\n[[mixins]]\nconfig = \"tacz.compat.iris.mixins.json\"\n\n[[dependencies.\"tacz\"]]\nmodId = \"neoforge\"\ntype = \"REQUIRED\"\nversionRange = \"[21,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n[[dependencies.\"tacz\"]]\nmodId = \"minecraft\"\ntype = \"REQUIRED\"\nversionRange = \"[1.21.1]\"\nordering = \"NONE\"\nside = \"BOTH\"\n",
+          "path": "META-INF/neoforge.mods.toml",
+          "sha256": "67dc013048f14d1dbc517adfaa29c6ee4adafee28add97b7eae5be3104276c9e"
+        },
+        {
+          "body": "{\r\n  \"jars\": [\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"com.github.FiguraMC.luaj\",\r\n        \"artifact\": \"luaj-core\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[3.0.8-figura,)\",\r\n        \"artifactVersion\": \"3.0.8-figura\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/luaj-core-3.0.8-figura.jar\",\r\n      \"isObfuscated\": false\r\n    },\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"com.github.FiguraMC.luaj\",\r\n        \"artifact\": \"luaj-jse\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[3.0.8-figura,)\",\r\n        \"artifactVersion\": \"3.0.8-figura\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/luaj-jse-3.0.8-figura.jar\",\r\n      \"isObfuscated\": false\r\n    },\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"com.github.mcmodderanchor\",\r\n        \"artifact\": \"simplebedrockmodel\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[2.6.3-neoforge-mc1.21.1,)\",\r\n        \"artifactVersion\": \"2.6.3-neoforge-mc1.21.1\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/simplebedrockmodel-2.6.3-neoforge-mc1.21.1.jar\",\r\n      \"isObfuscated\": false\r\n    },\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"org.apache.bcel\",\r\n        \"artifact\": \"bcel\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[6.6.1,)\",\r\n        \"artifactVersion\": \"6.6.1\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/bcel-6.6.1.jar\",\r\n      \"isObfuscated\": false\r\n    },\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"org.apache.commons\",\r\n        \"artifact\": \"commons-math3\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[3.6.1,)\",\r\n        \"artifactVersion\": \"3.6.1\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/commons-math3-3.6.1.jar\",\r\n      \"isObfuscated\": false\r\n    }\r\n  ]\r\n}\r\n",
+          "path": "META-INF/jarjar/metadata.json",
+          "sha256": "10d258658a019c1f859818c5c965e3ed0b56317ad8c767637f3a3f658045e246"
+        },
+        {
+          "body": "Manifest-Version: 1.0\r\nImplementation-Title: Apache Commons BCEL\r\nBundle-Description: Apache Commons Bytecode Engineering Library\r\nAutomatic-Module-Name: org.apache.bcel\r\nBundle-License: https://www.apache.org/licenses/LICENSE-2.0.txt\r\nBundle-SymbolicName: org.apache.bcel\r\nImplementation-Version: 6.6.1\r\nSpecification-Vendor: The Apache Software Foundation\r\nBundle-ManifestVersion: 2\r\nSpecification-Title: Apache Commons BCEL\r\nBundle-DocURL: https://commons.apache.org/proper/commons-bcel\r\nBundle-Vendor: The Apache Software Foundation\r\nInclude-Resource: META-INF/NOTICE.txt=NOTICE.txt,META-INF/LICENSE.txt=\r\n LICENSE.txt\r\nImport-Package: javax.swing,javax.swing.border,javax.swing.event,org.a\r\n pache.commons.lang3\r\nRequire-Capability: osgi.ee;filter:=\"(&(osgi.ee=JavaSE)(version=1.8))\"\r\nTool: Bnd-6.3.1.202206071316\r\nImplementation-Vendor: The Apache Software Foundation\r\nExport-Package: org.apache.bcel;version=\"6.6.1\",org.apache.bcel.classf\r\n ile;version=\"6.6.1\",org.apache.bcel.generic;version=\"6.6.1\",org.apach\r\n e.bcel.util;version=\"6.6.1\",org.apache.bcel.verifier;version=\"6.6.1\",\r\n org.apache.bcel.verifier.exc;version=\"6.6.1\",org.apache.bcel.verifier\r\n .statics;version=\"6.6.1\",org.apache.bcel.verifier.structurals;version\r\n =\"6.6.1\"\r\nBundle-Name: Apache Commons BCEL\r\nBundle-Version: 6.6.1\r\nBuild-Jdk-Spec: 1.8\r\nCreated-By: Apache Maven Bundle Plugin 5.1.8\r\nSpecification-Version: 6.6\r\n\r\n",
+          "path": "META-INF/jarjar/bcel-6.6.1.jar!/META-INF/MANIFEST.MF",
+          "sha256": "6744a00e03138018cebc442f313b716f483583040a3bfd7fbf0a998d3d4bed96"
+        },
+        {
+          "body": "Manifest-Version: 1.0\r\nExport-Package: org.apache.commons.math3;version=\"3.6.1\",org.apache.co\r\n mmons.math3.analysis;version=\"3.6.1\",org.apache.commons.math3.analysi\r\n s.differentiation;version=\"3.6.1\",org.apache.commons.math3.analysis.f\r\n unction;version=\"3.6.1\",org.apache.commons.math3.analysis.integration\r\n ;version=\"3.6.1\",org.apache.commons.math3.analysis.integration.gauss;\r\n version=\"3.6.1\",org.apache.commons.math3.analysis.interpolation;versi\r\n on=\"3.6.1\",org.apache.commons.math3.analysis.polynomials;version=\"3.6\r\n .1\",org.apache.commons.math3.analysis.solvers;version=\"3.6.1\",org.apa\r\n che.commons.math3.complex;version=\"3.6.1\",org.apache.commons.math3.df\r\n p;version=\"3.6.1\",org.apache.commons.math3.distribution;version=\"3.6.\r\n 1\",org.apache.commons.math3.distribution.fitting;version=\"3.6.1\",org.\r\n apache.commons.math3.exception;version=\"3.6.1\",org.apache.commons.mat\r\n h3.exception.util;version=\"3.6.1\",org.apache.commons.math3.filter;ver\r\n sion=\"3.6.1\",org.apache.commons.math3.fitting;version=\"3.6.1\",org.apa\r\n che.commons.math3.fitting.leastsquares;version=\"3.6.1\",org.apache.com\r\n mons.math3.fraction;version=\"3.6.1\",org.apache.commons.math3.genetics\r\n ;version=\"3.6.1\",org.apache.commons.math3.geometry;version=\"3.6.1\",or\r\n g.apache.commons.math3.geometry.enclosing;version=\"3.6.1\",org.apache.\r\n commons.math3.geometry.euclidean.oned;version=\"3.6.1\",org.apache.comm\r\n ons.math3.geometry.euclidean.threed;version=\"3.6.1\",org.apache.common\r\n s.math3.geometry.euclidean.twod;version=\"3.6.1\",org.apache.commons.ma\r\n th3.geometry.euclidean.twod.hull;version=\"3.6.1\",org.apache.commons.m\r\n ath3.geometry.hull;version=\"3.6.1\",org.apache.commons.math3.geometry.\r\n partitioning;version=\"3.6.1\",org.apache.commons.math3.geometry.partit\r\n ioning.utilities;version=\"3.6.1\",org.apache.commons.math3.geometry.sp\r\n herical.oned;version=\"3.6.1\",org.apache.commons.math3.geometry.spheri\r\n cal.twod;version=\"3.6.1\",org.apache.commons.math3.linear;version=\"3.6\r\n .1\",org.apache.commons.math3.ml.clustering;version=\"3.6.1\",org.apache\r\n .commons.math3.ml.clustering.evaluation;version=\"3.6.1\",org.apache.co\r\n mmons.math3.ml.distance;version=\"3.6.1\",org.apache.commons.math3.ml.n\r\n euralnet;version=\"3.6.1\",org.apache.commons.math3.ml.neuralnet.oned;v\r\n ersion=\"3.6.1\",org.apache.commons.math3.ml.neuralnet.sofm;version=\"3.\r\n 6.1\",org.apache.commons.math3.ml.neuralnet.sofm.util;version=\"3.6.1\",\r\n org.apache.commons.math3.ml.neuralnet.twod;version=\"3.6.1\",org.apache\r\n .commons.math3.ml.neuralnet.twod.util;version=\"3.6.1\",org.apache.comm\r\n ons.math3.ode;version=\"3.6.1\",org.apache.commons.math3.ode.events;ver\r\n sion=\"3.6.1\",org.apache.commons.math3.ode.nonstiff;version=\"3.6.1\",or\r\n g.apache.commons.math3.ode.sampling;version=\"3.6.1\",org.apache.common\r\n s.math3.optim;version=\"3.6.1\",org.apache.commons.math3.optim.linear;v\r\n ersion=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.scalar;versio\r\n n=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.scalar.gradient;ve\r\n rsion=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.scalar.noderiv\r\n ;version=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.vector;vers\r\n ion=\"3.6.1\",org.apache.commons.math3.optim.nonlinear.vector.jacobian;\r\n version=\"3.6.1\",org.apache.commons.math3.optim.univariate;version=\"3.\r\n 6.1\",org.apache.commons.math3.optimization;version=\"3.6.1\",org.apache\r\n .commons.math3.optimization.direct;version=\"3.6.1\",org.apache.commons\r\n .math3.optimization.fitting;version=\"3.6.1\",org.apache.commons.math3.\r\n optimization.general;version=\"3.6.1\",org.apache.commons.math3.optimiz\r\n ation.linear;version=\"3.6.1\",org.apache.commons.math3.optimization.un\r\n ivariate;version=\"3.6.1\",org.apache.commons.math3.primes;version=\"3.6\r\n .1\",org.apache.commons.math3.random;version=\"3.6.1\",org.apache.common\r\n s.math3.special;version=\"3.6.1\",org.apache.commons.math3.stat;version\r\n =\"3.6.1\",org.apache.commons.math3.stat.clustering;version=\"3.6.1\",org\r\n .apache.commons.math3.stat.correlation;version=\"3.6.1\",org.apache.com\r\n mons.math3.stat.descriptive;version=\"3.6.1\",org.apache.commons.math3.\r\n stat.descriptive.moment;version=\"3.6.1\",org.apache.commons.math3.stat\r\n .descriptive.rank;version=\"3.6.1\",org.apache.commons.math3.stat.descr\r\n iptive.summary;version=\"3.6.1\",org.apache.commons.math3.stat.inferenc\r\n e;version=\"3.6.1\",org.apache.commons.math3.stat.interval;version=\"3.6\r\n .1\",org.apache.commons.math3.stat.ranking;version=\"3.6.1\",org.apache.\r\n commons.math3.stat.regression;version=\"3.6.1\",org.apache.commons.math\r\n 3.transform;version=\"3.6.1\",org.apache.commons.math3.util;version=\"3.\r\n 6.1\"\r\nPrivate-Package: assets.org.apache.commons.math3.exception.util,assets\r\n .org.apache.commons.math3.random\r\nImplementation-Title: Apache Commons Math\r\nBuilt-By: ward\r\nTool: Bnd-2.3.0.201405100607\r\nRequire-Capability: osgi.ee;filter:=\"(&(osgi.ee=JavaSE)(version=1.5))\"\r\nImplementation-Vendor: The Apache Software Foundation\r\nImplementation-Vendor-Id: org.apache\r\nSpecification-Title: Apache Commons Math\r\nBundle-License: http://www.apache.org/licenses/LICENSE-2.0.txt\r\nBundle-SymbolicName: org.apache.commons.math3\r\nX-Compile-Target-JDK: 1.5\r\nImplementation-Version: 3.6.1\r\nSpecification-Vendor: The Apache Software Foundation\r\nBundle-Name: Apache Commons Math\r\nCreated-By: Apache Maven Bundle Plugin\r\nImplementation-URL: http://commons.apache.org/proper/commons-math/\r\nX-Compile-Source-JDK: 1.5\r\nBundle-Vendor: The Apache Software Foundation\r\nBuild-Jdk: 1.7.0_95\r\nBundle-Version: 3.6.1\r\nBnd-LastModified: 1458235858159\r\nBundle-ManifestVersion: 2\r\nBundle-Description: The Apache Commons Math project is a library of li\r\n ghtweight, self-contained mathematics and statistics components addre\r\n ssing the most common practical problems not immediately available in\r\n  the Java programming language or commons-lang.\r\nBundle-DocURL: http://commons.apache.org/proper/commons-math/\r\nInclude-Resource: assets/org/apache/commons/math3/random/new-joe-kuo-6\r\n .1000=src/main/resources/assets/org/apache/commons/math3/random/new-j\r\n oe-kuo-6.1000,assets/org/apache/commons/math3/exception/util/Localize\r\n dFormats_fr.properties=src/main/resources/assets/org/apache/commons/m\r\n ath3/exception/util/LocalizedFormats_fr.properties,META-INF/LICENSE.t\r\n xt=LICENSE.txt,META-INF/NOTICE.txt=NOTICE.txt\r\nSpecification-Version: 3.6.1\r\nImplementation-Build: 16abfe5de688cc52fb0396e0609cb33044b15653; 2016-0\r\n 3-17 13:30:43-0400\r\nArchiver-Version: Plexus Archiver\r\n\r\n",
+          "path": "META-INF/jarjar/commons-math3-3.6.1.jar!/META-INF/MANIFEST.MF",
+          "sha256": "0de004203bd6118880882c4cd8e0571455e698911e4b6270aa575c234d74ebc4"
+        },
+        {
+          "body": "Manifest-Version: 1.0\r\nArchiver-Version: Plexus Archiver\r\nBuilt-By: jitpack\r\nCreated-By: Apache Maven 3.6.1\r\nBuild-Jdk: 1.8.0_292\r\n\r\n",
+          "path": "META-INF/jarjar/luaj-core-3.0.8-figura.jar!/META-INF/MANIFEST.MF",
+          "sha256": "827b578626e70af3ad194203a2ebba8aeb60b2f200fe8a16f4b9b9e64618c42b"
+        },
+        {
+          "body": "Manifest-Version: 1.0\r\nArchiver-Version: Plexus Archiver\r\nBuilt-By: jitpack\r\nCreated-By: Apache Maven 3.6.1\r\nBuild-Jdk: 1.8.0_292\r\n\r\n",
+          "path": "META-INF/jarjar/luaj-jse-3.0.8-figura.jar!/META-INF/MANIFEST.MF",
+          "sha256": "827b578626e70af3ad194203a2ebba8aeb60b2f200fe8a16f4b9b9e64618c42b"
+        },
+        {
+          "body": "Manifest-Version: 1.0\r\nSpecification-Title: simplebedrockmodel\r\nSpecification-Vendor: [TartaricAcid, MaydayMemory, MoePus, Hidomatn, xjq\r\n sh]\r\nSpecification-Version: 2.6.3-neoforge-mc1.21.1\r\nImplementation-Title: SBM-1.21.1\r\nImplementation-Version: 2.6.3-neoforge-mc1.21.1\r\nImplementation-Vendor: [TartaricAcid, MaydayMemory, MoePus, Hidomatn, xj\r\n qsh]\r\nImplementation-Timestamp: 2026-11-14T20:04:07+0800\r\n\r\n",
+          "path": "META-INF/jarjar/simplebedrockmodel-2.6.3-neoforge-mc1.21.1.jar!/META-INF/MANIFEST.MF",
+          "sha256": "3bc45460af46e6c6d4281e1daeada0375d3d4c7ab178b3021c37e03ce9a05195"
+        },
+        {
+          "body": "modLoader = \"javafml\"\nloaderVersion = \"[4,)\"\nlicense = \"LGPL-3.0\"\nshowAsResourcePack = false\n\n[[mods]]\nmodId = \"simplebedrockmodel\"\nversion = \"2.6.3-neoforge-mc1.21.1\"\ndisplayName = \"SimpleBedrockModel\"\nauthors = \"[TartaricAcid, MaydayMemory, MoePus, Hidomatn, xjqsh]\"\ndescription = '''A library for loading Minecraft Bedrock Edition entity models and animation'''\n\n[[mixins]]\nconfig = \"simplebedrockmodel.mixins.json\"\n\n[[dependencies.\"simplebedrockmodel\"]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n[[dependencies.\"simplebedrockmodel\"]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.1,1.22)\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n\n[[dependencies.\"simplebedrockmodel\"]]\nmodId = \"acceleratedrendering\"\ntype = \"optional\"\nversionRange = \"[1.0.8,)\"\nordering = \"AFTER\"\nside = \"CLIENT\"\n",
+          "path": "META-INF/jarjar/simplebedrockmodel-2.6.3-neoforge-mc1.21.1.jar!/META-INF/neoforge.mods.toml",
+          "sha256": "52e067c7d59e1298337fc8ad39c8f21d1e8d74a467c59d9e931a6d09e4aef440"
+        },
+        {
+          "body": "{\r\n  \"jars\": [\r\n    {\r\n      \"identifier\": {\r\n        \"group\": \"com.maydaymemory\",\r\n        \"artifact\": \"mae\"\r\n      },\r\n      \"version\": {\r\n        \"range\": \"[1.1.4,)\",\r\n        \"artifactVersion\": \"1.1.4\"\r\n      },\r\n      \"path\": \"META-INF/jarjar/mae-1.1.4.jar\",\r\n      \"isObfuscated\": false\r\n    }\r\n  ]\r\n}\r\n",
+          "path": "META-INF/jarjar/simplebedrockmodel-2.6.3-neoforge-mc1.21.1.jar!/META-INF/jarjar/metadata.json",
+          "sha256": "e99ad6dc6546b4afd79713323369066206662113652ede1d78ff4cd24ccbe589"
+        },
+        {
+          "body": "Manifest-Version: 1.0\r\n\r\n",
+          "path": "META-INF/jarjar/simplebedrockmodel-2.6.3-neoforge-mc1.21.1.jar!/META-INF/jarjar/mae-1.1.4.jar!/META-INF/MANIFEST.MF",
+          "sha256": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff"
+        }
+      ],
+      "filename": "tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
+      "key": "curseforge:1028108",
+      "kind": "mod",
+      "modules": [
+        {
+          "dependencies": [
+            {
+              "id": "neoforge",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[21,)",
+              "side": "both"
+            },
+            {
+              "id": "minecraft",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[1.21.1]",
+              "side": "both"
+            }
+          ],
+          "description": "",
+          "descriptor": "META-INF/neoforge.mods.toml",
+          "embedded": false,
+          "homepage": "",
+          "id": "tacz",
+          "issues": "",
+          "name": "Timeless & Classics Guns: Zero",
+          "version": "1.2.0-hotfix"
+        },
+        {
+          "dependencies": [
+            {
+              "id": "neoforge",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[21,)",
+              "side": "both"
+            },
+            {
+              "id": "minecraft",
+              "kind": "required",
+              "ordering": "none",
+              "range": "[1.21.1,1.22)",
+              "side": "both"
+            },
+            {
+              "id": "acceleratedrendering",
+              "kind": "optional",
+              "ordering": "after",
+              "range": "[1.0.8,)",
+              "side": "client"
+            }
+          ],
+          "description": "A library for loading Minecraft Bedrock Edition entity models and animation",
+          "descriptor": "META-INF/jarjar/simplebedrockmodel-2.6.3-neoforge-mc1.21.1.jar!/META-INF/neoforge.mods.toml",
+          "embedded": true,
+          "homepage": "",
+          "id": "simplebedrockmodel",
+          "issues": "",
+          "name": "SimpleBedrockModel",
+          "version": "2.6.3-neoforge-mc1.21.1"
+        }
+      ],
+      "name": "[TaCZ] Timeless and Classics Zero Guns",
+      "optional": {},
+      "page": "https://www.curseforge.com/projects/1028108",
+      "path": "mods/timeless-and-classics-zero.pw.toml",
+      "pinned": false,
+      "provider_version": "9623169",
+      "release": "https://www.curseforge.com/projects/1028108/files/9623169",
+      "sha256": "f07dc9cab8c3baa27bbbb740e38c30512cae38972d5d4792a3c0d21bc82ad601",
       "side": "both"
     },
     {
@@ -24528,11 +23934,10 @@
       "config/amendments-common.toml": "b77c8ca7470b59011f9d0c1f3f68a235778c2693b7cb132e535a48b7ea8df74b",
       "config/apotheosis/apotheosis.cfg": "ff66eabc62131fb4e27597678b10d9a6e632c508420dd80d29fb2a664213e1aa",
       "config/bcc-common.toml": "76038f56040f7c9afb0cebe62a5a6673374b4e91a88acde36603e32abdf96ae9",
-      "config/betterdays-common.toml": "235351026dadd2d5ea2b058ab6310b1092f6dec7d7226dcdade97d151c6d4256",
       "config/clienttweaks-common.toml": "b1f146dbb9a17a47d1be154c5c26cf6c2396cba5f97790a8f557d300d92210e7",
       "config/cupboard.json": "82507d9ec4ac684154ecfc10792b6c9fca4e71f185116ef0a4b3bcee47683b14",
       "config/default_files/customfov.txt": "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a",
-      "config/default_files/options.txt": "6bad9a872e73cf92c95fa95333efc4e59abc6458d840cad4edd6279c0a11dcc7",
+      "config/default_files/options.txt": "1781c7f6ee922f9be54f117e60d17a51dd10ca3686e608e4a028eeeabcefdc5f",
       "config/desiredservers/desiredservers.json": "3b6f73445eaaed1c6f7709a532658c9fd7acd7566d3737186857f7fe5ceccdb4",
       "config/dokimobs-common.toml": "920191d903b1263555833cd5ccb25a202cbee7d0ddafa84e2bd26ca09bb2a0cf",
       "config/effecttimerplus.json": "611e26624a5623643476375c8be77c71aac47c55900e646fd1043a2232a61ba7",
@@ -24556,18 +23961,15 @@
       "config/railcraft-client.toml": "14c164b97a815a5462073c53a94f95b47c7cea8dc65aaa4cd8f61553d96876ca",
       "config/recolouredtooltips.json": "4881a950abc5af96307080a49f6d7a0170ec6b680566fe319ebe4dc3d77aee93",
       "config/sidekick.ini": "f492b177c297ee8a8f1713ad898ec470616b992cbe80d2beecf21fdeeff2f25b",
-      "config/simple-rpc/server-entries.toml": "c0f805a22438339d68aacf46339f6f9d47cd9737ab0a6e4c8af3b772f7028849",
-      "config/simple-rpc/simple-rpc.toml": "94c78ed9d21698d153a64fcd004e9b082c3564158b5e884461e13535fff3b5b4",
       "config/simplebackups-common.toml": "b6af8c0adf33584f0e19ec926178ee5d51053ae2014f715716baf9194f6b5bb6",
       "config/structureessentials.json": "11866e37fdcd966127a9e6b8f4759d7a0be7cbb49e67cc9e581ca9c7c8f32880",
-      "config/system_milady-startup.toml": "9cd45d02dff1f432da0886f52b1320c56af77adcad2ae2df2867885ec0dd5e57",
+      "config/system_milady-startup.toml": "3eb43b5924126329daaa706f730caedc438389dcb2ba5ddde4360c1ab5d52e29",
       "config/system_milady/bindings/transporter-route-probes.bindings": "48986e4856ad2115f1bb1231e705a739d7b8028b709bb3890f7667548cc5c886",
+      "config/system_milady/keybind-baseline.properties": "5ddde7f51fcc51c1df615fa8e451e478d2c65cb944f39271f7bc3dd51bfd82c5",
       "config/system_milady/launch.properties": "993c1e7888c4a543cce4843a9b76006eadd7c5fb66bab165e5387ae977d38b15",
       "config/touhou_little_maid-common.toml": "66784542373a749b4207078906208d3887b59f4dcfac0342757ca72889a5d6db",
       "config/transmog.json": "6c52249c560629b1cc7a5b4247d9e55e7e92f1923fcfcc37b6318b4d472e8355",
       "config/tslatentitystatus-client.toml": "982fb084d463bb00a7cc8094815d0d9466a54c94f5795fca53664b540e39ca07",
-      "config/voicechat/voicechat-client.properties": "d13b961bace0f9a5f4f8b650547b0788d6bb7faa6d208bb43d51b6bc0b7c4037",
-      "config/voicechat/voicechat-server.properties": "ddab6fcb752c6e62859ec4947069bf31f919445b26cd853dc11437e2f53dab5b",
       "config/waystones-common.toml": "8cce6eebaad39fd78935bc7246570fecf9f85f34020b829c4d16e4c356f455fc",
       "config/yigd.json": "01d786aee2f7eca99d6b043a1bd1dc06aae50b8b96f003310fcee8213e668228",
       "customfov.txt": "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a",
@@ -24630,7 +24032,6 @@
       "kubejs/unused/server_scripts/invisTrail.js": "cda16c4f612284753e2ba77f80e44bfd480198154e25bd1a60ed47bb217c1cba",
       "kubejs/unused/server_scripts/stripInvisInWater.js": "ce8c1a10301f6649a97795ca16f7e9ecd8db2257db930d1c7104e655e4cf3ddb",
       "local/ftbchunks/client-config.snbt": "d41ad6ba994ee5a5407ba5fa3e4ecb30965a392f6cdf3b5f2559a51321ea67ff",
-      "mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar": "79c8c96a83626147588edeea44fdecddaa5a76d346f3cbe417699586a3fb7d06",
       "mods/accelerated-decay.pw.toml": "0c31f109b6c4dca94a153fbdd827bbd5f96149fd5c7863ba0ba41fcab801afe0",
       "mods/adorn-for-forge.pw.toml": "de6134a7e780e7aed193db59d5f195f8eaa1f3336c3ef308cc1385b7823e8d94",
       "mods/advanced-loot-info.pw.toml": "b51ad1464de64d8ebb52ea9527e8c0dab3b4ebbb455b8075c20c5d41bf3a1417",
@@ -24662,7 +24063,6 @@
       "mods/asynclogger.pw.toml": "a447913468605234e2f87e008223b75c8f9d5762f630616ce184c14062473db8",
       "mods/athena.pw.toml": "682fd4aef38fca5a2dee7cb858d6f64f81637b25f3f251e70a2b04b1a70aea5c",
       "mods/atlas-api.pw.toml": "8c6d5170ca4f3e42a3ff45ec2891a24fef98ab136f3e427fc34af23564d9e7dc",
-      "mods/atlasviewer.pw.toml": "52b346f578db2574d763a80498ff3009b271d4507a670a33c216e575eab4a6e8",
       "mods/attributefix.pw.toml": "a445471ac6843bcf9fb76eabb4357de0357dfa7782be536a7827a26764fe45c1",
       "mods/autochefs-delight.pw.toml": "6ffd3974dac599c325533619265b6d222e3243f7cd9507d78ac2ae00162498d6",
       "mods/automobility.pw.toml": "03bf4c83390893faab62e2122e9265712a721bd3cd8e0d603f5daddc2549bbd5",
@@ -24675,7 +24075,6 @@
       "mods/beautify-decorate.pw.toml": "54f70c24912210d007d2640268704364c1464fec1fc11172c5a1c7cf62ffb609",
       "mods/better-compatibility-checker.pw.toml": "55fe1f1a0b72abf4b697b3e0d8f5449e590bb519d26a29e6eeac049161003a34",
       "mods/better-title-screen.pw.toml": "2b1c1051ef634b20c409b69494c44f2ced60cf19a1f98c74c8b436ef971fa54c",
-      "mods/betterdays.pw.toml": "72ca919be55dd04a4d8369ef530427382fe6c4e6df35c4d3d67fbf0ff365622f",
       "mods/biome-music.pw.toml": "12d56697c2350c0bd9669e35bd87fba89984cfc0016be1cc3ec0eb05b876a3bc",
       "mods/blueprint.pw.toml": "16ba84aa4357c8ca27afc6f92225b94ae4a965dfef3eed9240c3062436e1fd0f",
       "mods/bookshelf.pw.toml": "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308",
@@ -24716,9 +24115,7 @@
       "mods/cow-tools.pw.toml": "e2abcbfe17bd5a673cbc507d15cb394a71eae201b43b438a6a93c47432942b57",
       "mods/crafting-slots.pw.toml": "4571236b804843956280d52cd6d04aa0325b018759ab6dea36f1a65daf641dfa",
       "mods/crafting-tweaks.pw.toml": "9942062b933fc042f551ff9539c81ca37ef8e97eec7d35f7800805a9d285b956",
-      "mods/crash-assistant.pw.toml": "8cb7ed61c9d40c9f60a3c7d360f7fba1e3902a75127a6377ce2f0733825982d0",
       "mods/crash-utilities.pw.toml": "6457e8702c7c3d603e1e35252bf2388db4ec44c875209af3c4364a79f4c1709c",
-      "mods/craterlib.pw.toml": "de458df2b3c8254aac109a8f34dbefdf1a1945b09f231aa25ffc9c647c95a78a",
       "mods/cultural-delights.pw.toml": "a74fbcd267dd3f701edc4a7d888a5c8fbfb603076f072a95b4dd8c65308fae65",
       "mods/cupboard.pw.toml": "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43",
       "mods/curios.pw.toml": "f92e7a06645e41ea1934dc420eb2772edb1708c0d71cb427baef8cf753acb934",
@@ -24753,7 +24150,6 @@
       "mods/experiencelib.pw.toml": "832116ba3f826af7f8ccfc56d11c19a350cd152fe194f0d27c1b1c9f3db30ed7",
       "mods/exposure-polaroid.pw.toml": "b028ea56ceb42800058d585ae45c5acc8a465034a1cde8f0daa14802cb313cc0",
       "mods/exposure.pw.toml": "c21fdfb4055a25a2658c58995e0088f973b570c0c0b60e3bb8bf8291fa2a8e64",
-      "mods/extreme-sound-muffler.pw.toml": "c8dc552aab96bc9ab2fcaa0ae5a240f47ae828c934f8eeb5269cfe642ff8ceb5",
       "mods/falling-leaves-forge.pw.toml": "f5b029566157fcc63dafcaef401b67821269547cb6fc014e4c0e7394796ea94f",
       "mods/farmers-delight.pw.toml": "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96",
       "mods/farsight.pw.toml": "ae75d10c50a6aa2742411dd202d07b1bfc8a70081c156336f7f1ad536252214c",
@@ -24786,7 +24182,6 @@
       "mods/geckolib.pw.toml": "4cf7eb494f48576e28895ee5f362878f95c6bad65372666106140fdae82d0c4c",
       "mods/get-it-together-drops.pw.toml": "2b527d9cc1b1b919deae4a829f39c71b447a5012332809ade812971eae06bf7d",
       "mods/glodium.pw.toml": "9aafdd83668c1b903caf0245b0bf2de3bb743befaa78d39e74a95c9933d624ac",
-      "mods/gnetum.pw.toml": "dbfaef6b523d20768a843ca28f0de41912c6d0dc20a124e3bde35b304c0b1ead",
       "mods/goated.pw.toml": "9c3f011d3627208ede7dde7e5aa80b37ac1da3f1b0e6b42782b7defa1f2f6ec9",
       "mods/guideme.pw.toml": "d37a576e8345f7c7fe6ad9364d8da15309a7085bfda05f91558556791e33f24c",
       "mods/heartstone.pw.toml": "c69571fa2474077412bfee0166baaa415f0ccdbf2a0179fc6a2cc380185e7123",
@@ -24844,6 +24239,8 @@
       "mods/mekanism-generators.pw.toml": "d270c535152d5388823cbd3913a0f14b088ef14f91f9eec61444f1102d19bdc1",
       "mods/mekanism.pw.toml": "290b13afab94146d1159d821b73c8c98f5299b4df75fd28e826f9fd409e9bb40",
       "mods/merequester.pw.toml": "490c62f126037c9258c345e3f2a1c523f004179c7026072d9301391f9c5ecf75",
+      "mods/milady-on-air.pw.toml": "731cec59d3281a4518860e897f9d9bcdc3a019b0f63fedefe7e6de3a3b230395",
+      "mods/miladyvoice.pw.toml": "3e7d8bc3edd6a0d4a5eed717e4d91b874c9a1436dbd00b1550136b0ad12fa9da",
       "mods/misc-tweaks.pw.toml": "4775390496a852f1bb9829e52166ec81c4c9cff8f753ee9eafb24bc1cb090a4f",
       "mods/mmmmmmmmmmmm.pw.toml": "9f49c7407a38c6d066c22d315754378e3d1babb4673d62c1531a1453d74090e9",
       "mods/model-gap-fix.pw.toml": "de97e04da7383f948463a2c2dd73884a474a9b20a64591061dd27cd0bc8988c2",
@@ -24860,10 +24257,9 @@
       "mods/mysterious-mountain-lib.pw.toml": "5ed526fa4aae3c132bb7fe7c66c5665d1990364265e64320c9667875147a2c95",
       "mods/nanny.pw.toml": "6cc0b4f7848405ec1eeab1df639aab3952273c7d0c2b47cc8056b0ea7dd0ff97",
       "mods/neo-blahaj.pw.toml": "367aa8af482db87d95e212088abc7d48c7872d64c794aa68cba125508454f34f",
-      "mods/neoauth.pw.toml": "5837e3d15efdd727d7c430494ddf46ed7f303376167ecb962f598aa18365b48d",
       "mods/neruina.pw.toml": "44712bc049291758d2d7b7bd1de5ef72b528ddc5c0dab50745d9c2a32951e4db",
       "mods/netherportalfix.pw.toml": "78cf82fda4c8a7ea9556cf4481b43f38762151bcac0a09fd412f82d5f0883cc7",
-      "mods/no-chat-reports.pw.toml": "26aca541ff9f149ef8bfdf69efb258d23339affd9fba4612bddd01e759fb0ffd",
+      "mods/no-chat-reports.pw.toml": "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa",
       "mods/no-telemetry.pw.toml": "f557ccd936f4ea169e747a037bcff023594c343c726722034fa7b57804d3f10d",
       "mods/noisium.pw.toml": "c39f473bc613a79aaf8717ced14f9e081451118cd53521ac5d6e6cdd469a3f59",
       "mods/nolijium.pw.toml": "f448b2d9937031e57277bb9dee0425c9be9e3af552078d316d023f7af9a38b38",
@@ -24899,6 +24295,7 @@
       "mods/rechiseled.pw.toml": "ae8e448fe3c56667203cd20d9e96058594a8e263d96bc64fbcaebd07b89d23c9",
       "mods/recoloured-tooltips.pw.toml": "022cb4235e3275ecc7d811579086053987033e1e242fe165ae63e70b9cdd40ad",
       "mods/refurbished-furniture.pw.toml": "208de52370a896983814bd3f69ed0e2b46ca52d99603656562f3890f96d151da",
+      "mods/reminet-connect.pw.toml": "888da30dff12fb0499a75076c5f722b43f6987da1f126967542765303eae985a",
       "mods/repeatable-trial-vaults.pw.toml": "ee0200fb345d843a7074fccd4f29566ad99d0dccef2a367df7ed323d7a6e8b5d",
       "mods/resourceful-config.pw.toml": "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95",
       "mods/resourceful-lib.pw.toml": "aa83553db30adc47f86010f6443340251323a62ee3f9415a0c4332cb6d502419",
@@ -24918,11 +24315,7 @@
       "mods/sidekick.pw.toml": "2a3a0567a2ce801d0e359470add39707de13705680e72c4b5795d6aff261acbe",
       "mods/simple-backups.pw.toml": "0d76b6f0f8b2cbe44931c7094c416aab1d1534c47cbee499f01c546e5e09b42b",
       "mods/simple-creative-menu.pw.toml": "8cd22120886f2d33a664b8856c3e7265ef8846e9fb5a82d76e359b44412f56b5",
-      "mods/simple-discord-link-bot-forge-fabric-spigot.pw.toml": "9efb5beee9c3f2d4ad70a8c7b3b0280a5f9f6da576671a0534541c1e7fc28544",
-      "mods/simple-discord-rpc.pw.toml": "d404de58c0ccc04a52a9b8d9540b355ee7a77c9c88c58ab1b4ffbf07d0357e7c",
-      "mods/simple-music-control.pw.toml": "b6a3a48500f124713b521313c57898d36ea156d9b4d41a43ca0a21ad35c1a47a",
       "mods/simple-snowy-fix-forge-fabric.pw.toml": "a77a5c811e89f70077c8a2fb72f6c77bebe018a3713d90266a4454fac4d1a8c4",
-      "mods/simple-voice-chat.pw.toml": "9e324cddedb5c8a25b577a4fcf23cb27e96ae4cb638b57854fac68dda294c20f",
       "mods/smart-completion.pw.toml": "b8682cb2d147e4bce290259c4a8a0ae992e4d1f4fb92abd83edef46b254a71d2",
       "mods/smarter-farmers-farmers-replant.pw.toml": "36b8d98dbb476927786adb571d8d9df830d16a624be85e8c7f82eafd16e43ede",
       "mods/snow-under-trees.pw.toml": "47c46327364e22244eddf4e3ce8d0bd88ebf8f561d8511e76b0f0e5aeb8419a4",
@@ -24941,12 +24334,12 @@
       "mods/supermartijn642s-core-lib.pw.toml": "bb48f46b7273421f7b80fb7a1abe1e778b9329bbfb615dca0b9efb61a67297f6",
       "mods/supplementaries-squared.pw.toml": "ccb454443d90a9bbbd60cfb05cf5cc8bc7235b981c89e40dc7796a41277e56b1",
       "mods/supplementaries.pw.toml": "ac16a3b327930527b268695816a0be285bdb0a384480b231c6fd2ccbe87f401f",
-      "mods/system-milady.pw.toml": "b15f1fc9f4ac4e21ef46b36c1354b178ea665d9ec8135d3b76e1f1ffd2aea652",
-      "mods/tacz-1-21-1.pw.toml": "8c1a3b4ed3e14490c8c8e1cfe7f000d25727290cd1dd26ce41b029c396f4e885",
+      "mods/system-milady.pw.toml": "9c451a9c5a181c2f2e8c1962e745c06b14f0b3af7ba2037b16c1feb9e4c1773b",
       "mods/tank-storage.pw.toml": "04bb52ee676beccd4ee7588d208d73013b9f91b455f151a7d82641b02958a413",
       "mods/terralith.pw.toml": "f083c3cdf6aadc3b033e20ba8ccc929d5e1b86a0be50b05dc638d7f76dab5024",
       "mods/the-block-box.pw.toml": "dd4c534f1bbaa22bf8f0ee3d1e24b43b355561148d423f05e4a47211abf77335",
       "mods/theobsidianboat.pw.toml": "9980ad99eadf8fe8688c25c8846185cc5fd5bb5ff61516f0f0b932818773574e",
+      "mods/timeless-and-classics-zero.pw.toml": "e0efef74659a72db9107493d61b70aff4fce30f29c6a751c04d8cf9d40b0d57d",
       "mods/tip-of-the-loom.pw.toml": "f20f3d9ff7e12296b5517395aba9425af4c81ed3f8ded2a9037e938709417788",
       "mods/tips.pw.toml": "bac3e7345e231fed332269d78d4259eb3ae194217a330707961f67c1e7ce0670",
       "mods/titanium.pw.toml": "3a38b581421787f8f5e6c59c07347fa1b0abe25943c8adc437bcb26a641e042e",
@@ -24986,13 +24379,13 @@
       "mods/zume.pw.toml": "145943325d3b47d7fb916835d8530645e3f5806c72f68f9d75183493b2c68425",
       "moonlight-global-datapacks/miladycraft-hidden-mod-data/pack.mcmeta": "adf0212b75213199ebbda4b9ca0dcd8b8dd730d2ae57a9e4a0f5620b62d81c2e",
       "observable_announce": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "options.txt": "f37b4aecd453dc5d7e04ac3b52e6309837b409f41e637ff4f4f8e8b37127b4c1",
+      "options.txt": "04f5020d65e522ef3f4e59ef6842d67619df9c31b9d79d0103718d403724e2c1",
       "packwiz-installer-bootstrap.jar": "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c",
       "packwiz-installer.jar": "c9f646908d340d84773948a9a7d98bc1dae250d35e1016dc6e2b8459760b5598",
       "resourcepacks/when-dungeons-arise-loot-tweaks.pw.toml": "69224f25c19c3fce9c58323d98df97e7c12f47448ea35ff27bd802cd3cf7e249",
       "shaderpacks/complementary-reimagined.pw.toml": "fe2fb19ba4d0fec45626237b701d857ac3c7c961efd5b4b7ccfff6cd512872f8"
     },
-    "pack_sha256": "5db85582a2303c6fc2c077c0f229eaa035f3a2908a3419aeb1997f45b4892071"
+    "pack_sha256": "f1a5df4fb81106fd15f9d5170f1449a468c8431c6fcb05144dd3852ffdf17e2f"
   },
   "pack": {
     "name": "Miladycraft",

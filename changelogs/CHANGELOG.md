@@ -4,12 +4,60 @@
 
 Release records preserve exact pack inputs. Recording a release does not assert that it has been deployed or published. Earlier unrecorded updates have not been reconstructed.
 
-## Unreleased
+## 1.6.0-alpha-2026-12-06-1 · 2026-12-06
+
+Pack 1.6.0-alpha · [Recorded mod catalogue](modlist/1.6.0-alpha-2026-12-06-1.md) · [Snapshot](../changelogs/snapshots/1.6.0-alpha-2026-12-06-1.json)
+
+Pre-Ball login, voice, theatre, and scaling transfiguration on SMP.
+
+Promotes the latest lab-authored core mods from DEV to SMP:
+- System Milady 0.1.0-alpha.23 (500-player scrollable Tab list sorted by RemiNET handle, flicker-free [atmosphere] day/night and weather controls replacing BetterDays, /symi operator shorthand, and versioned one-time keybind baseline applier).
+- RemiNET Connect (Miladylink) 0.1.0-alpha.8 (one-time RemiNET account link gate, FIFO join queue, Ball admission readiness, and full Discord crosschat relay with live /reminet crosschat on|off and /reminet discord controls, anti-spam shield, bot presence/topic updates, /list, and /discord invite).
+- MiladyVoice 0.1.0-alpha.15 (500-player Ballroom SFU proximity voice with built-in Sound Muffler, Howl acoustics, Stage PA, and NeoForge Mods Config screen).
+- Milady On-Air 0.1.0-alpha.17 (Minkcast theatre screens, Ballroom speakers, persisted Audio Mixer, and opaque back/edge rendering).
+
+Retires Simple Discord Link, Simple Discord RPC, CraterLib, NeoAuth, Simple Voice Chat, Extreme Sound Muffler, AtlasViewer, Crash Assistant, Gnetum, BetterDays, and Simple Music Control, and switches TaCZ to the official NeoForge 1.21.1 release (1.2.0-hotfix). All SMP content mods remain intact.
+
+Ships a unified, conflict-free keybind baseline (including Drop Item set back to plain Q, MiladyVoice on V / . / , / N / G, and Milady On-Air Audio Mixer on ;) applied once to existing installs while preserving graphics, audio, sensitivity, and shader settings.
+
+### Added
+
+- [\[TaCZ\] Timeless and Classics Zero Guns](https://www.curseforge.com/projects/1028108): [1.2.0-hotfix](https://www.curseforge.com/projects/1028108/files/9623169).
+- [MiladyVoice](https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.15/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar): [0.1.0-alpha.15](https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.15/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar).
+- [No Chat Reports](https://modrinth.com/project/qQyHxfxd): [1.21.1-v2.9.1](https://modrinth.com/project/qQyHxfxd/version/ZV8eL55E).
+- [RemiNET Connect](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar): [0.1.0-alpha.8](https://github.com/virtualonno/miladycraft/releases/download/reminet-connect-0.1.0-alpha.8/reminet_connect-neoforge-1.21.1-0.1.0-alpha.8.jar).
+
+### Removed
+
+- [\[UNOFFICIAL\] TaCZ NeoForge Port](https://www.curseforge.com/projects/1353462): [1.1.8-hotfix-r7](https://www.curseforge.com/projects/1353462/files/9027337).
+- [AtlasViewer](https://www.curseforge.com/projects/633577): [9.2.0](https://www.curseforge.com/projects/633577/files/6088094).
+- [Better Days](https://www.curseforge.com/projects/895618): [3.3.6.3](https://www.curseforge.com/projects/895618/files/7978626).
+- [Crash Assistant](https://www.curseforge.com/projects/1154099): [1.11.12](https://www.curseforge.com/projects/1154099/files/8636685).
+- [CraterLib](https://www.curseforge.com/projects/867099): [3.1.3](https://www.curseforge.com/projects/867099/files/8884785).
+- [Extreme sound muffler - (Neo)Forge](https://www.curseforge.com/projects/363363): [3.57](https://www.curseforge.com/projects/363363/files/9039351).
+- [Gnetum](https://www.curseforge.com/projects/1220460): [3.3.6](https://www.curseforge.com/projects/1220460/files/8312039).
+- [NeoAuth](https://www.curseforge.com/projects/1140741): [1.0.1](https://www.curseforge.com/projects/1140741/files/7069504).
+- [No Chat Reports](https://www.curseforge.com/projects/634062): [1.21.1-v2.9.1](https://www.curseforge.com/projects/634062/files/5885735).
+- [Simple Discord Link Bot](https://www.curseforge.com/projects/541320): [3.4.5](https://www.curseforge.com/projects/541320/files/8884966).
+- [Simple Discord RPC](https://www.curseforge.com/projects/411816): [4.1.3+release.0](https://www.curseforge.com/projects/411816/files/8489200).
+- [Simple Music Control](https://www.curseforge.com/projects/1185599): [1.5.5](https://www.curseforge.com/projects/1185599/files/9130406).
+- [Simple Voice Chat](https://www.curseforge.com/projects/416089): [1.21.1-2.6.24; 2.6.24](https://www.curseforge.com/projects/416089/files/8928478).
+
+### Updated
+
+- [Milady On-Air](https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.17/milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar): [0.1.0-alpha.1](mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar) → [0.1.0-alpha.17](https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.17/milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar); filename: Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar → milady\_on\_air-neoforge-1.21.1-0.1.0-alpha.17.jar; path: mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar → mods/milady-on-air.pw.toml.
+- [System Milady](https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.23/system_milady-neoforge-1.21.1-0.1.0-alpha.23.jar): [0.1.0-alpha.15](https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.15/system_milady-neoforge-1.21.1-0.1.0-alpha.15.jar) → [0.1.0-alpha.23](https://github.com/virtualonno/miladycraft/releases/download/system-milady-0.1.0-alpha.23/system_milady-neoforge-1.21.1-0.1.0-alpha.23.jar); filename: system\_milady-neoforge-1.21.1-0.1.0-alpha.15.jar → system\_milady-neoforge-1.21.1-0.1.0-alpha.23.jar.
 
 ### Configuration and other pack files
 
+- Removed: config/betterdays-common.toml.
 - Changed: config/default\_files/options.txt.
+- Removed: config/simple-rpc/server-entries.toml.
+- Removed: config/simple-rpc/simple-rpc.toml.
 - Changed: config/system\_milady-startup.toml.
+- Added: config/system\_milady/keybind-baseline.properties.
+- Removed: config/voicechat/voicechat-client.properties.
+- Removed: config/voicechat/voicechat-server.properties.
 - Changed: options.txt.
 
 

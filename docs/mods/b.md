@@ -153,38 +153,6 @@ Mod IDs and versions: bcc 21.1.8.
 
 Source: better-compatability-checker-neoforge-21.1.8.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
-<a id="mod-32d63d7112c8ce9f"></a>
-### Better Days
-
-**[3.3.6.3](https://www.curseforge.com/projects/895618/files/7978626)** · client and server · [Source](https://www.curseforge.com/projects/895618) · [Pack entry](../../mods/betterdays.pw.toml)
-
-Gives you control over the passage of time by allowing you to customize the length of the day-night cycle and alters the Minecraft sleep mechanic by accelerating the speed of time.
-
-Author links: [https://github.com/wendall911/BetterDays](https://github.com/wendall911/BetterDays) · [https://github.com/wendall911/WhiteNoise](https://github.com/wendall911/WhiteNoise)
-
-Mod IDs and versions: betterdays 3.3.6.3.
-
-**Requires:** [Better Days (bundled)](b.md#mod-32d63d7112c8ce9f).
-
-**Dependencies and integrations**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| betterdays | whitenoise | required | \[2.2.0,3.0.0) | client and server | [Better Days (bundled)](b.md#mod-32d63d7112c8ce9f) |
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| betterdays | neoforge | required | \[4,) | client and server | runtime |
-| betterdays | minecraft | required | \[1.21.1, 1.21.2) | client and server | runtime |
-| whitenoise (bundled) | neoforge | required | \[4,) | client and server | runtime |
-| whitenoise (bundled) | minecraft | required | \[1.21.1, 1.21.2) | client and server | runtime |
-
-**Bundled modules:** whitenoise 2.2.0.
-
-Source: betterdays-1.21.1-3.3.6.3-NEOFORGE.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
 <a id="mod-55105c35910df71d"></a>
 ### Better Title Screen
 

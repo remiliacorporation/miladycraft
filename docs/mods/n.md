@@ -40,26 +40,6 @@ Mod IDs and versions: blahaj 2.0.0.
 
 Source: blahaj-neoforge-1.21.1-2.0.2.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
-<a id="mod-5c7d0c42bcf4855a"></a>
-### NeoAuth
-
-**[1.0.1](https://www.curseforge.com/projects/1140741/files/7069504)** · client and server · [Source](https://www.curseforge.com/projects/1140741) · [Pack entry](../../mods/neoauth.pw.toml)
-
-A Neoforge port of AuthMe
-
-Author links: [https://www.curseforge.com/minecraft/mc-mods/neoauth](https://www.curseforge.com/minecraft/mc-mods/neoauth)
-
-Mod IDs and versions: neo\_auth 1.0.1.
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| neo\_auth | minecraft | required | \[1.21,1.22) | client and server | runtime |
-| neo\_auth | neoforge | required | \[21.1.1,) | client and server | runtime |
-
-Source: NeoAuth-1.21.1-1.0.1.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
 <a id="mod-97955292e37ce928"></a>
 ### Neruina - Ticking Entity Fixer
 
@@ -114,10 +94,10 @@ Mod IDs and versions: netherportalfix 21.1.1.
 
 Source: netherportalfix-neoforge-1.21.1-21.1.1.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
-<a id="mod-806ff819865da1c7"></a>
+<a id="mod-0b8ab508ad2b6d8d"></a>
 ### No Chat Reports
 
-**[1.21.1-v2.9.1](https://www.curseforge.com/projects/634062/files/5885735)** · client and server · [Source](https://www.curseforge.com/projects/634062) · [Pack entry](../../mods/no-chat-reports.pw.toml)
+**[1.21.1-v2.9.1](https://modrinth.com/project/qQyHxfxd/version/ZV8eL55E)** · client and server · [Source](https://modrinth.com/project/qQyHxfxd) · [Pack entry](../../mods/no-chat-reports.pw.toml)
 
 Strips cryptographic signatures from player messages, making it impossible to track and associate them with your Mojang/Microsoft account, as well as use Player Chat Reporting feature.
 

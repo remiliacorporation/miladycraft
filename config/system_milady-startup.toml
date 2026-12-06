@@ -204,3 +204,19 @@
 	#Permanent default datapack function governance rules applied on server start whenever a world's
 	#<world>/systemmilady/governance.json does not explicitly override that pattern.
 	defaultFunctionRules = ["incendium:* = when-dimension-occupied minecraft:the_nether"]
+
+#Day/night cycle length and complex weather controls (replaces BetterDays without client sky flicker).
+#Miladycraft default: 2x day length (20 min) + 1x night length (10 min) = 2/3 day, 1/3 night.
+[atmosphere]
+	dayLengthMultiplier = 2.0
+	nightLengthMultiplier = 1.0
+	dayStartTick = 0
+	nightStartTick = 12000
+	timeFrozen = false
+	weatherLock = "NONE"
+	clearDurationMultiplier = 1.0
+	rainDurationMultiplier = 1.0
+	thunderDurationMultiplier = 1.0
+	rainChance = 1.0
+	thunderChance = 1.0
+	syncWeatherToTimeScale = false

@@ -9,14 +9,6 @@
 name = "Miladycraft Dev"
 version-label = "dev"
 remove = [
-    # Existing DEV removes (3)
-    "mods/simple-discord-link-bot-forge-fabric-spigot.pw.toml",
-    "mods/neoauth.pw.toml",
-    "mods/Milady-On-Air-0.1.0-alpha.1-neoforge-1.21.1-universal.jar",
-
-    # Replaced by official 1.21.1 TaCZ in overlay (1)
-    "mods/tacz-1-21-1.pw.toml",
-
     # Tech, Automation, Power & Bulk Storage — labels kept (42)
     "mods/applied-energistics-2.pw.toml",
     "mods/ae2-crafting-tree.pw.toml",
@@ -105,10 +97,7 @@ remove = [
     "mods/yungs-extras-neoforge.pw.toml",
     "resourcepacks/when-dungeons-arise-loot-tweaks.pw.toml",
 
-    # Voice, RPC, Viewers, FTB Quests & Survival Misc — JEI & FTB Chunks/Teams/Ranks/Essentials kept (27)
-    "mods/simple-voice-chat.pw.toml",
-    "mods/simple-discord-rpc.pw.toml",
-    "mods/craterlib.pw.toml",
+    # Viewers, FTB Quests & Survival Misc — JEI & FTB Chunks/Teams/Ranks/Essentials kept (24)
     "mods/advanced-loot-info.pw.toml",
     "mods/jepp.pw.toml",
     "mods/almost-unified.pw.toml",
@@ -175,43 +164,22 @@ remove = [
     "kubejs/server_scripts/hideItems.js",
     "kubejs/server_scripts/mekanism-radiation-disabled.js",
 
-    # Dead config files for removed mods (13)
+    # Dead config files for removed mods (9)
     "config/Mekanism/common.toml",
     "config/Mekanism/gear.toml",
     "config/OEB/replaceAnchor.json",
     "config/apotheosis/apotheosis.cfg",
     "config/oneenoughblock-common.toml",
     "config/railcraft-client.toml",
-    "config/simple-rpc/server-entries.toml",
-    "config/simple-rpc/simple-rpc.toml",
     "config/system_milady/bindings/transporter-route-probes.bindings",
     "config/touhou_little_maid-common.toml",
-    "config/voicechat/voicechat-client.properties",
-    "config/voicechat/voicechat-server.properties",
     "config/yigd.json",
-    # Replaced by MiladyVoice built-in Sound Muffler + HowlWorldAcoustics (1)
-    "mods/extreme-sound-muffler.pw.toml",
-    # Removed from DEV/Ball pack — obtuse crash popup menus and false driver blame (1)
-    "mods/crash-assistant.pw.toml",
-    # Removed — multi-pass HUD FBO caching causes 3-frame crosshair & hotbar flicker with ImmediatelyFast (1)
-    "mods/gnetum.pw.toml",
-    # Replaced by System Milady flicker-free [atmosphere] day/night & weather controls (2)
-    "mods/betterdays.pw.toml",
-    "config/betterdays-common.toml",
-    # Removed — "Now Playing" HUD overlay above hotbar & M keybind conflict with FTB Chunks Map (1)
-    "mods/simple-music-control.pw.toml",
-    # Removed — developer-only texture atlas inspector (1)
-    "mods/atlasviewer.pw.toml",
     # Replaced by Milady Dance (playeranimator kept for Iron's Spells 'n Spellbooks) (1)
     "mods/emotecraft-forge.pw.toml",
 ]
 override = [
-    "config/default_files/options.txt",
     "config/structureessentials.json",
-    "config/system_milady-startup.toml",
-    "mods/system-milady.pw.toml",
     "mods/moonedit.pw.toml",
     "kubejs/server_scripts/protected-event-zones.js",
     "kubejs/server_scripts/removedRecipes.js",
-    "options.txt",
 ]

@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-06",
+  "id": "1.6.0-alpha-2026-12-06-1",
+  "notes": "Pre-Ball login, voice, theatre, and scaling transfiguration on SMP.\n\nPromotes the latest lab-authored core mods from DEV to SMP:\n- System Milady 0.1.0-alpha.23 (500-player scrollable Tab list sorted by RemiNET handle, flicker-free [atmosphere] day/night and weather controls replacing BetterDays, /symi operator shorthand, and versioned one-time keybind baseline applier).\n- RemiNET Connect (Miladylink) 0.1.0-alpha.8 (one-time RemiNET account link gate, FIFO join queue, Ball admission readiness, and full Discord crosschat relay with live /reminet crosschat on|off and /reminet discord controls, anti-spam shield, bot presence/topic updates, /list, and /discord invite).\n- MiladyVoice 0.1.0-alpha.15 (500-player Ballroom SFU proximity voice with built-in Sound Muffler, Howl acoustics, Stage PA, and NeoForge Mods Config screen).\n- Milady On-Air 0.1.0-alpha.17 (Minkcast theatre screens, Ballroom speakers, persisted Audio Mixer, and opaque back/edge rendering).\n\nRetires Simple Discord Link, Simple Discord RPC, CraterLib, NeoAuth, Simple Voice Chat, Extreme Sound Muffler, AtlasViewer, Crash Assistant, Gnetum, BetterDays, and Simple Music Control, and switches TaCZ to the official NeoForge 1.21.1 release (1.2.0-hotfix). All SMP content mods remain intact.\n\nShips a unified, conflict-free keybind baseline (including Drop Item set back to plain Q, MiladyVoice on V / . / , / N / G, and Milady On-Air Audio Mixer on ;) applied once to existing installs while preserving graphics, audio, sensitivity, and shader settings.",
+  "previous": "1.6.0-alpha-2026-11-24-1",
+  "schema": "smoothstone.pack_release.v1",
+  "sequence": 29,
+  "snapshot": "changelogs/snapshots/1.6.0-alpha-2026-12-06-1.json",
+  "snapshot_sha256": "c3795433eaa103ad78e10d34d11fc6e6e4e3a43ac6bb5f2bb05148d869dfddf8"
+}

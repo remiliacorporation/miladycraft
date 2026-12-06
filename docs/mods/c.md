@@ -459,8 +459,6 @@ Mod IDs and versions: cloth\_config 15.0.140.
 
 **Used by:** [Advancements Reloaded](a.md#mod-ee24d63d8bb9e97b), [Axes Are Weapons](a.md#mod-8ae42df0a268dc63), [Inline](i.md#mod-71202556da7fa364), [Powah! (Rearchitected)](p.md#mod-d7f703ca25e92d83), [Trofers](t.md#mod-4af566364777a018).
 
-**Optional dependency of:** [Simple Voice Chat](s.md#mod-e336c745a872cb1e).
-
 **Runtime constraints**
 
 | From | Dependency | Kind | Version range | Side | Found in pack |
@@ -801,24 +799,6 @@ Mod IDs and versions: craftingtweaks 21.1.11.
 
 Source: craftingtweaks-neoforge-1.21.1-21.1.11.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
-<a id="mod-46eba471bcec66fc"></a>
-### Crash Assistant
-
-**[1.11.12](https://www.curseforge.com/projects/1154099/files/8636685)** · client only · [Source](https://www.curseforge.com/projects/1154099) · [Pack entry](../../mods/crash-assistant.pw.toml)
-
-Shows a GUI after Minecraft crashes, immediately showing all affected logs, crash reports, or hs\_err files. Provides a one-click solution to upload them, copy the link, and perform other actions for easier reporting, debugging, and troubleshooting, like analysis log for the most common crash reasons.
-
-Mod IDs and versions: crash\_assistant 1.11.12.
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| crash\_assistant | neoforge | required | \[20.6,) | client and server | runtime |
-| crash\_assistant | minecraft | required | \[1.20.6, 1.21.4\] | client and server | runtime |
-
-Source: CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
 <a id="mod-865817802a020cef"></a>
 ### Crash Utilities
 
@@ -836,28 +816,6 @@ Mod IDs and versions: crashutilities 9.0.4.
 | crashutilities | minecraft | required | \[1.21,1.21.1) | client and server | runtime |
 
 Source: crashutilities-9.0.4.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
-
-<a id="mod-5c55c31c7f9f8444"></a>
-### CraterLib
-
-**[3.1.3](https://www.curseforge.com/projects/867099/files/8884785)** · client and server · [Source](https://www.curseforge.com/projects/867099) · [Pack entry](../../mods/craterlib.pw.toml)
-
-A library mod used by First Dark Development and HypherionSA Mods
-
-Author links: [https://modrinth.com/mod/craterlib](https://modrinth.com/mod/craterlib)
-
-Mod IDs and versions: craterlib 3.1.3.
-
-**Used by:** [Simple Discord Link Bot](s.md#mod-77666bc0f27a57be), [Simple Discord RPC](s.md#mod-77afefd7a385e1aa).
-
-**Runtime constraints**
-
-| From | Dependency | Kind | Version range | Side | Found in pack |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| craterlib | neoforge | required | \[21.0.0-beta,) | client and server | runtime |
-| craterlib | minecraft | required | \[1.21,1.21.2) | client and server | runtime |
-
-Source: CraterLib-Neoforge-1.21-3.1.3.jar · META-INF/neoforge.mods.toml. Exact descriptor bodies and SHA-256 identities are retained in the structured snapshot.
 
 <a id="mod-f6f9ceea72620652"></a>
 ### Create: Some Assembly Required
