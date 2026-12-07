@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 1,
-  "published_at": "2026-12-07T23:53:24.580722200+00:00",
-  "pack_version": "1.6.3-ball+dev.df35e2f",
-  "manifest_sha256": "177e84a457b156f89a479656950068901ea6b91bbff44806b245e39ec85cb86b",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/177e84a457b156f89a479656950068901ea6b91bbff44806b245e39ec85cb86b.json",
+  "seq": 3,
+  "published_at": "2026-12-07T23:56:49.120912300+00:00",
+  "pack_version": "1.6.4-ball+dev.ad527cf",
+  "manifest_sha256": "cb72861028d6653a06d7816eec777fbe114a603a5f967efaeb74083c5a335985",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/cb72861028d6653a06d7816eec777fbe114a603a5f967efaeb74083c5a335985.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "MiladyVoice a16 + System Milady a26 + keybind baseline v2 on DEV"
+  "changelog_summary": "MiladyVoice a16 + System Milady a26 + keybind baseline v2 (1.6.4-ball+dev)"
 }

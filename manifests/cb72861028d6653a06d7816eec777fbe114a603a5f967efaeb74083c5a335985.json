@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.3-ball+dev.df35e2f",
+  "version": "1.6.4-ball+dev.ad527cf",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
