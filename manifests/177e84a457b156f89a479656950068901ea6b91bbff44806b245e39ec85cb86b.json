@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.2-ball+dev.298d117",
+  "version": "1.6.3-ball+dev.df35e2f",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2217,14 +2217,14 @@
     {
       "id": "miladyvoice",
       "name": "MiladyVoice",
-      "dest": "mods/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar",
+      "dest": "mods/miladyvoice-neoforge-1.21.1-0.1.0-alpha.16.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "7f4ba7dc49b1fedd4b8445e6ba1cdb1759ade5aa22fa98f6bc85076f3898246f2bc217e724be8b17e9e72b5aca1c539c2278d01036e076879ae4172354d70edc"
+        "value": "7f6f3a6774dcabe6bbced5cb764dd6d46e97b1ad1f5a13327c08555963cfdf79fd578e4379efb388794676ae163fafffd4400904ddb96fde8d9acfff99153910"
       },
       "sources": [
-        "https://github.com/virtualonno/miladycraft/releases/download/miladyvoice-0.1.0-alpha.15/miladyvoice-neoforge-1.21.1-0.1.0-alpha.15.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/miladyvoice-0.1.0-alpha.16/miladyvoice-neoforge-1.21.1-0.1.0-alpha.16.jar"
       ],
       "distribution": "direct"
     },
@@ -2812,14 +2812,14 @@
     {
       "id": "reminet-connect",
       "name": "RemiNET Connect",
-      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.10.jar",
+      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.11.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "0bed36138b8d84b38de2f0d98483830e1263f83d68326af9332fdda8a6776f3ed62c4396ea99ab26e96bd7440b2723071cda51e0952440ecdd7ce8095cb4be77"
+        "value": "718bde8f4e51a2f319915a6ed1c2ad4dab02e8e3a1de7ee7a3cfe9da1be2ab2f4505b8d6a5c00aacf40a1b74d2556c58a7cd20dc6a731638924e519cfe43656e"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.10/reminet_connect-neoforge-1.21.1-0.1.0-alpha.10.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.11/reminet_connect-neoforge-1.21.1-0.1.0-alpha.11.jar"
       ],
       "distribution": "direct"
     },
@@ -3320,28 +3320,28 @@
     {
       "id": "system-milady",
       "name": "System Milady",
-      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.25.jar",
+      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.26.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "45fe82f4cb217168d1eb45cd5e32da692978729935463164e8581a946c74275e31efa1633b04372ea03bfddc2afae8e173c41e931652db9e69edac58c9617cbb"
+        "value": "f1e89afd89a04747f9014edc844f1f0a23226c92a1379fcd99b97e006293ef2d934f69fb209536ddae94f006b47b0dd32a14721999707a5bc5f15f44bc86e815"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.25/system_milady-neoforge-1.21.1-0.1.0-alpha.25.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.26/system_milady-neoforge-1.21.1-0.1.0-alpha.26.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "system-milady-crowd",
       "name": "System Milady Crowd",
-      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.25.jar",
+      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.26.jar",
       "side": "server",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "8397ff38156a8eaf9e45d43cc9eaf2765766db0379da974bb72fdc5124cf16b849b65b1c4ed73052ac3db95509ebb8ae11fd5ab543ec9302acd9f9613f1104dd"
+        "value": "9e4b9b72d61ce1a9cc352331132d6350c7a074c51ad9ae44a2ff0c44db04a354f7564bd794a1389a37839e325c95ea43ffc9df1b9f37c8661c1a72eac873c6ba"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.25/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.25.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.26/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.26.jar"
       ],
       "distribution": "direct"
     },
@@ -3661,9 +3661,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "f8cff253b777d85fd54a6ddb8ce56dd9661948f519d0f93728064718bd261c42",
-    "size": 12253640,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/f8cff253b777d85fd54a6ddb8ce56dd9661948f519d0f93728064718bd261c42.zip"
+    "sha256": "2c12f4de57e51109e4babf57b4e59e1c0ff6536bbdc0df174a5bd60865202943",
+    "size": 12253571,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/2c12f4de57e51109e4babf57b4e59e1c0ff6536bbdc0df174a5bd60865202943.zip"
   },
   "override_files": [
     {
@@ -3710,8 +3710,8 @@
     },
     {
       "path": "config/default_files/options.txt",
-      "sha256": "1c8303506c21fc75146f84ac4b4cd0febc9b5493d732ddd6bc64584eda8eb841",
-      "size": 16246,
+      "sha256": "7216a6a000b7e3d23f433c68ee731bd8f23b400963c8c460abc35c8fe6cfa787",
+      "size": 16157,
       "side": "client",
       "policy": "seed"
     },
@@ -3906,8 +3906,8 @@
     },
     {
       "path": "config/system_milady/keybind-baseline.properties",
-      "sha256": "30b3b82226a3aa3fc89f048ba9d7bffd97a9128729c305fbb493abeb307e5930",
-      "size": 13787,
+      "sha256": "8b3857986c42c2dc2ded0f36bc6cd323b011283811fe8d187dbec6df377382d0",
+      "size": 13698,
       "side": "both",
       "policy": "track"
     },
@@ -4235,8 +4235,8 @@
     },
     {
       "path": "options.txt",
-      "sha256": "9e4eb6ccf9d43d759b72041d52b2957196283289ff233cb75e6aed5f2459abe5",
-      "size": 16246,
+      "sha256": "cd8cd3c950dd133a73210dd4e517217b5e620787b6f3eb913a9c009ca498fe78",
+      "size": 16157,
       "side": "client",
       "policy": "seed"
     },
@@ -5561,7 +5561,7 @@
           "path": [
             "key_keybind.sophisticatedbackpacks.open_backpack"
           ],
-          "value": "key.keyboard.b",
+          "value": "key.keyboard.unknown",
           "replaces": [
             "key.keyboard.unknown"
           ],
@@ -7239,18 +7239,6 @@
         },
         {
           "path": [
-            "key_key.miladyvoice.cycle_mode"
-          ],
-          "value": "key.keyboard.g",
-          "replaces": [
-            "key.keyboard.unknown"
-          ],
-          "force_rev": 0,
-          "mode": "default",
-          "on_remove": "keep"
-        },
-        {
-          "path": [
             "key_key.miladyvoice.deafen"
           ],
           "value": "key.keyboard.n",
@@ -7263,21 +7251,9 @@
         },
         {
           "path": [
-            "key_key.miladyvoice.mute"
-          ],
-          "value": "key.keyboard.comma",
-          "replaces": [
-            "key.keyboard.unknown"
-          ],
-          "force_rev": 0,
-          "mode": "default",
-          "on_remove": "keep"
-        },
-        {
-          "path": [
             "key_key.miladyvoice.open_menu"
           ],
-          "value": "key.keyboard.period",
+          "value": "key.keyboard.b",
           "replaces": [
             "key.keyboard.unknown"
           ],

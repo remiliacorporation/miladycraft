@@ -201,7 +201,7 @@ key_key.trashslot.delete_all:key.keyboard.delete:SHIFT
 key_keybind.advancedperipherals.description:key.keyboard.left.control
 key_placebo.toggleTrails:key.keyboard.unknown
 key_placebo.toggleWings:key.keyboard.unknown
-key_keybind.sophisticatedbackpacks.open_backpack:key.keyboard.b
+key_keybind.sophisticatedbackpacks.open_backpack:key.keyboard.unknown
 key_keybind.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_keybind.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
 key_keybind.sophisticatedbackpacks.sort:key.keyboard.unknown
@@ -358,10 +358,8 @@ modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
 key_key.milady_dance.open_picker:key.keyboard.x
-key_key.miladyvoice.cycle_mode:key.keyboard.g
 key_key.miladyvoice.deafen:key.keyboard.n
-key_key.miladyvoice.mute:key.keyboard.comma
-key_key.miladyvoice.open_menu:key.keyboard.period
+key_key.miladyvoice.open_menu:key.keyboard.b
 key_key.miladyvoice.ptt:key.keyboard.v
 key_key.milady_on_air.open_mixer:key.keyboard.semicolon
 key_key.milady_on_air.toggle_mute:key.keyboard.unknown
