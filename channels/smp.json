@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 2,
-  "published_at": "2026-12-07T23:19:23.033480600+00:00",
-  "pack_version": "1.6.2-ball",
-  "manifest_sha256": "690c5bc16e3ad03eefc47ca974970feb024c1d5f679b2c797c3ce106d2a2bfd4",
-  "manifest_url": "https://update.miladycraft.net/manifests/690c5bc16e3ad03eefc47ca974970feb024c1d5f679b2c797c3ce106d2a2bfd4.json",
+  "seq": 3,
+  "published_at": "2026-12-07T23:44:50.217836700+00:00",
+  "pack_version": "1.6.3-ball",
+  "manifest_sha256": "65146edd5769bb7f821beb491e93f3c6dc083a9b4db5ce063e7a5493686cddcb",
+  "manifest_url": "https://update.miladycraft.net/manifests/65146edd5769bb7f821beb491e93f3c6dc083a9b4db5ce063e7a5493686cddcb.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "System Milady 0.1.0-alpha.25: per-realm pseudo-adventure rules, natural-mob blocking, and /symi time presets"
+  "changelog_summary": "RemiNET Connect 0.1.0-alpha.11: fix automatic browser opening across Windows, macOS, and Linux"
 }
