@@ -1,62 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/openloader/packs/miladycraft-title.zip"
-hash = "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6"
-
-[[files]]
-file = "config/snowrealmagic-common.yaml"
-hash = "28fb4b1cf84c6740cc4796e6c66b1cefb23ce1735da9e6917b32ac8d1d8a28b8"
-
-[[files]]
-file = "config/snowundertrees-common.toml"
-hash = "31babd40a473f0894c591d4d5a45a8115de9914dd9a45a899370789aa2027179"
-
-[[files]]
-file = "config/structureessentials.json"
-hash = "6e676d82bde12f7e98a7fdc57adaa5ea8079d4656d7082cfe74442b387169ad4"
-
-[[files]]
 file = "config/system_milady_crowd-startup.toml"
 hash = "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317"
-
-[[files]]
-file = "kubejs/server_scripts/protected-event-zones.js"
-hash = "435300a376e6d7489983fdd3eea3ef645e166c2d7c6af517da773eea28e7fad9"
-
-[[files]]
-file = "kubejs/server_scripts/removedRecipes.js"
-hash = "fcf2a6df6c5400ff95ece51d15557e9d27a2678bf37a0d3dab6c64601331b330"
-
-[[files]]
-file = "mods/architects-palette.pw.toml"
-hash = "ffa80ab737db677474192e7f09f6b1daff0276e2e15c375b332feb3015376580"
-metafile = true
-
-[[files]]
-file = "mods/better-snowy-leaves.pw.toml"
-hash = "1361094e980215d91bafee38975c39b16ff819df36575ae0676b600f38678d6f"
-metafile = true
-
-[[files]]
-file = "mods/fairy-lights-neo.pw.toml"
-hash = "19725bbdaa06cf3dd435cc6004abe1f94d930c8a19ee5aa588f6bf4cee1326b6"
-metafile = true
-
-[[files]]
-file = "mods/macaws-holidays.pw.toml"
-hash = "8acade436959fe60ecc938e9474eaf07935ac842f86137f5e37c39a50c193cad"
-metafile = true
-
-[[files]]
-file = "mods/mannequins.pw.toml"
-hash = "5a3e6b325dc1e6f91b067e68d0cf257ac997cf257eaaa9bfe58860d2b7a2591a"
-metafile = true
-
-[[files]]
-file = "mods/milady-atelier.pw.toml"
-hash = "7fcf59d8f4c9b7ecd0673d4f2b997e715c062e67c7c1d2872f2c0bd2bce66083"
-metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
@@ -69,70 +15,5 @@ hash = "3b620613679bfe40ec05c4fc82d39ece1ac7852b6dd38f17201f3d7e76dc1555"
 metafile = true
 
 [[files]]
-file = "mods/milady-npcs.pw.toml"
-hash = "56a1a0634aefdbabcea5ace5d67a93c1ef0ab4a40bef2acff9bf5b46063c236f"
-metafile = true
-
-[[files]]
-file = "mods/minevegas-casino.pw.toml"
-hash = "c490c91b6b50e2cd4c3bf7496c515e37a5e56eb746bdca36bb862665bed863e3"
-metafile = true
-
-[[files]]
-file = "mods/moonedit.pw.toml"
-hash = "16d7634ac3f3abdc06891360a68e99c623776ffd2948c4ab56c9dc82c049d33f"
-metafile = true
-
-[[files]]
-file = "mods/netspi-lights.pw.toml"
-hash = "83b0c6da48da0a56bab85a48c415314c686a22b19e528cfcad059c668174f569"
-metafile = true
-
-[[files]]
-file = "mods/seasonal-decorations.pw.toml"
-hash = "d7f3948b9a4c964d689d964059e19409e1dcaab05a60c629d60c5e90d5644a7b"
-metafile = true
-
-[[files]]
-file = "mods/seasons-greetings.pw.toml"
-hash = "a6d64aff67216764e24107d0daaed4a094abc9ff2f6d5da60bcdc3cd958846b9"
-metafile = true
-
-[[files]]
-file = "mods/snow-real-magic.pw.toml"
-hash = "d94cd6666a307178d81546a3cdf5f165d52bd4b1801ba5a232b50d17aa37c698"
-metafile = true
-
-[[files]]
-file = "mods/snowy-spirit.pw.toml"
-hash = "ae7042e597d3a09c9414c48601d341e31a0d13ce46d2a7396c6931e1d6088ae1"
-metafile = true
-
-[[files]]
-file = "mods/sweaters.pw.toml"
-hash = "5fa2b40df410fde38fde4ac8ce4f5fd77ef3dd0a06b433b385f1a78e4d8473f3"
-metafile = true
-
-[[files]]
-file = "mods/system-milady-crowd.pw.toml"
-hash = "a0ecfdcd55887eefe2e1215a44b1fc861a39a4fb03c2a75b0f3b2dd7ec0bd4e1"
-metafile = true
-
-[[files]]
-file = "mods/windswept-integration.pw.toml"
-hash = "dea89ff3d2e8aa1e2d6a0c4e2a4d8acc4fa54644e65e8bdff5ab6b7b4048d48f"
-metafile = true
-
-[[files]]
-file = "mods/windsweptmod.pw.toml"
-hash = "1c82d41a1abc2eb5ae0ae74004c0f1af49bcd0a8c73ddf9080d170db142f364e"
-metafile = true
-
-[[files]]
-file = "mods/winterly.pw.toml"
-hash = "34c79089355f9961e53fd7db06f106f03a077ec62605b0d61d0e686ab4c6e289"
-metafile = true
-
-[[files]]
 file = "variant.toml"
-hash = "2d265fc1b0900365aea11b83dadaac0c2480caea602ddeb0a60c461d948df7a8"
+hash = "e4c84aa5c9a57b1f73164766766cab96043df326b8bb7ea33664462e1c2967ac"

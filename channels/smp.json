@@ -1,0 +1,14 @@
+{
+  "schema": "smoothstone.channel.v1",
+  "channel": "smp",
+  "seq": 1,
+  "published_at": "2026-12-07T22:54:23.224872600+00:00",
+  "pack_version": "1.6.1-ball",
+  "manifest_sha256": "daaebbb897e801c4592f33e70c0c9830320fbd0fd840095fb25b3fe7c3cba0a8",
+  "manifest_url": "https://update.miladycraft.net/manifests/daaebbb897e801c4592f33e70c0c9830320fbd0fd840095fb25b3fe7c3cba0a8.json",
+  "requires": [
+    "manifest.v1",
+    "patch.v1"
+  ],
+  "changelog_summary": "Grand Ball SMP pack cutover: reduced Ball modlist, Milady NPCs a3, RemiNET Connect a10, System Milady a24, and Ball title screen"
+}

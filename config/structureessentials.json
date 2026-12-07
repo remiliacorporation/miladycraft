@@ -87,12 +87,12 @@
   "warnMissingRegistryEntry": {
     // Prevents crashes due to missing registry entries (e.g., changes in mod structure IDs) by converting them into log error messages instead.
     // Default: true
-    "warnMissingRegistryEntry": true
+    "warnMissingRegistryEntry": false
   },
 
   "disableLegacyRandomCrashes": {
     // Prevents crashes caused by multithreaded access to thread-specific random number generators.
     // Default: true
-    "disableLegacyRandomCrashes": true
+    "disableLegacyRandomCrashes": false
   }
 }

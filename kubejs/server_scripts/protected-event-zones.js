@@ -70,49 +70,32 @@ const PROTECTED_TEAM_IDS = new Set([
   '9ac96e28-57c1-465b-9d9a-41d584f01c1a'
 ])
 const BLOCKED_ITEM_NAMESPACES = new Set([
-  'cataclysm',
   'etched',
-  'gamediscs',
   'irons_spellbooks',
   'tacz'
 ])
 const BLOCKED_ITEM_IDS = new Set([
   'another_furniture:service_bell',
-  'gateways:gate_pearl',
-  'horseman:copper_horn',
   'immersive_aircraft:bomb_bay',
   'immersive_aircraft:heavy_crossbow',
   'immersive_aircraft:rotary_cannon',
-  'industrialforegoing:infinity_hammer',
-  'industrialforegoing:infinity_launcher',
-  'industrialforegoing:infinity_nuke',
-  'industrialforegoing:infinity_trident',
-  'industrialforegoing:mycelial_rocket',
-  'mekanism:electric_bow',
-  'mekanism:flamethrower',
   'minecraft:end_crystal',
   'minecraft:respawn_anchor',
   'minecraft:tnt',
   'minecraft:tnt_minecart',
-  'railcraft:whistle_tuner',
   'refurbished_furniture:doorbell',
   'supplementaries:cannonball',
   'supplementaries:flute',
   'supplementaries:slingshot',
-  'supplementaries:spring_launcher',
-  'touhou_little_maid:red_fox_scroll',
-  'touhou_little_maid:servant_bell',
-  'touhou_little_maid:white_fox_scroll'
+  'supplementaries:spring_launcher'
 ])
 const BLOCKED_ITEM_PREFIXES = [
   'supplementaries:bomb',
   'supplementaries:cannon'
 ]
-const BLOCKED_BLOCK_NAMESPACES = new Set(['etched', 'gamediscs'])
+const BLOCKED_BLOCK_NAMESPACES = new Set(['etched'])
 const BLOCKED_BLOCK_IDS = new Set([
   'another_furniture:service_bell',
-  'cc_mb:music_box_block',
-  'computercraft:speaker',
   'minecraft:bell',
   'minecraft:jukebox',
   'minecraft:note_block',
@@ -121,8 +104,8 @@ const BLOCKED_BLOCK_IDS = new Set([
   'supplementaries:cannon',
   'supplementaries:speaker_block'
 ])
-const DISRUPTIVE_ENTITY_NAMESPACES = new Set(['cataclysm', 'irons_spellbooks', 'tacz'])
-const BLOCKED_DAMAGE_NAMESPACES = new Set(['cataclysm', 'irons_spellbooks', 'tacz'])
+const DISRUPTIVE_ENTITY_NAMESPACES = new Set(['irons_spellbooks', 'tacz'])
+const BLOCKED_DAMAGE_NAMESPACES = new Set(['irons_spellbooks', 'tacz'])
 const BLOCKED_DAMAGE_IDS = new Set([
   'minecraft:dragon_breath',
   'minecraft:indirect_magic',

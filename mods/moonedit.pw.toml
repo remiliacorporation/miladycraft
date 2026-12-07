@@ -1,8 +1,8 @@
 name = "moonedit"
-filename = "moonedit-neoforge-1.21.1-0.1.0-alpha.7.jar"
+filename = "moonedit-neoforge-1.21.1-0.1.0-alpha.9.jar"
 side = "both"
 
 [download]
-url = "https://github.com/virtualonno/miladycraft/releases/download/moonedit-0.1.0-alpha.7/moonedit-neoforge-1.21.1-0.1.0-alpha.7.jar"
+url = "https://github.com/virtualonno/miladycraft/releases/download/moonedit-0.1.0-alpha.9/moonedit-neoforge-1.21.1-0.1.0-alpha.9.jar"
 hash-format = "sha512"
-hash = "49d5afb95a6e5eabe18eb2bf3827876b2919b58e990dffb73640e691c8ce0ad2542f01f1b5b73e60fa1d73ac8321dd4256a990ab18e64911b63ab88f49dc36b9"
+hash = "c1d6fcecf85b092aef541618384cb00d14acbe181b1d7d7014fabab16c00c496c8befbf100e82e483ffde6a622ab260a4d20aa57056ed3b1816ba6893f76e966"
