@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 1,
-  "published_at": "2026-12-07T23:19:25.386763200+00:00",
-  "pack_version": "1.6.2-ball+dev.298d117",
-  "manifest_sha256": "36a67049638a07391760696e4ee0e84cd20dcda41c3a62632ec5eb04b89d8b48",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/36a67049638a07391760696e4ee0e84cd20dcda41c3a62632ec5eb04b89d8b48.json",
+  "seq": 2,
+  "published_at": "2026-12-07T23:44:46.768170900+00:00",
+  "pack_version": "1.6.3-ball+dev",
+  "manifest_sha256": "212592d2a8db5561e9313df790005fb1b5070a87f149f606cebeae51672eb54d",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/212592d2a8db5561e9313df790005fb1b5070a87f149f606cebeae51672eb54d.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "System Milady 0.1.0-alpha.25 on DEV"
+  "changelog_summary": "RemiNET Connect 0.1.0-alpha.11: fix automatic browser opening across all platforms"
 }
