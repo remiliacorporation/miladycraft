@@ -284,7 +284,6 @@ key_key.railcraft.loco.slower:key.keyboard.unknown
 key_key.railcraft.loco.mode:key.keyboard.unknown
 key_key.railcraft.loco.whistle:key.keyboard.unknown
 key_key.showcaseitem.showcaseitem:key.keyboard.t:SHIFT
-key_gnetum.config.keyMapping:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_control_left:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_control_right:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_control_forward:key.keyboard.unknown
