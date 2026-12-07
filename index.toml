@@ -42,7 +42,7 @@ hash = "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a"
 
 [[files]]
 file = "config/default_files/options.txt"
-hash = "1781c7f6ee922f9be54f117e60d17a51dd10ca3686e608e4a028eeeabcefdc5f"
+hash = "1c8303506c21fc75146f84ac4b4cd0febc9b5493d732ddd6bc64584eda8eb841"
 
 [[files]]
 file = "config/desiredservers/desiredservers.json"
@@ -154,7 +154,7 @@ hash = "48986e4856ad2115f1bb1231e705a739d7b8028b709bb3890f7667548cc5c886"
 
 [[files]]
 file = "config/system_milady/keybind-baseline.properties"
-hash = "5ddde7f51fcc51c1df615fa8e451e478d2c65cb944f39271f7bc3dd51bfd82c5"
+hash = "30b3b82226a3aa3fc89f048ba9d7bffd97a9128729c305fbb493abeb307e5930"
 
 [[files]]
 file = "config/system_milady/launch.properties"
@@ -2156,7 +2156,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "options.txt"
-hash = "04f5020d65e522ef3f4e59ef6842d67619df9c31b9d79d0103718d403724e2c1"
+hash = "9e4eb6ccf9d43d759b72041d52b2957196283289ff233cb75e6aed5f2459abe5"
 preserve = true
 
 [[files]]
