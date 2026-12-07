@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.1-ball+dev.07e4842",
+  "version": "1.6.2-ball+dev.298d117",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -3320,28 +3320,28 @@
     {
       "id": "system-milady",
       "name": "System Milady",
-      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.24.jar",
+      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.25.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "e478261a7ac70884d8f2c51674d5b37e080cf10a90b92d86a5531b4b7ff51703d8582ecb722e5260290e880b1cad8cf0d2fce0c15c488fc007eef824261a6030"
+        "value": "45fe82f4cb217168d1eb45cd5e32da692978729935463164e8581a946c74275e31efa1633b04372ea03bfddc2afae8e173c41e931652db9e69edac58c9617cbb"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.24/system_milady-neoforge-1.21.1-0.1.0-alpha.24.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.25/system_milady-neoforge-1.21.1-0.1.0-alpha.25.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "system-milady-crowd",
       "name": "System Milady Crowd",
-      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.24.jar",
+      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.25.jar",
       "side": "server",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "48522e571fb0feb1e26e97f39e5cbb2e9e5f75616879996c0adfbe06d8eb162ffef15481ff2b5bbf98e36eded0d78e5f4724c3eb3ca4ac885754ce8fe9bef45a"
+        "value": "8397ff38156a8eaf9e45d43cc9eaf2765766db0379da974bb72fdc5124cf16b849b65b1c4ed73052ac3db95509ebb8ae11fd5ab543ec9302acd9f9613f1104dd"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.24/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.24.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.25/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.25.jar"
       ],
       "distribution": "direct"
     },
