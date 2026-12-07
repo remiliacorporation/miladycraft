@@ -1039,7 +1039,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "56a1a0634aefdbabcea5ace5d67a93c1ef0ab4a40bef2acff9bf5b46063c236f"
+hash = "93e1345b7c9a247801273424a9503ad8022e964965736878452bc02b71994539"
 metafile = true
 
 [[files]]
@@ -1249,7 +1249,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "85ba828a46982e5892bd6819b6e0ea9fa8767e07589e12a5512dda2d0d60151f"
+hash = "f30a96b054208cfa956b5680870ef73a8537f6ace6def63f6eb741ec04ae78e9"
 metafile = true
 
 [[files]]
@@ -1419,12 +1419,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "a0ecfdcd55887eefe2e1215a44b1fc861a39a4fb03c2a75b0f3b2dd7ec0bd4e1"
+hash = "451853e4ce81bc45e488589619159ab042c629325723b03cca91180fc6d2642a"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "9c451a9c5a181c2f2e8c1962e745c06b14f0b3af7ba2037b16c1feb9e4c1773b"
+hash = "aaf5bb1fa26b7f8b51ed4484792ad1c4ca4f94291963d6f653a6c59db63d46bd"
 metafile = true
 
 [[files]]

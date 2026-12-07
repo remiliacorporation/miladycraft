@@ -1,0 +1,14 @@
+{
+  "schema": "smoothstone.channel.v1",
+  "channel": "dev",
+  "seq": 1,
+  "published_at": "2026-12-07T22:55:24.732809100+00:00",
+  "pack_version": "1.6.1-ball+dev.07e4842",
+  "manifest_sha256": "388ba8553ef52672015ba8a8b1321d80bcea40c721df344ea01d356008449b98",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/388ba8553ef52672015ba8a8b1321d80bcea40c721df344ea01d356008449b98.json",
+  "requires": [
+    "manifest.v1",
+    "patch.v1"
+  ],
+  "changelog_summary": "Grand Ball DEV alignment: RemiNET Connect a10, System Milady a24, Milady NPCs a3, and smoothstone-pack dev channel"
+}

@@ -22,3 +22,9 @@
 # Pack variants are overlays, derived into their own branches; never installed from here.
 /variants/
 desktop.ini
+
+# Smoothstone Pack publication artifacts (served alongside legacy packwiz).
+/channels/
+/manifests/
+/bundles/
+/downloads/
