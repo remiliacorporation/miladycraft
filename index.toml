@@ -1028,6 +1028,16 @@ hash = "7fcf59d8f4c9b7ecd0673d4f2b997e715c062e67c7c1d2872f2c0bd2bce66083"
 metafile = true
 
 [[files]]
+file = "mods/milady-dance.pw.toml"
+hash = "6447a3137d8b602a0608f2b0b36f7a7e68aa04e12be1badf1f5f0d8bdb4891b9"
+metafile = true
+
+[[files]]
+file = "mods/milady-drinks.pw.toml"
+hash = "6524827fcbdf31fa231f5c8417973e7a47291e867795a6b22b4972adf4f6e927"
+metafile = true
+
+[[files]]
 file = "mods/milady-npcs.pw.toml"
 hash = "93e1345b7c9a247801273424a9503ad8022e964965736878452bc02b71994539"
 metafile = true

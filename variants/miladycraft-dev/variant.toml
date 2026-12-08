@@ -1,8 +1,8 @@
 # Miladycraft Dev: the pack of the DEV server.
-# Base master already carries the Grand Ball SMP pack (everything in DEV minus
-# milady-drinks and milady-dance, with system_milady_crowd disabled by default).
-# smoothstone pack derive --variant miladycraft-dev regenerates the
-# miladycraft-dev branch from the committed base; never edit that branch by hand.
+# Base master carries the Grand Ball SMP pack (including milady-dance and
+# milady-drinks, with system_milady_crowd disabled by default and milady-replay
+# server-only). smoothstone pack derive --variant miladycraft-dev regenerates
+# the miladycraft-dev branch from the committed base; never edit that branch by hand.
 name = "Miladycraft Dev"
 version-label = "dev"
 remove = []

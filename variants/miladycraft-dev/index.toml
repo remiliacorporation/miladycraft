@@ -5,20 +5,10 @@ file = "config/system_milady_crowd-startup.toml"
 hash = "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317"
 
 [[files]]
-file = "mods/milady-dance.pw.toml"
-hash = "161606e95268062c2694c2128672979c40888b006b25aa287ce3beac3c3914c5"
-metafile = true
-
-[[files]]
-file = "mods/milady-drinks.pw.toml"
-hash = "3b620613679bfe40ec05c4fc82d39ece1ac7852b6dd38f17201f3d7e76dc1555"
-metafile = true
-
-[[files]]
 file = "mods/milady-replay.pw.toml"
 hash = "0d3573c5b33b6af060e065ba1e8e5d9a33caf5f6e19ea128c8a2a62a8b0ec1ad"
 metafile = true
 
 [[files]]
 file = "variant.toml"
-hash = "0c005bbfd449bee281c36ec033423c468d2f8daa720c5f916634e5ce8eea0ad0"
+hash = "48a13e52920f40fa2b462ce5c50fdcbb7059827b340f2f4ce926e25b1c9cf04b"
