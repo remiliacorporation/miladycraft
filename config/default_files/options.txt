@@ -340,8 +340,8 @@ key_key.ae2.portable_fluid_cell:key.keyboard.unknown
 key_key.ae2.wireless_pattern_encoding_terminal:key.keyboard.unknown
 key_key.ae2.wireless_terminal:key.keyboard.unknown
 key_key.extendedae.viewpattern:key.keyboard.p
-soundCategory_master:0.30463576
-soundCategory_music:0.15140845
+soundCategory_master:0.35
+soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:0.40140846
 soundCategory_block:0.806338
