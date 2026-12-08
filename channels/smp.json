@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 16,
-  "published_at": "2026-12-08T23:27:53.600719+00:00",
-  "pack_version": "1.6.16-ball",
-  "manifest_sha256": "6b2a51e05084895f32841d8546836554955214c57a254aaabefa15f3610eb322",
-  "manifest_url": "https://update.miladycraft.net/manifests/6b2a51e05084895f32841d8546836554955214c57a254aaabefa15f3610eb322.json",
+  "seq": 17,
+  "published_at": "2026-12-08T23:29:36.033818+00:00",
+  "pack_version": "1.6.17-ball",
+  "manifest_sha256": "a63b9a0bc8ccbe7905a851a5ceffe8c6ef3833f61538e4f6458fa8d781b72a65",
+  "manifest_url": "https://update.miladycraft.net/manifests/a63b9a0bc8ccbe7905a851a5ceffe8c6ef3833f61538e4f6458fa8d781b72a65.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Add Milady Xtremesports 0.1.0-alpha.1 (item-bound street skateboard with Skate 3-inspired carving, flip tricks, manuals, and rail/handrail grinding, plus equipable Ice Skates with anisotropic blade carving, hockey stops, Axel jumps, and pirouette spins) (1.6.16-ball)"
+  "changelog_summary": "Update Milady On-Air to 0.1.0-alpha.18 and MiladyVoice to 0.1.0-alpha.17 (OpenAL Soft cross-platform voice I/O, muted Priority and Announcement HUD icons, unified 0-400% audio sliders, Ball speaker channel-copy ergonomics, server-local media hosting, and hardened YouTube/SoundCloud/Twitch/Kick/Icecast streaming) (1.6.17-ball)"
 }
