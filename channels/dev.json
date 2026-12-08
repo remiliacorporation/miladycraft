@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 11,
-  "published_at": "2026-12-08T21:26:38.360992+00:00",
-  "pack_version": "1.6.9-ball+dev.0c3b8f5",
-  "manifest_sha256": "315d4f35da4eccd644fcdd24ffcc28245b5bce8c68c6f7a43ad02d5b8a821f6a",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/315d4f35da4eccd644fcdd24ffcc28245b5bce8c68c6f7a43ad02d5b8a821f6a.json",
+  "seq": 12,
+  "published_at": "2026-12-08T21:40:27.571268+00:00",
+  "pack_version": "1.6.10-ball+dev.fee9683",
+  "manifest_sha256": "cd247cb702e9e92e09c4d76f6e80a18f3ba8c1e04d0110b6053701c1a196164d",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/cd247cb702e9e92e09c4d76f6e80a18f3ba8c1e04d0110b6053701c1a196164d.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Milady Replay 0.1.0-alpha.4 (DEV both-side Replay Theater, shared /srv/miladycraft-shared/replays + Watch-Party enabled) on top of 1.6.8-ball (Dance a15, Drinks a21, System Milady a29)"
+  "changelog_summary": "Enable autoPackOnStop = true by default in Milady Replay server config so /mreplay stop automatically packs .mreplay off-thread"
 }
