@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 18,
-  "published_at": "2026-12-08T23:41:39.311639+00:00",
-  "pack_version": "1.6.18-ball",
-  "manifest_sha256": "2323f8ac879c122258f226cf7d170395a7555993957c0c58160598312f2df531",
-  "manifest_url": "https://update.miladycraft.net/manifests/2323f8ac879c122258f226cf7d170395a7555993957c0c58160598312f2df531.json",
+  "seq": 19,
+  "published_at": "2026-12-08T23:44:16.815525100+00:00",
+  "pack_version": "1.6.19-ball",
+  "manifest_sha256": "8e3e209fcbe5d1d5a8c11659493fa41c904fafcecba241e3ccdf264ea82098b5",
+  "manifest_url": "https://update.miladycraft.net/manifests/8e3e209fcbe5d1d5a8c11659493fa41c904fafcecba241e3ccdf264ea82098b5.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Add Netspi Patches 0.1.0 and update Netspi Lights to 0.1.0-alpha.7 (local Complementary Reimagined & Unbound patcher fixing dark skins, Immersive Paintings, glowing artwork, Milady On-Air screens, Fairy Lights, and Iris entity light-volume sampler binding) (1.6.18-ball)"
+  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.12 (Streamer/VIP/Staff/Admin roles with live tab/chat/nameplate styling, ~MojangName prefix and command compatibility, custom server lock copy, dateless Ball gate queue preset, and client main-menu link self-healing) (1.6.19-ball)"
 }
