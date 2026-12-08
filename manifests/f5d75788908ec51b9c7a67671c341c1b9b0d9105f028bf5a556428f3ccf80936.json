@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.4-ball+dev.ad527cf",
+  "version": "1.6.5-ball+dev.fe86ca1",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -3320,28 +3320,28 @@
     {
       "id": "system-milady",
       "name": "System Milady",
-      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.26.jar",
+      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.27.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "f1e89afd89a04747f9014edc844f1f0a23226c92a1379fcd99b97e006293ef2d934f69fb209536ddae94f006b47b0dd32a14721999707a5bc5f15f44bc86e815"
+        "value": "e26c5db20ff52454b7206f82cce6f560f5952d17b081afb50e800a5f4f2655d4561cb384cad41b42da1e6b4897d73204bf512c5888497b2c380748f50950261d"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.26/system_milady-neoforge-1.21.1-0.1.0-alpha.26.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.27/system_milady-neoforge-1.21.1-0.1.0-alpha.27.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "system-milady-crowd",
       "name": "System Milady Crowd",
-      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.26.jar",
+      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.27.jar",
       "side": "server",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "9e4b9b72d61ce1a9cc352331132d6350c7a074c51ad9ae44a2ff0c44db04a354f7564bd794a1389a37839e325c95ea43ffc9df1b9f37c8661c1a72eac873c6ba"
+        "value": "8709954f8a41213de366de5b0f2f4b40d81a9e1ced087db1fca7ea90b06b38058635308f111847c6e7d3530c56c1c8dbbaaa70469348c9fde31d395019902748"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.26/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.26.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.27/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.27.jar"
       ],
       "distribution": "direct"
     },
@@ -3661,9 +3661,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "2c12f4de57e51109e4babf57b4e59e1c0ff6536bbdc0df174a5bd60865202943",
-    "size": 12253571,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/2c12f4de57e51109e4babf57b4e59e1c0ff6536bbdc0df174a5bd60865202943.zip"
+    "sha256": "c2dbf990a0e02510eee24a8bf1df8b4fa9613181124bf283a79b6c03885e609d",
+    "size": 12253538,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/c2dbf990a0e02510eee24a8bf1df8b4fa9613181124bf283a79b6c03885e609d.zip"
   },
   "override_files": [
     {
@@ -3710,8 +3710,8 @@
     },
     {
       "path": "config/default_files/options.txt",
-      "sha256": "7216a6a000b7e3d23f433c68ee731bd8f23b400963c8c460abc35c8fe6cfa787",
-      "size": 16157,
+      "sha256": "bf8a37fa5b5c5d0ac3cdd4c2751bd020df5b2bba6dc2f488eebd2bd769aa50bc",
+      "size": 16070,
       "side": "client",
       "policy": "seed"
     },
@@ -3906,8 +3906,8 @@
     },
     {
       "path": "config/system_milady/keybind-baseline.properties",
-      "sha256": "8b3857986c42c2dc2ded0f36bc6cd323b011283811fe8d187dbec6df377382d0",
-      "size": 13698,
+      "sha256": "e13f33438167f859e1386eae00f94b4174cf279cf005c8f72677a1d0a3c25a20",
+      "size": 13861,
       "side": "both",
       "policy": "track"
     },
@@ -4235,8 +4235,8 @@
     },
     {
       "path": "options.txt",
-      "sha256": "cd8cd3c950dd133a73210dd4e517217b5e620787b6f3eb913a9c009ca498fe78",
-      "size": 16157,
+      "sha256": "e2fcd2ff69de0bc1ada54fe27f6f71d4d3fb327a03eaf45a5571611ee8ade478",
+      "size": 16070,
       "side": "client",
       "policy": "seed"
     },
@@ -7312,6 +7312,18 @@
         {
           "path": [
             "key_key.tacz.zoom.desc"
+          ],
+          "value": "key.keyboard.unknown",
+          "replaces": [
+            "key.keyboard.unknown"
+          ],
+          "force_rev": 0,
+          "mode": "default",
+          "on_remove": "keep"
+        },
+        {
+          "path": [
+            "key_key.tacz.crawl.desc"
           ],
           "value": "key.keyboard.unknown",
           "replaces": [

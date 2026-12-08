@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 3,
-  "published_at": "2026-12-07T23:56:49.120912300+00:00",
-  "pack_version": "1.6.4-ball+dev.ad527cf",
-  "manifest_sha256": "cb72861028d6653a06d7816eec777fbe114a603a5f967efaeb74083c5a335985",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/cb72861028d6653a06d7816eec777fbe114a603a5f967efaeb74083c5a335985.json",
+  "seq": 4,
+  "published_at": "2026-12-08T00:10:39.756918100+00:00",
+  "pack_version": "1.6.5-ball+dev.fe86ca1",
+  "manifest_sha256": "f5d75788908ec51b9c7a67671c341c1b9b0d9105f028bf5a556428f3ccf80936",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/f5d75788908ec51b9c7a67671c341c1b9b0d9105f028bf5a556428f3ccf80936.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "MiladyVoice a16 + System Milady a26 + keybind baseline v2 (1.6.4-ball+dev)"
+  "changelog_summary": "System Milady a27 + narratorHotkey/tacz crawl options friction fixes (1.6.5-ball+dev)"
 }
