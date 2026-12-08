@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 21,
-  "published_at": "2026-12-08T23:42:01.706141+00:00",
-  "pack_version": "1.6.18-ball+dev.8e6c9f7",
-  "manifest_sha256": "15fff43338a5acabba4b96d657e0da961d8ff2b446abe3d723f55eaa97383f07",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/15fff43338a5acabba4b96d657e0da961d8ff2b446abe3d723f55eaa97383f07.json",
+  "seq": 22,
+  "published_at": "2026-12-08T23:44:31.495037100+00:00",
+  "pack_version": "1.6.19-ball+dev.7ec1053",
+  "manifest_sha256": "e9bef46ae3cb2ce2257f561a699a54bcce2410a122b0300265dcc6dba6a64646",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/e9bef46ae3cb2ce2257f561a699a54bcce2410a122b0300265dcc6dba6a64646.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Add Netspi Patches 0.1.0 and update Netspi Lights to 0.1.0-alpha.7 (local Complementary Reimagined & Unbound patcher fixing dark skins, Immersive Paintings, glowing artwork, Milady On-Air screens, Fairy Lights, and Iris entity light-volume sampler binding) (1.6.18-ball+dev.8e6c9f7)"
+  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.12 (Streamer/VIP/Staff/Admin roles with live tab/chat/nameplate styling, ~MojangName prefix and command compatibility, custom server lock copy, dateless Ball gate queue preset, and client main-menu link self-healing) (1.6.19-ball+dev.7ec1053)"
 }
