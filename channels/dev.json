@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 16,
-  "published_at": "2026-12-08T23:04:55.972148+00:00",
-  "pack_version": "1.6.14-ball+dev.78cc24e",
-  "manifest_sha256": "ceb6a7fec6b9dd1fa37011350dc58e52d69d24fb121631ee015d3cae09e166bb",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/ceb6a7fec6b9dd1fa37011350dc58e52d69d24fb121631ee015d3cae09e166bb.json",
+  "seq": 17,
+  "published_at": "2026-12-08T23:12:54.559640+00:00",
+  "pack_version": "1.6.14-ball+dev.87aa3c1",
+  "manifest_sha256": "76b7535222b861e9e9cce2d73d3261640b81aa3e763e0846787d85554730a3bd",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/76b7535222b861e9e9cce2d73d3261640b81aa3e763e0846787d85554730a3bd.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update System Milady to 0.1.0-alpha.30 (configurable dropped-item despawn lifetime via /symi items with default/stock/custom modes and subtle smoothstep client pre-despawn fade-out) (1.6.14-ball+dev.78cc24e)"
+  "changelog_summary": "Update Milady NPCs to 0.1.0-alpha.4 (vanilla 1.21.1 trade and tabbed admin menus, live skin and server preset lists, optional blank-by-default greeting, and confirmed admin despawn) (1.6.14-ball+dev.87aa3c1)"
 }
