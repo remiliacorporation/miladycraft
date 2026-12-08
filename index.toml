@@ -1133,7 +1133,12 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-lights.pw.toml"
-hash = "83b0c6da48da0a56bab85a48c415314c686a22b19e528cfcad059c668174f569"
+hash = "0ec8880e252ff1f3aa0ea3b51a769b599360c5fe91fa0403686b9e6742f0951b"
+metafile = true
+
+[[files]]
+file = "mods/netspi-patches.pw.toml"
+hash = "cc70e672425ec47a8f610e409f7dfac5e1e2c9cb64d7e1f8a2246b2c3d57114e"
 metafile = true
 
 [[files]]
