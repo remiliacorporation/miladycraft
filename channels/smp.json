@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 9,
-  "published_at": "2026-12-08T21:26:30.660711+00:00",
-  "pack_version": "1.6.9-ball",
-  "manifest_sha256": "7110fa3a88db0a68c725d2771683cec94c03956a8ed9d52d54ef4b3d32fdc4d7",
-  "manifest_url": "https://update.miladycraft.net/manifests/7110fa3a88db0a68c725d2771683cec94c03956a8ed9d52d54ef4b3d32fdc4d7.json",
+  "seq": 10,
+  "published_at": "2026-12-08T21:40:15.379840+00:00",
+  "pack_version": "1.6.10-ball",
+  "manifest_sha256": "38a1aba7c13b58637586265b96a44d385636bebd84d79a65811c21e87c603ee0",
+  "manifest_url": "https://update.miladycraft.net/manifests/38a1aba7c13b58637586265b96a44d385636bebd84d79a65811c21e87c603ee0.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Milady Replay 0.1.0-alpha.4 (server-only on SMP, declarative /srv/miladycraft-shared/replays bridge, 1.6.9-ball)"
+  "changelog_summary": "Enable autoPackOnStop = true by default in Milady Replay server config so /mreplay stop automatically packs .mreplay off-thread (1.6.10-ball)"
 }

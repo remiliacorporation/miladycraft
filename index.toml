@@ -82,7 +82,7 @@ hash = "2a2ee19297afe3fc512f5cbe639349847f3e7a74616f282d24a179a17f4559ed"
 
 [[files]]
 file = "config/milady_replay-common.toml"
-hash = "ac3638c6ca8be031b7e1ed66ea33011b5b8416239e31abe0487637e495d066ae"
+hash = "a02e4010ef7f1712b16585b48a4e7ab9651e67a0d7879fc18a9c451bbdee853b"
 
 [[files]]
 file = "config/modernfix-mixins.properties"

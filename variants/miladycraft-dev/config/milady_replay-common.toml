@@ -20,7 +20,7 @@
 	#Default MiladyVoice capture policy: OFF (recommended), STAGE_ONLY, OPT_IN, or ALL.
 	defaultVoicePolicy = "OFF"
 	#Automatically pack a session directory into a single .mreplay archive asynchronously when /mreplay stop finishes.
-	autoPackOnStop = false
+	autoPackOnStop = true
 	#Capture NeoForge PacketDistributor custom payloads (milady_dance, netspi_lights, milady_on_air, emotecraft, etc.).
 	captureCustomPayloads = true
 	#Capture /title countdowns, subtitles, actionbars, and scoreboard team updates (nameplate colors/prefixes).
