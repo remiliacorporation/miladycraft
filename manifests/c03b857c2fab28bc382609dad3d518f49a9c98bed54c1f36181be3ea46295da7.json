@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.7-ball+dev.2894a1b",
+  "version": "1.6.8-ball+dev.2894a1b",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2221,7 +2221,7 @@
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "e1024ae54c4187d257dd17f31037d5b76924deac6f1b73fa6eb8aa3020b960278e87103700cc6ea25820c86050e24bdcfc4932b381f72222c372a002f0252ca7"
+        "value": "20d13953435b67e8fbcc5a9ac6a7c3478b8968f33b07768e2ba25d726dc359b26b330acef155b5bcedd828d5fd6c9e2d1c8d87adbaca2e296a18c27f03db4d72"
       },
       "sources": [
         "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.2/milady_replay-neoforge-1.21.1-0.1.0-alpha.2.jar"
