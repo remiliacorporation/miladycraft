@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 9,
-  "published_at": "2026-12-08T21:23:10.419102+00:00",
-  "pack_version": "1.6.7-ball+dev.5405168",
-  "manifest_sha256": "ea63e9e49280fc5be0ba8b04bad0a8b570151ab1de621858c83b5a9347355b08",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/ea63e9e49280fc5be0ba8b04bad0a8b570151ab1de621858c83b5a9347355b08.json",
+  "seq": 10,
+  "published_at": "2026-12-08T21:24:55.309576+00:00",
+  "pack_version": "1.6.9-ball+dev.ed85375",
+  "manifest_sha256": "76c90b3463e125a94813947a2bd62af5fa902592c7c4aa14046b4cbd9ec1776d",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/76c90b3463e125a94813947a2bd62af5fa902592c7c4aa14046b4cbd9ec1776d.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Milady Replay 0.1.0-alpha.4 (shared /srv/miladycraft-shared/replays + Watch-Party enabled on DEV, local client replays/) and System Milady 0.1.0-alpha.29 (/symi forceload)"
+  "changelog_summary": "Milady Replay 0.1.0-alpha.4 (DEV both-side Replay Theater, shared /srv/miladycraft-shared/replays + Watch-Party enabled) on top of 1.6.8-ball (Dance a15, Drinks a21, System Milady a29)"
 }

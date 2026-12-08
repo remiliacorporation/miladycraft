@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.7-ball+dev.5405168",
+  "version": "1.6.8-ball+dev.27db482",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2161,28 +2161,28 @@
     {
       "id": "milady-dance",
       "name": "Milady Dance",
-      "dest": "mods/milady_dance-neoforge-1.21.1-0.1.0-alpha.14.jar",
+      "dest": "mods/milady_dance-neoforge-1.21.1-0.1.0-alpha.15.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "847f56e6ee7f569984ea246c6b855089f31ee90e75152fdcde18276762346af8ead62661f7732d1a0f39dfcd9f85d4e8e2cfd7649e4a61d8bf27264c76396707"
+        "value": "2b509a7db5857529b008e86ffd7e7853db493a155ee0d7621647c8617eb8776517be752657e32bf1f6b1af421017890e90e039a263c8a604077cbbf02aa284f3"
       },
       "sources": [
-        "https://github.com/virtualonno/miladycraft/releases/download/milady-dance-0.1.0-alpha.14/milady_dance-neoforge-1.21.1-0.1.0-alpha.14.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-dance-0.1.0-alpha.15/milady_dance-neoforge-1.21.1-0.1.0-alpha.15.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-drinks",
       "name": "Milady Drinks",
-      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.20.jar",
+      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.21.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "f75cf123100ffd2f1df078e607d0c3e4a4e77c83b4b22eedaf64408c65e5d5b342dae1044163ea94f72f42346b6131f7540bb30fa116425c76e3ebe2e62314c2"
+        "value": "16fb087e894bb58fc8e9b27df4948317ea64dd4e1d7bf321b35f05c4c3e1dd33e5f5a3fb92f56ac760a192187376b343b7b57a9f4c09f191fb06e525f5c5e4d1"
       },
       "sources": [
-        "https://github.com/virtualonno/miladycraft/releases/download/milady-drinks-0.1.0-alpha.20/milady_drinks-neoforge-1.21.1-0.1.0-alpha.20.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.21/milady_drinks-neoforge-1.21.1-0.1.0-alpha.21.jar"
       ],
       "distribution": "direct"
     },
@@ -2217,14 +2217,14 @@
     {
       "id": "milady-replay",
       "name": "Milady Replay",
-      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.4.jar",
+      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.3.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "c524ebc4601d83ee2eed6109bb2d7430afc58b06cd26c1d4ff012c853c9687f0a240868fbb2c37170d721239ac75da3d361c9a5f1f5018094739940fb93fd5af"
+        "value": "acaaa4b171410bc3c5a2382d27d7d729d81ed734a382a64853aea47fadeb8c69c65cb9b482c1145692e3872fc20322a97b7cd5af17be169ca2b3d72db7c1f404"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.4/milady_replay-neoforge-1.21.1-0.1.0-alpha.4.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.3/milady_replay-neoforge-1.21.1-0.1.0-alpha.3.jar"
       ],
       "distribution": "direct"
     },
@@ -3675,9 +3675,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "160f95cb0544edd50aaab888037b45075f4dfcf8f65beeab33186372c2292e58",
-    "size": 12254496,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/160f95cb0544edd50aaab888037b45075f4dfcf8f65beeab33186372c2292e58.zip"
+    "sha256": "afb6c9c41d89484ca9a90aa36f316651dd59a9ae0cf04773566f7c690dff1a8c",
+    "size": 12253550,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/afb6c9c41d89484ca9a90aa36f316651dd59a9ae0cf04773566f7c690dff1a8c.zip"
   },
   "override_files": [
     {
@@ -3817,13 +3817,6 @@
       "path": "config/lmft.json",
       "sha256": "2a2ee19297afe3fc512f5cbe639349847f3e7a74616f282d24a179a17f4559ed",
       "size": 32,
-      "side": "both",
-      "policy": "track"
-    },
-    {
-      "path": "config/milady_replay-common.toml",
-      "sha256": "f6c40717cf47ad31bf9307d93ba8acd3948cdb9c1d2f476835e87d0c9dd0aab6",
-      "size": 3478,
       "side": "both",
       "policy": "track"
     },
