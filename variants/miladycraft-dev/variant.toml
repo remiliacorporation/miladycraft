@@ -8,4 +8,5 @@ version-label = "dev"
 remove = []
 override = [
     "config/system_milady_crowd-startup.toml",
+    "mods/milady-replay.pw.toml",
 ]

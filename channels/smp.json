@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 6,
-  "published_at": "2026-12-08T00:43:45.362568800+00:00",
-  "pack_version": "1.6.6-ball",
-  "manifest_sha256": "4d293eca903e88c71c17bfcc6dc06cc0315ed149adf15d06b854eb4786544d96",
-  "manifest_url": "https://update.miladycraft.net/manifests/4d293eca903e88c71c17bfcc6dc06cc0315ed149adf15d06b854eb4786544d96.json",
+  "seq": 7,
+  "published_at": "2026-12-08T21:16:07.649356+00:00",
+  "pack_version": "1.6.7-ball",
+  "manifest_sha256": "7d9c01eddecd9737aacc1fdba37eea513fcf2d0eac691354e3468759e4edbb9b",
+  "manifest_url": "https://update.miladycraft.net/manifests/7d9c01eddecd9737aacc1fdba37eea513fcf2d0eac691354e3468759e4edbb9b.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Set default Minecraft music OFF and master volume to 35% without affecting MiladyVoice (System Milady a28, baseline v4, 1.6.6-ball)"
+  "changelog_summary": "Add Milady Replay 0.1.0-alpha.3 (server-only on SMP, client Theater on DEV) and System Milady 0.1.0-alpha.29 (/symi forceload commands, 1.6.7-ball)"
 }

@@ -1038,6 +1038,11 @@ hash = "731cec59d3281a4518860e897f9d9bcdc3a019b0f63fedefe7e6de3a3b230395"
 metafile = true
 
 [[files]]
+file = "mods/milady-replay.pw.toml"
+hash = "f5a6fae6575c4038121262d23f935513dbe98ce0ea909980accb01cd01afd2b5"
+metafile = true
+
+[[files]]
 file = "mods/miladyvoice.pw.toml"
 hash = "0d817976f765f407db7f02b69da141668ba3245d273324a37e75c998ba1cc547"
 metafile = true
@@ -1409,12 +1414,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "3e315e603716673fdbf01bf8d49e61db1623f58db97717ea37c3c9cabb93d2f8"
+hash = "6f957046d5c12b41fb6445c91aa6c1df5ab64d56e880fa3e9b139721d515f05c"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "cb350bc680e773fbcc523891049de5394c611bbb31283606a485e28c0ab072bc"
+hash = "d66215b640e8fec881ccf410e1713d938c1d4ed38bf8867e0912d86746cdc8ce"
 metafile = true
 
 [[files]]
