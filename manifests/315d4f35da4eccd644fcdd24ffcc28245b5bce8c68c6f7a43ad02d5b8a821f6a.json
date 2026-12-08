@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.9-ball+dev.ed85375",
+  "version": "1.6.9-ball+dev.0c3b8f5",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -3824,8 +3824,8 @@
       "path": "config/milady_replay-common.toml",
       "sha256": "f6c40717cf47ad31bf9307d93ba8acd3948cdb9c1d2f476835e87d0c9dd0aab6",
       "size": 3478,
-      "side": "both",
-      "policy": "track"
+      "side": "server",
+      "policy": "replace"
     },
     {
       "path": "config/modernfix-mixins.properties",

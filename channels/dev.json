@@ -1,11 +1,11 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 10,
-  "published_at": "2026-12-08T21:24:55.309576+00:00",
-  "pack_version": "1.6.9-ball+dev.ed85375",
-  "manifest_sha256": "76c90b3463e125a94813947a2bd62af5fa902592c7c4aa14046b4cbd9ec1776d",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/76c90b3463e125a94813947a2bd62af5fa902592c7c4aa14046b4cbd9ec1776d.json",
+  "seq": 11,
+  "published_at": "2026-12-08T21:26:38.360992+00:00",
+  "pack_version": "1.6.9-ball+dev.0c3b8f5",
+  "manifest_sha256": "315d4f35da4eccd644fcdd24ffcc28245b5bce8c68c6f7a43ad02d5b8a821f6a",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/315d4f35da4eccd644fcdd24ffcc28245b5bce8c68c6f7a43ad02d5b8a821f6a.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
