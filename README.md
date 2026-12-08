@@ -4,11 +4,11 @@
 
 ## Install
 
-- **Miladycraft Launcher (Recommended — Windows, macOS & Linux):**
-  Download the latest release from [remiliacorporation/miladycraft-launcher](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest), or install on macOS / Linux with:
-  ```sh
-  curl -fsSL https://raw.githubusercontent.com/remiliacorporation/miladycraft-launcher/master/scripts/install.sh | sh
-  ```
+- **Miladycraft Launcher (Recommended):**
+  - **Windows (`x86_64`):** [`miladycraft-launcher-windows-x86_64.zip`](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/miladycraft-launcher-windows-x86_64.zip)
+  - **macOS (Universal — Apple Silicon & Intel):** [`Miladycraft-Launcher-macOS.dmg`](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-macOS.dmg)
+  - **Linux (Universal AppImage):** [`Miladycraft-Launcher-Linux-x86_64.AppImage`](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-Linux-x86_64.AppImage) · [`arm64.AppImage`](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/Miladycraft-Launcher-Linux-arm64.AppImage)
+  - All releases & checksums: [remiliacorporation/miladycraft-launcher](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest)
 - **Prism Launcher, MultiMC, or ATLauncher:**
   Import [`miladycraft.zip`](https://github.com/remiliacorporation/miladycraft-launcher/releases/latest/download/miladycraft.zip) (~21 KB, zero bundled mods). It runs `smoothstone-bootstrap.jar` on launch to auto-update mods, configs, keybinds, and Minecraft/NeoForge versions directly from `https://update.miladycraft.net/channels/smp.json`.
 
