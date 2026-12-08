@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 8,
-  "published_at": "2026-12-08T21:16:55.276442+00:00",
-  "pack_version": "1.6.7-ball+dev.5dc6b53",
-  "manifest_sha256": "13407aa47f29f8361d5f4d3ee9b2a3c6c4b95ab6ab00a8724759f1966e8e4fd2",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/13407aa47f29f8361d5f4d3ee9b2a3c6c4b95ab6ab00a8724759f1966e8e4fd2.json",
+  "seq": 9,
+  "published_at": "2026-12-08T21:20:57.598785+00:00",
+  "pack_version": "1.6.8-ball+dev.27db482",
+  "manifest_sha256": "6db0312f1af6f191a3b84eaacef896c32ed3a78d1fa49598774c4d0e228cb2e7",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/6db0312f1af6f191a3b84eaacef896c32ed3a78d1fa49598774c4d0e228cb2e7.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Milady Replay 0.1.0-alpha.3 (wide 32-chunk playback, compat guards, shared POSIX perms) and System Milady 0.1.0-alpha.29 (/symi forceload commands)"
+  "changelog_summary": "Milady Dance 0.1.0-alpha.15 (44 authentic Fortnite dances, 16x16 JAPPA icons, 3-page Ballroom/Party/Social wheel) and Milady Drinks 0.1.0-alpha.21 (distal-fist holds, lip-centered sip, 1P wrist holds)"
 }
