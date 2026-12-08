@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.5-ball+dev.fe86ca1",
+  "version": "1.6.6-ball+dev.2894a1b",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -3320,28 +3320,28 @@
     {
       "id": "system-milady",
       "name": "System Milady",
-      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.27.jar",
+      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.28.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "e26c5db20ff52454b7206f82cce6f560f5952d17b081afb50e800a5f4f2655d4561cb384cad41b42da1e6b4897d73204bf512c5888497b2c380748f50950261d"
+        "value": "68863339ee32ff8b7fa48a6912c6b284a1688690d3b22e04f90085d08650b507c305bde77f4a393bb647d9369bab55cf72e86561752803ceeb5512b1873d3ccf"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.27/system_milady-neoforge-1.21.1-0.1.0-alpha.27.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.28/system_milady-neoforge-1.21.1-0.1.0-alpha.28.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "system-milady-crowd",
       "name": "System Milady Crowd",
-      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.27.jar",
+      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.28.jar",
       "side": "server",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "8709954f8a41213de366de5b0f2f4b40d81a9e1ced087db1fca7ea90b06b38058635308f111847c6e7d3530c56c1c8dbbaaa70469348c9fde31d395019902748"
+        "value": "0371785d7dd826ca02a1ad7a442041394957d2b99c464820de349503ea50bc7dace1310bb9be17617a4f656bdff10958a1b9321e429b51376ad86b5bb9d9fde9"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.27/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.27.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.28/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.28.jar"
       ],
       "distribution": "direct"
     },
@@ -3661,9 +3661,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "c2dbf990a0e02510eee24a8bf1df8b4fa9613181124bf283a79b6c03885e609d",
-    "size": 12253538,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/c2dbf990a0e02510eee24a8bf1df8b4fa9613181124bf283a79b6c03885e609d.zip"
+    "sha256": "afb6c9c41d89484ca9a90aa36f316651dd59a9ae0cf04773566f7c690dff1a8c",
+    "size": 12253550,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/afb6c9c41d89484ca9a90aa36f316651dd59a9ae0cf04773566f7c690dff1a8c.zip"
   },
   "override_files": [
     {
@@ -3710,8 +3710,8 @@
     },
     {
       "path": "config/default_files/options.txt",
-      "sha256": "bf8a37fa5b5c5d0ac3cdd4c2751bd020df5b2bba6dc2f488eebd2bd769aa50bc",
-      "size": 16070,
+      "sha256": "6ab572e5cf8aaeb3dd30c8038fa0fb23b9a9bf90bb74f05124977a1f91240d49",
+      "size": 16057,
       "side": "client",
       "policy": "seed"
     },
@@ -3906,8 +3906,8 @@
     },
     {
       "path": "config/system_milady/keybind-baseline.properties",
-      "sha256": "e13f33438167f859e1386eae00f94b4174cf279cf005c8f72677a1d0a3c25a20",
-      "size": 13861,
+      "sha256": "3b5bf3953d343f9c4731bb55f5d05a40e96dc812fa4c8cdf325b0c31c66f5228",
+      "size": 13911,
       "side": "both",
       "policy": "track"
     },
@@ -4235,8 +4235,8 @@
     },
     {
       "path": "options.txt",
-      "sha256": "e2fcd2ff69de0bc1ada54fe27f6f71d4d3fb327a03eaf45a5571611ee8ade478",
-      "size": 16070,
+      "sha256": "7a276136b69233571d63ce3ce72f28df88044270845cd3317fbcde5400e653fe",
+      "size": 16057,
       "side": "client",
       "policy": "seed"
     },

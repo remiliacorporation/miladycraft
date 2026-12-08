@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 4,
-  "published_at": "2026-12-08T00:10:39.756918100+00:00",
-  "pack_version": "1.6.5-ball+dev.fe86ca1",
-  "manifest_sha256": "f5d75788908ec51b9c7a67671c341c1b9b0d9105f028bf5a556428f3ccf80936",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/f5d75788908ec51b9c7a67671c341c1b9b0d9105f028bf5a556428f3ccf80936.json",
+  "seq": 5,
+  "published_at": "2026-12-08T00:43:47.855397500+00:00",
+  "pack_version": "1.6.6-ball+dev.2894a1b",
+  "manifest_sha256": "513661f31a1073531e30047f42601de2248b17227a773859a010ce8096cb1a94",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/513661f31a1073531e30047f42601de2248b17227a773859a010ce8096cb1a94.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "System Milady a27 + narratorHotkey/tacz crawl options friction fixes (1.6.5-ball+dev)"
+  "changelog_summary": "Set default music off and master volume 35% (1.6.6-ball+dev)"
 }

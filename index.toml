@@ -26,7 +26,7 @@ hash = "b6ab909e14be013593ec9978b05041e69c6bd7fec1136b97e34613040eca021a"
 
 [[files]]
 file = "config/default_files/options.txt"
-hash = "bf8a37fa5b5c5d0ac3cdd4c2751bd020df5b2bba6dc2f488eebd2bd769aa50bc"
+hash = "6ab572e5cf8aaeb3dd30c8038fa0fb23b9a9bf90bb74f05124977a1f91240d49"
 
 [[files]]
 file = "config/desiredservers/desiredservers.json"
@@ -138,7 +138,7 @@ hash = "3eb43b5924126329daaa706f730caedc438389dcb2ba5ddde4360c1ab5d52e29"
 
 [[files]]
 file = "config/system_milady/keybind-baseline.properties"
-hash = "e13f33438167f859e1386eae00f94b4174cf279cf005c8f72677a1d0a3c25a20"
+hash = "3b5bf3953d343f9c4731bb55f5d05a40e96dc812fa4c8cdf325b0c31c66f5228"
 
 [[files]]
 file = "config/system_milady/launch.properties"
@@ -1419,12 +1419,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "f7cbb9638fe9a9da57cc70f1e810ecb559aa0368269c72986c7a530fa58f793e"
+hash = "3e315e603716673fdbf01bf8d49e61db1623f58db97717ea37c3c9cabb93d2f8"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "5419ad9cce316084bdb53765620fef4520f1e3181d6979f8e93b55607b4306e3"
+hash = "cb350bc680e773fbcc523891049de5394c611bbb31283606a485e28c0ab072bc"
 metafile = true
 
 [[files]]
@@ -1542,7 +1542,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "options.txt"
-hash = "e2fcd2ff69de0bc1ada54fe27f6f71d4d3fb327a03eaf45a5571611ee8ade478"
+hash = "7a276136b69233571d63ce3ce72f28df88044270845cd3317fbcde5400e653fe"
 preserve = true
 
 [[files]]
