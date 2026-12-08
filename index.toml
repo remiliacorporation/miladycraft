@@ -1048,7 +1048,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "731cec59d3281a4518860e897f9d9bcdc3a019b0f63fedefe7e6de3a3b230395"
+hash = "ee13575cefc545c5f2bd250ee3f519d9929b76e39431d0312d2340f842db68c3"
 metafile = true
 
 [[files]]
@@ -1063,7 +1063,7 @@ metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "0d817976f765f407db7f02b69da141668ba3245d273324a37e75c998ba1cc547"
+hash = "09bcb94e74fbe2db8968ee3aed6bbd62d7432c2459d18e6b59a8a7f541afd99c"
 metafile = true
 
 [[files]]
