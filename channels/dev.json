@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 20,
-  "published_at": "2026-12-08T23:29:50.821168+00:00",
-  "pack_version": "1.6.17-ball+dev.22f27e8",
-  "manifest_sha256": "0727c56fecf52b96b96570b99c42ffc6183237661324fe4b69ae453756228b7d",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/0727c56fecf52b96b96570b99c42ffc6183237661324fe4b69ae453756228b7d.json",
+  "seq": 21,
+  "published_at": "2026-12-08T23:42:01.706141+00:00",
+  "pack_version": "1.6.18-ball+dev.8e6c9f7",
+  "manifest_sha256": "15fff43338a5acabba4b96d657e0da961d8ff2b446abe3d723f55eaa97383f07",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/15fff43338a5acabba4b96d657e0da961d8ff2b446abe3d723f55eaa97383f07.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady On-Air to 0.1.0-alpha.18 and MiladyVoice to 0.1.0-alpha.17 (OpenAL Soft cross-platform voice I/O, muted Priority and Announcement HUD icons, unified 0-400% audio sliders, Ball speaker channel-copy ergonomics, server-local media hosting, and hardened YouTube/SoundCloud/Twitch/Kick/Icecast streaming) (1.6.17-ball+dev.22f27e8)"
+  "changelog_summary": "Add Netspi Patches 0.1.0 and update Netspi Lights to 0.1.0-alpha.7 (local Complementary Reimagined & Unbound patcher fixing dark skins, Immersive Paintings, glowing artwork, Milady On-Air screens, Fairy Lights, and Iris entity light-volume sampler binding) (1.6.18-ball+dev.8e6c9f7)"
 }
