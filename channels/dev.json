@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 14,
-  "published_at": "2026-12-08T22:14:30.302897+00:00",
-  "pack_version": "1.6.12-ball+dev.12cdf5e",
-  "manifest_sha256": "a366550b0646ff56a08df762a78a29ab00a9ddb73c053d13743dce8b2fad9317",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/a366550b0646ff56a08df762a78a29ab00a9ddb73c053d13743dce8b2fad9317.json",
+  "seq": 15,
+  "published_at": "2026-12-08T22:33:57.769753+00:00",
+  "pack_version": "1.6.13-ball+dev.2b29011",
+  "manifest_sha256": "6e49001e2fd8aa05b2fd6b5cb4eee6bf54ed639a32bd3eff6fb598c9b1cdda6e",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/6e49001e2fd8aa05b2fd6b5cb4eee6bf54ed639a32bd3eff6fb598c9b1cdda6e.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Dance to 0.1.0-alpha.17 (1.85b RPS spacing, 3D tumbling non-billboarded confetti, refined royal crown icon, and curated v8 default Emote Wheel) (1.6.12-ball+dev.12cdf5e)"
+  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.23 (forward-aligned 1P smoking arm and mouth-to-crosshair drag rotation straight into -Z across all 21 smoke brands) (1.6.13-ball+dev.2b29011)"
 }
