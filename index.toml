@@ -1048,6 +1048,11 @@ hash = "731cec59d3281a4518860e897f9d9bcdc3a019b0f63fedefe7e6de3a3b230395"
 metafile = true
 
 [[files]]
+file = "mods/milady-replay.pw.toml"
+hash = "7f5a44c89433e0104018c9efc1ffb3156fd52698202bdbae5ef6e1e54823cb39"
+metafile = true
+
+[[files]]
 file = "mods/miladyvoice.pw.toml"
 hash = "0d817976f765f407db7f02b69da141668ba3245d273324a37e75c998ba1cc547"
 metafile = true

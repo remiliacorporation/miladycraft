@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.6-ball+dev.2894a1b",
+  "version": "1.6.7-ball+dev.2894a1b",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2211,6 +2211,20 @@
       },
       "sources": [
         "https://github.com/virtualonno/miladycraft/releases/download/milady-on-air-0.1.0-alpha.17/milady_on_air-neoforge-1.21.1-0.1.0-alpha.17.jar"
+      ],
+      "distribution": "direct"
+    },
+    {
+      "id": "milady-replay",
+      "name": "Milady Replay",
+      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.2.jar",
+      "side": "both",
+      "upstream_hash": {
+        "algorithm": "sha512",
+        "value": "e1024ae54c4187d257dd17f31037d5b76924deac6f1b73fa6eb8aa3020b960278e87103700cc6ea25820c86050e24bdcfc4932b381f72222c372a002f0252ca7"
+      },
+      "sources": [
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.2/milady_replay-neoforge-1.21.1-0.1.0-alpha.2.jar"
       ],
       "distribution": "direct"
     },

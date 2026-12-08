@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 5,
-  "published_at": "2026-12-08T00:43:47.855397500+00:00",
-  "pack_version": "1.6.6-ball+dev.2894a1b",
-  "manifest_sha256": "513661f31a1073531e30047f42601de2248b17227a773859a010ce8096cb1a94",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/513661f31a1073531e30047f42601de2248b17227a773859a010ce8096cb1a94.json",
+  "seq": 6,
+  "published_at": "2026-12-08T19:42:58.304711+00:00",
+  "pack_version": "1.6.7-ball+dev.2894a1b",
+  "manifest_sha256": "c996c677321db71375635804f8cf4437aa2083da7b3f1cd7a15a5c2b6098aa13",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/c996c677321db71375635804f8cf4437aa2083da7b3f1cd7a15a5c2b6098aa13.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Set default music off and master volume 35% (1.6.6-ball+dev)"
+  "changelog_summary": "Add Milady Replay 0.1.0-alpha.2 (1.6.7-ball+dev)"
 }
