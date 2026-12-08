@@ -1033,12 +1033,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "6447a3137d8b602a0608f2b0b36f7a7e68aa04e12be1badf1f5f0d8bdb4891b9"
+hash = "61c37d85f4486dc25f004da7ea4bdc03f10cfaf09caff0066db1417adb7d80fa"
 metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "6524827fcbdf31fa231f5c8417973e7a47291e867795a6b22b4972adf4f6e927"
+hash = "3e56e5c9bf759e856083f312b46211b652d7d1ea74918b5b8d4a67d264e6dbdb"
 metafile = true
 
 [[files]]
