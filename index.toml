@@ -1043,7 +1043,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "93e1345b7c9a247801273424a9503ad8022e964965736878452bc02b71994539"
+hash = "6cc60c9a7399bf9326aa26d6d8046cd3aded54a67528b78b4bc4062f91b87488"
 metafile = true
 
 [[files]]
