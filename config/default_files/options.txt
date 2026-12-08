@@ -53,9 +53,9 @@ hideSplashTexts:false
 mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
-narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","scholar:colored_books","scholar:chiseled_bookshelf_colored_books","scholar:chiseled_bookshelf_colored_books_abnww_compat"]
-incompatibleResourcePacks:["quark:emote_resources","Milady_misc_edits.zip","Particles+V.1.2.2-modified"]
+narratorHotkey:false
+resourcePacks:["vanilla","mod_resources","scholar:colored_books","scholar:chiseled_bookshelf_colored_books"]
+incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
 chatVisibility:0
@@ -84,7 +84,7 @@ glDebugVerbosity:1
 skipMultiplayerWarning:true
 hideMatchedNames:true
 joinedFirstServer:true
-hideBundleTutorial:false
+hideBundleTutorial:true
 syncChunkWrites:true
 showAutosaveIndicator:true
 allowServerListing:true
@@ -365,3 +365,4 @@ key_key.milady_on_air.open_mixer:key.keyboard.semicolon
 key_key.milady_on_air.toggle_mute:key.keyboard.unknown
 key_key.tacz.melee.desc:key.keyboard.unknown
 key_key.tacz.zoom.desc:key.keyboard.unknown
+key_key.tacz.crawl.desc:key.keyboard.unknown

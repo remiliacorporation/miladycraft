@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 4,
-  "published_at": "2026-12-07T23:56:45.986639300+00:00",
-  "pack_version": "1.6.4-ball",
-  "manifest_sha256": "79626ff13f2f944ead9fb1c6698f3e9a074267ab3e2f1250219ab45e84e20ed4",
-  "manifest_url": "https://update.miladycraft.net/manifests/79626ff13f2f944ead9fb1c6698f3e9a074267ab3e2f1250219ab45e84e20ed4.json",
+  "seq": 5,
+  "published_at": "2026-12-08T00:10:37.326634400+00:00",
+  "pack_version": "1.6.5-ball",
+  "manifest_sha256": "3b7efd7164ca1cf01b043586fa437bcab36afa7548446fe839eced4ff0b4b297",
+  "manifest_url": "https://update.miladycraft.net/manifests/3b7efd7164ca1cf01b043586fa437bcab36afa7548446fe839eced4ff0b4b297.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "MiladyVoice a16 (menu=B, unified mute/PTT=V, channel bind removed, 70m default range) + System Milady a26 (immediate keybind baseline reload) + keybind baseline 2026-12-08-v2"
+  "changelog_summary": "System Milady a27 (disable Ctrl+B narratorHotkey & UX frictions in baseline), unbind tacz crawl from C, clean options.txt (1.6.5-ball)"
 }
