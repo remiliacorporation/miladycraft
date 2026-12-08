@@ -1,14 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/milady_replay-common.toml"
+hash = "f6c40717cf47ad31bf9307d93ba8acd3948cdb9c1d2f476835e87d0c9dd0aab6"
+
+[[files]]
 file = "config/system_milady_crowd-startup.toml"
 hash = "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317"
 
 [[files]]
 file = "mods/milady-replay.pw.toml"
-hash = "0d3573c5b33b6af060e065ba1e8e5d9a33caf5f6e19ea128c8a2a62a8b0ec1ad"
+hash = "d46231f4beb576e51cb4e2fdf37021d014f8d8de33c1550cedc7c4d8c4f6e4eb"
 metafile = true
 
 [[files]]
 file = "variant.toml"
-hash = "48a13e52920f40fa2b462ce5c50fdcbb7059827b340f2f4ce926e25b1c9cf04b"
+hash = "48057a54d941466ca360e0fe82daf1d46b89ac3c8ffe379fd4b1f6fb3fbef457"

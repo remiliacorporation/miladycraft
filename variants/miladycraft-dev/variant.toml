@@ -7,6 +7,7 @@ name = "Miladycraft Dev"
 version-label = "dev"
 remove = []
 override = [
+    "config/milady_replay-common.toml",
     "config/system_milady_crowd-startup.toml",
     "mods/milady-replay.pw.toml",
 ]

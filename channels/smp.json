@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 8,
-  "published_at": "2026-12-08T21:19:58.275518+00:00",
-  "pack_version": "1.6.8-ball",
-  "manifest_sha256": "2cad74cc400bbad0ce103c67246945cf7c8718110fc0459089557906894b405d",
-  "manifest_url": "https://update.miladycraft.net/manifests/2cad74cc400bbad0ce103c67246945cf7c8718110fc0459089557906894b405d.json",
+  "seq": 9,
+  "published_at": "2026-12-08T21:26:30.660711+00:00",
+  "pack_version": "1.6.9-ball",
+  "manifest_sha256": "7110fa3a88db0a68c725d2771683cec94c03956a8ed9d52d54ef4b3d32fdc4d7",
+  "manifest_url": "https://update.miladycraft.net/manifests/7110fa3a88db0a68c725d2771683cec94c03956a8ed9d52d54ef4b3d32fdc4d7.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Promote Milady Dance 0.1.0-alpha.15 (44 authentic Fortnite dances, 16x16 JAPPA icons, 3-page Ballroom/Party/Social wheel, 2P emotes) and Milady Drinks 0.1.0-alpha.21 (distal-fist holds, lip-centered sip, 1P wrist holds) to SMP & DEV (1.6.8-ball)"
+  "changelog_summary": "Milady Replay 0.1.0-alpha.4 (server-only on SMP, declarative /srv/miladycraft-shared/replays bridge, 1.6.9-ball)"
 }
