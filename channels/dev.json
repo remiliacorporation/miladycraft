@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 7,
-  "published_at": "2026-12-08T20:03:39.952288+00:00",
-  "pack_version": "1.6.8-ball+dev.2894a1b",
-  "manifest_sha256": "c03b857c2fab28bc382609dad3d518f49a9c98bed54c1f36181be3ea46295da7",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/c03b857c2fab28bc382609dad3d518f49a9c98bed54c1f36181be3ea46295da7.json",
+  "seq": 8,
+  "published_at": "2026-12-08T21:16:55.276442+00:00",
+  "pack_version": "1.6.7-ball+dev.5dc6b53",
+  "manifest_sha256": "13407aa47f29f8361d5f4d3ee9b2a3c6c4b95ab6ab00a8724759f1966e8e4fd2",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/13407aa47f29f8361d5f4d3ee9b2a3c6c4b95ab6ab00a8724759f1966e8e4fd2.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Polish Milady Replay 0.1.0-alpha.2 (admin-only menu, clean HUD, 1P POV fix)"
+  "changelog_summary": "Milady Replay 0.1.0-alpha.3 (wide 32-chunk playback, compat guards, shared POSIX perms) and System Milady 0.1.0-alpha.29 (/symi forceload commands)"
 }
