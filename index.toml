@@ -1033,7 +1033,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "61c37d85f4486dc25f004da7ea4bdc03f10cfaf09caff0066db1417adb7d80fa"
+hash = "cb85623e35fea3fe088e60d88fa1299e6dcbec052c24924eea39c39cbd225567"
 metafile = true
 
 [[files]]
