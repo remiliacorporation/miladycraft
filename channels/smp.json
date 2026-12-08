@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 15,
-  "published_at": "2026-12-08T23:14:15.322069+00:00",
-  "pack_version": "1.6.15-ball",
-  "manifest_sha256": "e9b774d4af041e490a23fde249ec983c55860dd0a9de79ba643ef736364a5fe0",
-  "manifest_url": "https://update.miladycraft.net/manifests/e9b774d4af041e490a23fde249ec983c55860dd0a9de79ba643ef736364a5fe0.json",
+  "seq": 16,
+  "published_at": "2026-12-08T23:27:53.600719+00:00",
+  "pack_version": "1.6.16-ball",
+  "manifest_sha256": "6b2a51e05084895f32841d8546836554955214c57a254aaabefa15f3610eb322",
+  "manifest_url": "https://update.miladycraft.net/manifests/6b2a51e05084895f32841d8546836554955214c57a254aaabefa15f3610eb322.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady NPCs to 0.1.0-alpha.4 (vanilla 1.21.1 trade and tabbed admin menus, live skin and server preset lists, optional blank-by-default greeting, and confirmed admin despawn) (1.6.15-ball)"
+  "changelog_summary": "Add Milady Xtremesports 0.1.0-alpha.1 (item-bound street skateboard with Skate 3-inspired carving, flip tricks, manuals, and rail/handrail grinding, plus equipable Ice Skates with anisotropic blade carving, hockey stops, Axel jumps, and pirouette spins) (1.6.16-ball)"
 }

@@ -1,0 +1,8 @@
+name = "Milady Xtremesports"
+filename = "milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-xtremesports-0.1.0-alpha.1/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.1.jar"
+hash-format = "sha512"
+hash = "d86f5a411afae80dc5fc2108278dad1d3f84d94de4dc338c7790312ae544a5126e1200a19312e7144ce5367fddbfa69bccc4e295dffa1fec28c492fcfbb00401"

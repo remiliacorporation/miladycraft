@@ -1057,6 +1057,11 @@ hash = "503116381ff908cb65c262a60f222fa74c8bbe1924af6ff16bc694700dcb290d"
 metafile = true
 
 [[files]]
+file = "mods/milady-xtremesports.pw.toml"
+hash = "637fcc8582e49731fff1caaa83e5384e00ebd50d1c718bef5ff3de46e66bcc0c"
+metafile = true
+
+[[files]]
 file = "mods/miladyvoice.pw.toml"
 hash = "0d817976f765f407db7f02b69da141668ba3245d273324a37e75c998ba1cc547"
 metafile = true
