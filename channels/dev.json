@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 13,
-  "published_at": "2026-12-08T21:58:19.314298+00:00",
-  "pack_version": "1.6.11-ball+dev.4a54512",
-  "manifest_sha256": "43fbd668156a26508d0b8ffa64c0ee4dcfb595d517b333884fc34d0598fc33ab",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/43fbd668156a26508d0b8ffa64c0ee4dcfb595d517b333884fc34d0598fc33ab.json",
+  "seq": 14,
+  "published_at": "2026-12-08T22:14:30.302897+00:00",
+  "pack_version": "1.6.12-ball+dev.12cdf5e",
+  "manifest_sha256": "a366550b0646ff56a08df762a78a29ab00a9ddb73c053d13743dce8b2fad9317",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/a366550b0646ff56a08df762a78a29ab00a9ddb73c053d13743dce8b2fad9317.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.22 (proportional 3P smoke sizing, lip-centered 3P drag, dedicated 1P smoking hand) and Milady Dance to 0.1.0-alpha.16 (admin /dance preview solo 2P self-clone and fixed overhead badge stage) (1.6.11-ball+dev.4a54512)"
+  "changelog_summary": "Update Milady Dance to 0.1.0-alpha.17 (1.85b RPS spacing, 3D tumbling non-billboarded confetti, refined royal crown icon, and curated v8 default Emote Wheel) (1.6.12-ball+dev.12cdf5e)"
 }
