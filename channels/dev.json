@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 17,
-  "published_at": "2026-12-08T23:12:54.559640+00:00",
-  "pack_version": "1.6.14-ball+dev.87aa3c1",
-  "manifest_sha256": "76b7535222b861e9e9cce2d73d3261640b81aa3e763e0846787d85554730a3bd",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/76b7535222b861e9e9cce2d73d3261640b81aa3e763e0846787d85554730a3bd.json",
+  "seq": 18,
+  "published_at": "2026-12-08T23:14:15.627572+00:00",
+  "pack_version": "1.6.15-ball+dev.de47015",
+  "manifest_sha256": "a4002eba0aef5c8a49887dbad46bf996f696536fed3941ac79bce325857b6b5a",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/a4002eba0aef5c8a49887dbad46bf996f696536fed3941ac79bce325857b6b5a.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady NPCs to 0.1.0-alpha.4 (vanilla 1.21.1 trade and tabbed admin menus, live skin and server preset lists, optional blank-by-default greeting, and confirmed admin despawn) (1.6.14-ball+dev.87aa3c1)"
+  "changelog_summary": "Update Milady NPCs to 0.1.0-alpha.4 (vanilla 1.21.1 trade and tabbed admin menus, live skin and server preset lists, optional blank-by-default greeting, and confirmed admin despawn) (1.6.15-ball+dev.de47015)"
 }
