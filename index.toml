@@ -81,6 +81,10 @@ file = "config/lmft.json"
 hash = "2a2ee19297afe3fc512f5cbe639349847f3e7a74616f282d24a179a17f4559ed"
 
 [[files]]
+file = "config/milady_replay-common.toml"
+hash = "f6c40717cf47ad31bf9307d93ba8acd3948cdb9c1d2f476835e87d0c9dd0aab6"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "e7cb0c8fcccf4373eabcf71519ab51b64da7894355a0a07408c004284506c1f8"
 
@@ -1049,7 +1053,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-replay.pw.toml"
-hash = "0d3573c5b33b6af060e065ba1e8e5d9a33caf5f6e19ea128c8a2a62a8b0ec1ad"
+hash = "d46231f4beb576e51cb4e2fdf37021d014f8d8de33c1550cedc7c4d8c4f6e4eb"
 metafile = true
 
 [[files]]
