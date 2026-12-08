@@ -1,0 +1,14 @@
+{
+  "schema": "smoothstone.channel.v1",
+  "channel": "dev",
+  "seq": 19,
+  "published_at": "2026-12-08T23:28:39.063240+00:00",
+  "pack_version": "1.6.16-ball+dev.d3af5ab",
+  "manifest_sha256": "6201038907d7c1e31ff8deda016a057b0cc4b5a3128db93020a83069d302eea3",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/6201038907d7c1e31ff8deda016a057b0cc4b5a3128db93020a83069d302eea3.json",
+  "requires": [
+    "manifest.v1",
+    "patch.v1"
+  ],
+  "changelog_summary": "Add Milady Xtremesports 0.1.0-alpha.1 (item-bound street skateboard with Skate 3-inspired carving, flip tricks, manuals, and rail/handrail grinding, plus equipable Ice Skates with anisotropic blade carving, hockey stops, Axel jumps, and pirouette spins) (1.6.16-ball+dev.d3af5ab)"
+}
