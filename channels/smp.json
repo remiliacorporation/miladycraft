@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 13,
-  "published_at": "2026-12-08T22:33:55.991896+00:00",
-  "pack_version": "1.6.13-ball",
-  "manifest_sha256": "f6aed021a6d305fcddcb96f4910254e7c44b3f68b18b7804ad6a760d5c320a6c",
-  "manifest_url": "https://update.miladycraft.net/manifests/f6aed021a6d305fcddcb96f4910254e7c44b3f68b18b7804ad6a760d5c320a6c.json",
+  "seq": 14,
+  "published_at": "2026-12-08T23:04:37.619446+00:00",
+  "pack_version": "1.6.14-ball",
+  "manifest_sha256": "7e69e6b5db7f7e767cff30e3fe7a04c0e18f3d61433a8430d98708081f098470",
+  "manifest_url": "https://update.miladycraft.net/manifests/7e69e6b5db7f7e767cff30e3fe7a04c0e18f3d61433a8430d98708081f098470.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.23 (forward-aligned 1P smoking arm and mouth-to-crosshair drag rotation straight into -Z across all 21 smoke brands) (1.6.13-ball)"
+  "changelog_summary": "Update System Milady to 0.1.0-alpha.30 (configurable dropped-item despawn lifetime via /symi items with default/stock/custom modes and subtle smoothstep client pre-despawn fade-out) (1.6.14-ball)"
 }
