@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 43,
-  "published_at": "2026-12-09T19:14:04.428814+00:00",
-  "pack_version": "1.6.43-ball",
-  "manifest_sha256": "f0ec3c0b88ea56fd13e565f60ac0b98d1492f3073029a327fc6ef659ab24fb6f",
-  "manifest_url": "https://update.miladycraft.net/manifests/f0ec3c0b88ea56fd13e565f60ac0b98d1492f3073029a327fc6ef659ab24fb6f.json",
+  "seq": 44,
+  "published_at": "2026-12-09T19:20:49.780231600+00:00",
+  "pack_version": "1.6.44-ball",
+  "manifest_sha256": "5e287b572d5078cd57576e522a4fab492507ef3678180b251052d4f8eb44a256",
+  "manifest_url": "https://update.miladycraft.net/manifests/5e287b572d5078cd57576e522a4fab492507ef3678180b251052d4f8eb44a256.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Move (0.1.0-alpha.5: zero-alloc render path & follow camera API) and Milady Xtremesports (0.1.0-alpha.8: universal curb/ledge grinding, Skate Wax, full ice skating overhaul, 6 deck + 3 skate styles, 25 audio cues, 3-mode Skate 3 camera, Trick Book, Own-the-Spot, S.K.A.T.E. duels & Spot Jams) (1.6.43-ball)"
+  "changelog_summary": "Update Milady Drinks (0.1.0-alpha.31: Chibi Big-Head coexistence for Huge+Mini, dark-ruby 3D Giant Growth Potion, flat 2D baggies/pills/blotter tab with redesigned sparkle-free Shrinking Pill, polished Depressant Drift & MDMA Glow icons, refined shaders) and Netspi Patches (0.2.5: Complementary Reimagined HDR shader refinements) (1.6.44-ball)"
 }
