@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 46,
-  "published_at": "2026-12-09T18:47:06.046966900+00:00",
-  "pack_version": "1.6.42-ball+dev.79062de",
-  "manifest_sha256": "d54d638bff8865147d9f40bb1008074b055171c3be84ded9bd08da5d77319d74",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/d54d638bff8865147d9f40bb1008074b055171c3be84ded9bd08da5d77319d74.json",
+  "seq": 47,
+  "published_at": "2026-12-09T19:10:41.652073900+00:00",
+  "pack_version": "1.6.43-ball+dev.7268627",
+  "manifest_sha256": "2ab3c77b386053eca75d48d40811520c1d7b86999738f09b49ff4bdd4d2359fa",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/2ab3c77b386053eca75d48d40811520c1d7b86999738f09b49ff4bdd4d2359fa.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Upgrade Netspi Extras to 0.2.0 (global resourcepack/datapack loader replacing OpenLoader, custom Remilia sunrise loading screen, balanced splash sentence wrapping, /netspi reload QoL) and ship updated Netspi pack with canonical splashes.txt & loadscreen.png (1.6.42-ball)"
+  "changelog_summary": "Update Milady Move (0.1.0-alpha.5: zero-alloc render path & follow camera API) and Milady Xtremesports (0.1.0-alpha.8: universal curb/ledge grinding, Skate Wax, full ice skating overhaul, 6 deck + 3 skate styles, 25 audio cues, 3-mode Skate 3 camera, Trick Book, Own-the-Spot, S.K.A.T.E. duels & Spot Jams) (1.6.43-ball)"
 }

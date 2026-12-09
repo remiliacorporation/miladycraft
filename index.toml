@@ -1064,7 +1064,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-move.pw.toml"
-hash = "722c70807da76904448c55ddd5c16d9ae868fbb5375bb0f9e631ef526e8b52ee"
+hash = "cf09d2932c5959679157e63a4761b707212490187e7af00c28058205649194c5"
 metafile = true
 
 [[files]]
@@ -1089,7 +1089,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-xtremesports.pw.toml"
-hash = "7a88c824f0b1209b75f422b5c7c7470e424b6c38125d90119833784d3b177dc0"
+hash = "7ee88ac9c97d9592893ae0f3dd61c38894164bd119bb6d4286f72f1e16351c25"
 metafile = true
 
 [[files]]
