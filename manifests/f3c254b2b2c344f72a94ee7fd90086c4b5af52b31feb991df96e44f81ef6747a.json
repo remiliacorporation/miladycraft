@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.54-ball+dev.ee1cd89",
+  "version": "1.6.55-ball+dev.54b97d0",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -1831,7 +1831,7 @@
     },
     {
       "id": "jade",
-      "name": "Jade \ud83d\udd0d",
+      "name": "Jade 🔍",
       "dest": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "side": "both",
       "upstream_hash": {
@@ -1951,7 +1951,7 @@
     },
     {
       "id": "kiwi",
-      "name": "Kiwi \ud83e\udd5d (Neo/Forge)",
+      "name": "Kiwi 🥝 (Neo/Forge)",
       "dest": "mods/Kiwi-1.21.1-NeoForge-15.8.7.jar",
       "side": "both",
       "upstream_hash": {
@@ -2159,14 +2159,14 @@
     {
       "id": "milady-drinks",
       "name": "Milady Drinks",
-      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.35.jar",
+      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.36.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "a07f921761bfb92601169524d7b2a99d11c95c1f9f29da37a46cc0a19dc0f62960f14ea826372e1f808597f6841ea5b67286b7a933f51cc6b3fc7ad44932705f"
+        "value": "b9063ae4df715e5c5ce8f1cb8195a4d82998301188c877c2da252f642685e05520018ae65901922ca485893dbf5a1fab34b859e54c6281ae399619e4b25bb2fa"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.35/milady_drinks-neoforge-1.21.1-0.1.0-alpha.35.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.36/milady_drinks-neoforge-1.21.1-0.1.0-alpha.36.jar"
       ],
       "distribution": "direct"
     },
@@ -2434,7 +2434,7 @@
     },
     {
       "id": "neo-blahaj",
-      "name": "Neo-Bl\u00e5haj",
+      "name": "Neo-Blåhaj",
       "dest": "mods/blahaj-neoforge-1.21.1-2.0.2.jar",
       "side": "both",
       "upstream_hash": {
@@ -2968,7 +2968,7 @@
     },
     {
       "id": "seasonal-decorations",
-      "name": "[\ud83c\udf84] Seasonal Decorations",
+      "name": "[🎄] Seasonal Decorations",
       "dest": "mods/seasonal_decorations-1.0612-neoforge-1.21.1.jar",
       "side": "both",
       "upstream_hash": {
@@ -3118,7 +3118,7 @@
     },
     {
       "id": "snow-real-magic",
-      "name": "Snow! Real Magic! \u26c4 (Neo/Forge)",
+      "name": "Snow! Real Magic! ⛄ (Neo/Forge)",
       "dest": "mods/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar",
       "side": "both",
       "upstream_hash": {
