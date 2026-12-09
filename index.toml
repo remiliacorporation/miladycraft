@@ -921,12 +921,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "9ae39de3ef7798b72505d62559c2be6229ac7bac2d13188e8d03dc1973cd2b29"
+hash = "48ea8fa407a711d80126e4165deeffff9ac2e98913225791ff956fd6a73cf3d2"
 metafile = true
 
 [[files]]
 file = "mods/milady-move.pw.toml"
-hash = "c9e7fd768aed5f1cc88d22b0f13bd493c4488f4a162480f2d7a77a11f45a1812"
+hash = "fa62d46fdd27578e91e87aedf18587712490b33e9734a2d4cbc1a56f0c0009f0"
 metafile = true
 
 [[files]]
@@ -1036,7 +1036,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-patches.pw.toml"
-hash = "46be56e07b9a680a8529b5ce9f007b6bb83dd1b0038a010f4b8ac11c05813be5"
+hash = "75883d94c77f5f9c5be1240a03cd1b1f155845e7d1f4f1fc7f5e8654e5007e91"
 metafile = true
 
 [[files]]
@@ -1316,12 +1316,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "84af0d16207ef6e871e8c77bd050ed99ae34a5b547a699b25b27dd3d882fbddd"
+hash = "fbaa431c9212f7501dfb11a4e5983748096644201c4104ec6bb0c6456d0deece"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "e94df3d5baf34a4cb8f188726a01f0060db7dcbbc1212ec49c74ad64e5ca6933"
+hash = "8a734033d342d39fc316c28bcd14c9d2346b1e19970e16d3f1e8ca2c7582cc77"
 metafile = true
 
 [[files]]

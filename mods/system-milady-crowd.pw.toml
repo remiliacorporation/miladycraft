@@ -1,8 +1,8 @@
 name = "System Milady Crowd"
-filename = "system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.35.jar"
+filename = "system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.36.jar"
 side = "server"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.35/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.35.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.36/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.36.jar"
 hash-format = "sha512"
-hash = "c3a8e9ef6d4c034fc053d73e44526d98c34279b8c7b8bc5cb063a5ba0d6434eadb2b2b5cc7bbe3c8aaccf5a64944830dd59b4159a624c69720ccabcf4e9ecc51"
+hash = "549e09d46f802a991e8ab5aa124cbff95fe236f6d991f84deab13124f2b3e4e9c102c84376dd9502614bd26a67babdae195add0b16ff8176ddb0efb9a44021ee"
