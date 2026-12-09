@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 56,
-  "published_at": "2026-12-09T22:02:01.197420+00:00",
-  "pack_version": "1.6.56-ball",
-  "manifest_sha256": "23427035347480e9c433d4409c4ef74a0301e0bfe1080c4733d0b93df7f31045",
-  "manifest_url": "https://update.miladycraft.net/manifests/23427035347480e9c433d4409c4ef74a0301e0bfe1080c4733d0b93df7f31045.json",
+  "seq": 57,
+  "published_at": "2026-12-09T22:05:41.159496100+00:00",
+  "pack_version": "1.6.57-ball",
+  "manifest_sha256": "9534681617330f353bf12e81675e10cc881f03e180df14961a2911c77e2db4da",
+  "manifest_url": "https://update.miladycraft.net/manifests/9534681617330f353bf12e81675e10cc881f03e180df14961a2911c77e2db4da.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.11: authentic vanilla Minecraft classic-container Trick Book, redesigned 2:1 isometric JAPPA 16x16 skateboard icons, individual style item names, unboxed HUD stance, and Skate Wax removal (1.6.56-ball)"
+  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.37: restore electric-vortex Overdrive icon, align Kittyflip with Dissociative Float orb-and-band sentiment in rose-gold chrome, and boost parent-palette contrast across Candyflip, Speedball, Crossfade, and Wax Chroma (1.6.57-ball)"
 }
