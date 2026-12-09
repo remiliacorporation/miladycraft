@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 50,
-  "published_at": "2026-12-09T20:57:32.828918+00:00",
-  "pack_version": "1.6.50-ball",
-  "manifest_sha256": "ec19b843c1731bdad247a748ce0edd87c4b26e9d08c2c3e9c1689aac0373f67a",
-  "manifest_url": "https://update.miladycraft.net/manifests/ec19b843c1731bdad247a748ce0edd87c4b26e9d08c2c3e9c1689aac0373f67a.json",
+  "seq": 51,
+  "published_at": "2026-12-09T21:06:14.290794500+00:00",
+  "pack_version": "1.6.51-ball",
+  "manifest_sha256": "ed1552ab39729c42cb15e07f43a6e7fb775fdd0482d58d3fd18ae92eeaf45d43",
+  "manifest_url": "https://update.miladycraft.net/manifests/ed1552ab39729c42cb15e07f43a6e7fb775fdd0482d58d3fd18ae92eeaf45d43.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Fold Miladycraft title screen into netspi.zip and retire miladycraft-title.zip (1.6.50-ball)"
+  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.34 (22 custom Foley sound events, 79/79 1P+3P vessel grips, 16/16 effect icons + Wax Chroma, Social Ballroom Rituals, 5 emergent synergies, Capsule Click, Das Boot mini-game, brand-tinted smoke, 106 taglines, core bug fixes), Netspi Patches to 0.2.6 (Complementary temporal MilkDrop parity, synergy & shader upgrades), and Milady Move to 0.1.0-alpha.6 (1.6.51-ball)"
 }
