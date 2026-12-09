@@ -126,7 +126,7 @@ hash = "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6"
 
 [[files]]
 file = "config/netspi_extras/resourcepacks/netspi.zip"
-hash = "95eb9efc53924908b8a2d91b4bb8a3856a483a6eb0ddbb5c608cf8a394dff5c3"
+hash = "d33202159581fc68671a21cefc2fedab30c4a59650a94a8b28ed793e3f5d87e4"
 
 [[files]]
 file = "config/recolouredtooltips.json"
