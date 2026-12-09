@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 48,
-  "published_at": "2026-12-09T19:19:42.296812100+00:00",
-  "pack_version": "1.6.44-ball+dev.7beaa15",
-  "manifest_sha256": "ab5cdb09f78f811e548c53fb4062ca68a5c5fdbd78518a5e100beb0d9365fff8",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/ab5cdb09f78f811e548c53fb4062ca68a5c5fdbd78518a5e100beb0d9365fff8.json",
+  "seq": 49,
+  "published_at": "2026-12-09T19:34:25.100452400+00:00",
+  "pack_version": "1.6.45-ball+dev.d02e45e",
+  "manifest_sha256": "ef394fa968f1cd4410b8c5362a9ce46ca8617d708c35e039956b2fa2ae012bea",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/ef394fa968f1cd4410b8c5362a9ce46ca8617d708c35e039956b2fa2ae012bea.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks (0.1.0-alpha.31: Chibi Big-Head coexistence for Huge+Mini, dark-ruby 3D Giant Growth Potion, flat 2D baggies/pills/blotter tab with redesigned sparkle-free Shrinking Pill, polished Depressant Drift & MDMA Glow icons, refined shaders) and Netspi Patches (0.2.5: Complementary Reimagined HDR shader refinements) (1.6.44-ball)"
+  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.32: studio + Nano Banana 3 art synthesis for mdma, shrinking_pill, giant_growth_potion (2D + crystal Florence 3D flask), depressant_drift, and nitrite_rush (1.6.45-ball)"
 }
