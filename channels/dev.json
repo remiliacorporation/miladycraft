@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 33,
-  "published_at": "2026-12-09T15:13:33.684032500+00:00",
-  "pack_version": "1.6.30-ball+dev.8222c69",
-  "manifest_sha256": "a08e5d08d69e5f40e98254979129b0a4174d92fe561d43aaa2415fd514cffd59",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/a08e5d08d69e5f40e98254979129b0a4174d92fe561d43aaa2415fd514cffd59.json",
+  "seq": 34,
+  "published_at": "2026-12-09T15:47:30.676096100+00:00",
+  "pack_version": "1.6.31-ball+dev.39b9fab",
+  "manifest_sha256": "bb9bc7eaf4f71e811828973f54207d655b26020cd716c561dff5b72153522b04",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/bb9bc7eaf4f71e811828973f54207d655b26020cd716c561dff5b72153522b04.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Move (0.1.0-alpha.2) and Milady Dance (0.1.0-alpha.19), add Milady Musings (0.1.0-alpha.1), and remove Not Enough Animations (1.6.30-ball+dev.8222c69)"
+  "changelog_summary": "Add Fragged 2.0.0 (Quake-style TaCZ 1.2.0 gun kill messages, collateral/trade/arena callouts, and /fragged gun-game commands) (1.6.31-ball+dev.39b9fab)"
 }

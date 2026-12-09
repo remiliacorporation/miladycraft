@@ -1,0 +1,8 @@
+name = "Fragged"
+filename = "fragged-neoforge-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/fragged-v2.0.0/fragged-neoforge-1.21.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "8be9ebc520ae215ec73ea571c89b97ed38caa15df72e1f57d0160b8dd24c8d3b751aa5bc2a4775281ed79cd822b5b5f993c8b39ad87af0ebb97532a781aaf617"
