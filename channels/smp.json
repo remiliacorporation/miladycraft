@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 28,
-  "published_at": "2026-12-09T01:47:38.742113+00:00",
-  "pack_version": "1.6.28-ball",
-  "manifest_sha256": "50769062c1fc4e99c95020d81f754f982c730640d18bbffb433bb769a57381c7",
-  "manifest_url": "https://update.miladycraft.net/manifests/50769062c1fc4e99c95020d81f754f982c730640d18bbffb433bb769a57381c7.json",
+  "seq": 29,
+  "published_at": "2026-12-09T13:51:39.122464100+00:00",
+  "pack_version": "1.6.29-ball",
+  "manifest_sha256": "3827ce78976ed366aaf8e577daff5920ae48b340d6dc5efccbd060f69a7f81b1",
+  "manifest_url": "https://update.miladycraft.net/manifests/3827ce78976ed366aaf8e577daff5920ae48b340d6dc5efccbd060f69a7f81b1.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.4 (Skate 3 transition & carve pumping, quarterpipe vert air-back, Regular/Switch/Nollie/Fakie stances, Double/Laser flips, Boneless/Christ Air/Method/Benihana grabs, upside-down Darkslide & Smith/Feeble/Bluntslide grinds, Sketchy-save landings, and Olympic Ice Crossovers/Salchow) (1.6.28-ball)"
+  "changelog_summary": "Add Milady Move 0.1.0-alpha.1 central SO(3) animation library and update Milady Dance (0.1.0-alpha.18, vanilla sit + dance-while-sipping + universal wrist-locked items), Milady Drinks (0.1.0-alpha.25), Milady Xtremesports (0.1.0-alpha.5, Skate 3 procedural kinematics), Milady NPCs (0.1.0-alpha.5), and Milady Replay (0.1.0-alpha.5) (1.6.29-ball)"
 }
