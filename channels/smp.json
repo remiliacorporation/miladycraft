@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 52,
-  "published_at": "2026-12-09T21:32:47.053414400+00:00",
-  "pack_version": "1.6.52-ball",
-  "manifest_sha256": "4bad2091ed0a47798847a357590b966366ff3d8534dd63e6b21a59084c88bc20",
-  "manifest_url": "https://update.miladycraft.net/manifests/4bad2091ed0a47798847a357590b966366ff3d8534dd63e6b21a59084c88bc20.json",
+  "seq": 53,
+  "published_at": "2026-12-09T21:38:49.695462300+00:00",
+  "pack_version": "1.6.53-ball",
+  "manifest_sha256": "69013b7db62aed69eef2e07929057e4ee747bafd6f3e4016af4ca930e35bfd71",
+  "manifest_url": "https://update.miladycraft.net/manifests/69013b7db62aed69eef2e07929057e4ee747bafd6f3e4016af4ca930e35bfd71.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.10: per-style 16x16 icons and 128x128 deck/skate textures, 3D beveled Skate Wax, physically modeled spatial audio across 34 clips, redesigned Trick Book UI with live style cards, HUD spin spotter & balance bands (1.6.52-ball)"
+  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.35 and Netspi Patches to 0.2.7: unlit turned-tip weed joint, 3-crayon wax_chroma icon, 5 merged alchemy synergy MobEffects with bespoke 18x18 icons, retargeted Overdrive (Cocaine+Stimulant) and Crossfade (Alcohol 6+ & Weed 4+), and playable electric Overdrive shader (1.6.53-ball)"
 }
