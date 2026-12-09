@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 49,
-  "published_at": "2026-12-09T20:29:41.941269900+00:00",
-  "pack_version": "1.6.49-ball",
-  "manifest_sha256": "5f576522bfd20a05ed3793452c4c1c603db6bbf681fc673ee2a20296ddbafaca",
-  "manifest_url": "https://update.miladycraft.net/manifests/5f576522bfd20a05ed3793452c4c1c603db6bbf681fc673ee2a20296ddbafaca.json",
+  "seq": 50,
+  "published_at": "2026-12-09T20:57:32.828918+00:00",
+  "pack_version": "1.6.50-ball",
+  "manifest_sha256": "ec19b843c1731bdad247a748ce0edd87c4b26e9d08c2c3e9c1689aac0373f67a",
+  "manifest_url": "https://update.miladycraft.net/manifests/ec19b843c1731bdad247a748ce0edd87c4b26e9d08c2c3e9c1689aac0373f67a.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Miladycraft custom splash texts in netspi.zip (1.6.49-ball)"
+  "changelog_summary": "Fold Miladycraft title screen into netspi.zip and retire miladycraft-title.zip (1.6.50-ball)"
 }
