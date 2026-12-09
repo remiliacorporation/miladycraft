@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 53,
-  "published_at": "2026-12-09T21:38:49.695462300+00:00",
-  "pack_version": "1.6.53-ball",
-  "manifest_sha256": "69013b7db62aed69eef2e07929057e4ee747bafd6f3e4016af4ca930e35bfd71",
-  "manifest_url": "https://update.miladycraft.net/manifests/69013b7db62aed69eef2e07929057e4ee747bafd6f3e4016af4ca930e35bfd71.json",
+  "seq": 54,
+  "published_at": "2026-12-09T21:53:51.157225+00:00",
+  "pack_version": "1.6.54-ball",
+  "manifest_sha256": "20ca8a7d478e97bc25af7e61dfe99ee758a6f28aaf3cbc308883c6cd81923fa0",
+  "manifest_url": "https://update.miladycraft.net/manifests/20ca8a7d478e97bc25af7e61dfe99ee758a6f28aaf3cbc308883c6cd81923fa0.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.35 and Netspi Patches to 0.2.7: unlit turned-tip weed joint, 3-crayon wax_chroma icon, 5 merged alchemy synergy MobEffects with bespoke 18x18 icons, retargeted Overdrive (Cocaine+Stimulant) and Crossfade (Alcohol 6+ & Weed 4+), and playable electric Overdrive shader (1.6.53-ball)"
+  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.17 (Ball gate refinements, Staff and Admin link bypass alignment, System Milady live dashboard integration, and operator command cleanup) and System Milady to 0.1.0-alpha.34 (active profile and realm routing in /symi) (1.6.54-ball)"
 }
