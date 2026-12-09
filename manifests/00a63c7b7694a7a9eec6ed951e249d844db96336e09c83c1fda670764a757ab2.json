@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.32-ball+dev.7eb7c5d",
+  "version": "1.6.33-ball+dev.adc568d",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2203,28 +2203,28 @@
     {
       "id": "milady-move",
       "name": "Milady Move",
-      "dest": "mods/milady_move-neoforge-1.21.1-0.1.0-alpha.2.jar",
+      "dest": "mods/milady_move-neoforge-1.21.1-0.1.0-alpha.3.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "5f2073d595fcc3a85aecbe2ec5bccd47742d397d95f005bb8baa70e86443c695bb29154af0f3aa9bb67cd590cf3a0202459b3e9cf171d3b38bb54bc1450cdbbf"
+        "value": "326f6f93fd5af1c6e4801f6478348ab49c2e56a136f629f20aafd874296692f2137f8e98de500982e1c29e7965a2f59f017a7f6adc6ebbcd48c7b93c2435a281"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.2/milady_move-neoforge-1.21.1-0.1.0-alpha.2.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.3/milady_move-neoforge-1.21.1-0.1.0-alpha.3.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-musings",
       "name": "Milady Musings",
-      "dest": "mods/milady_musings-neoforge-1.21.1-0.1.0-alpha.2.jar",
+      "dest": "mods/milady_musings-neoforge-1.21.1-0.1.0-alpha.3.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "92972c50f444b9c3574392f91c668b14dd084b173a3c3ab54b068e010def592e27d18650bf4fcb17f728278f4f13f056e1fa607e135584583daeafc2bf64ebaf"
+        "value": "97d4e7f225b13edb8cb12a2a2ed992ab0658e4db338767df6866a0f6ccfa6ab7ce4824d741f5fd1a77ae934bffb6f7c026f99a0200c3e8e01decb7c940c22907"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.2/milady_musings-neoforge-1.21.1-0.1.0-alpha.2.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.3/milady_musings-neoforge-1.21.1-0.1.0-alpha.3.jar"
       ],
       "distribution": "direct"
     },

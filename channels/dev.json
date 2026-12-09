@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 37,
-  "published_at": "2026-12-09T15:54:05.988379800+00:00",
-  "pack_version": "1.6.32-ball+dev.7eb7c5d",
-  "manifest_sha256": "bb28c22394aed3ceb55a0bce4cf8f86f3edfaff3cdd4db366b56d5a5ed96d403",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/bb28c22394aed3ceb55a0bce4cf8f86f3edfaff3cdd4db366b56d5a5ed96d403.json",
+  "seq": 38,
+  "published_at": "2026-12-09T16:46:32.988349000+00:00",
+  "pack_version": "1.6.33-ball+dev.adc568d",
+  "manifest_sha256": "00a63c7b7694a7a9eec6ed951e249d844db96336e09c83c1fda670764a757ab2",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/00a63c7b7694a7a9eec6ed951e249d844db96336e09c83c1fda670764a757ab2.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Add Fragged 2.0.0 (Quake-style TaCZ 1.2.0 gun kill messages, collateral/trade/arena callouts, and /fragged gun-game commands) (1.6.32-ball+dev.7eb7c5d)"
+  "changelog_summary": "Scale Milady Move and Milady Musings to 0.1.0-alpha.3 for 500-player Ball Event with continuous real-life typing speed scaling and 2-pass batched overlays (1.6.33-ball+dev.adc568d)"
 }
