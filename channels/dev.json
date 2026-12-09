@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 24,
-  "published_at": "2026-12-09T00:09:53.1515530+00:00",
-  "pack_version": "1.6.21-ball+dev.5a29951",
-  "manifest_sha256": "041e0b064b4ef73fb1054066dd4202b4051977b96321c5eb3914859a3a852da5",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/041e0b064b4ef73fb1054066dd4202b4051977b96321c5eb3914859a3a852da5.json",
+  "seq": 25,
+  "published_at": "2026-12-09T00:13:55.478688500+00:00",
+  "pack_version": "1.6.22-ball+dev.17730b1",
+  "manifest_sha256": "c397e09b81296d025ea7783995030356d36665f50d2f0b2a90c850eea3e69766",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/c397e09b81296d025ea7783995030356d36665f50d2f0b2a90c850eea3e69766.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Netspi Patches to 0.1.1 (fixes Embeddium + Monocle shadow shader ordering bug by keeping entity_classify.glsl preprocessor-only, guards BIOME_ICE_CAVES on Complementary r5.10, invalidates cache on config toggles, cleans migrated old .txt/temp files, and handles Iris .properties escapes) (1.6.21-ball+dev.5a29951)"
+  "changelog_summary": "Update Milady Atelier to 0.1.0-alpha.3 (20-segment rolled toroidal mushroom cloud, dual Wilson collars, Manor crater vitrification & container-clear safety, armed countdown HUD & /atelier nuke abort, fixed upward firework console trajectories, Fleur-de-Lis & Meteor Rain patterns, 24 effects, 10 shows, and Redstone Signal Show) (1.6.22-ball+dev.17730b1)"
 }
