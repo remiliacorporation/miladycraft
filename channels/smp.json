@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 37,
-  "published_at": "2026-12-09T17:42:07.7708936+00:00",
-  "pack_version": "1.6.37-ball",
-  "manifest_sha256": "36a3698db079656bd3307bf95ca62d0d03a4e586e140263139d88074e0148102",
-  "manifest_url": "https://update.miladycraft.net/manifests/36a3698db079656bd3307bf95ca62d0d03a4e586e140263139d88074e0148102.json",
+  "seq": 38,
+  "published_at": "2026-12-09T18:04:36.473804700+00:00",
+  "pack_version": "1.6.38-ball",
+  "manifest_sha256": "f5ddf46869cd68ae4afe46d130cccd4312f2606f0e0724bda04a32dacb19804a",
+  "manifest_url": "https://update.miladycraft.net/manifests/f5ddf46869cd68ae4afe46d130cccd4312f2606f0e0724bda04a32dacb19804a.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Musings (0.1.0-alpha.5: invoker-facing floating chat bars, Vanilla GUIs, signs, books, and third-person maps) (1.6.37-ball)"
+  "changelog_summary": "Update System Milady (0.1.0-alpha.32: display-interact protection for mannequins/statues/displays, Atelier nuke carnage in pseudo-adventure, live inspect/target rules CLI), Milady Drinks (0.1.0-alpha.27: allow cocaine plate refill in adventure), Milady Atelier (0.1.0-alpha.7), and KubeJS ball prop rules (1.6.38-ball)"
 }
