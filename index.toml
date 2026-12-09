@@ -1059,7 +1059,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "5d5549283b1ef277e4eec32e159c72a32c15bc0c9456561ba935013b626013ba"
+hash = "e5538bf0d59eddbed39b04d5b2a44c3a74b5984de5b648ee7838e0585c1fa8e2"
 metafile = true
 
 [[files]]
@@ -1174,7 +1174,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-patches.pw.toml"
-hash = "0c2e15931feddd8d0e002d556e95acba77cff1068c0bfb065c9b791df961aa39"
+hash = "22063f9d931b3e31fdb643135302b9a6e2f50bf22e3855277b8bd0b6955abddd"
 metafile = true
 
 [[files]]

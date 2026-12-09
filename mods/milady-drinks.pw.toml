@@ -1,8 +1,8 @@
 name = "Milady Drinks"
-filename = "milady_drinks-neoforge-1.21.1-0.1.0-alpha.27.jar"
+filename = "milady_drinks-neoforge-1.21.1-0.1.0-alpha.28.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.27/milady_drinks-neoforge-1.21.1-0.1.0-alpha.27.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.28/milady_drinks-neoforge-1.21.1-0.1.0-alpha.28.jar"
 hash-format = "sha512"
-hash = "9a959a714b46a16d764f36ffa4cbdf3baebb0c930c10a8fc1f8583ee3da55d16143f19928d148960db3f731f063e443756c51044017b02f7276e187faaa32e88"
+hash = "9d7ccca46f6eb411b647b2ba32fb3969cddf8b12e1abbc543067f43a29d4d31a5179215aa95f45ef15c6af2a0e0ff057c9ded2adb4e5bfd71755be83965b1ba7"
