@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 32,
-  "published_at": "2026-12-09T13:52:21.515446300+00:00",
-  "pack_version": "1.6.29-ball+dev.69e92a6",
-  "manifest_sha256": "17c8650f224baf7ee5ab659e1998ac0837443cab20cb3eff437e40b27b8b2cde",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/17c8650f224baf7ee5ab659e1998ac0837443cab20cb3eff437e40b27b8b2cde.json",
+  "seq": 33,
+  "published_at": "2026-12-09T15:13:33.684032500+00:00",
+  "pack_version": "1.6.30-ball+dev.8222c69",
+  "manifest_sha256": "a08e5d08d69e5f40e98254979129b0a4174d92fe561d43aaa2415fd514cffd59",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/a08e5d08d69e5f40e98254979129b0a4174d92fe561d43aaa2415fd514cffd59.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Add Milady Move 0.1.0-alpha.1 central SO(3) animation library and update Milady Dance (0.1.0-alpha.18), Milady Drinks (0.1.0-alpha.25), Milady Xtremesports (0.1.0-alpha.5), Milady NPCs (0.1.0-alpha.5), and Milady Replay (0.1.0-alpha.5) (1.6.29-ball+dev.69e92a6)"
+  "changelog_summary": "Update Milady Move (0.1.0-alpha.2) and Milady Dance (0.1.0-alpha.19), add Milady Musings (0.1.0-alpha.1), and remove Not Enough Animations (1.6.30-ball+dev.8222c69)"
 }

@@ -1033,7 +1033,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "cdb10308733fba0c40d5d9302c51cde5e6a79e3e17dbbed467fd4e992e5e2ae3"
+hash = "9d3b13ed2b4ac226b4f62bc488f86ce3f63489b4a4129c22f2b78e2173159a5d"
 metafile = true
 
 [[files]]
@@ -1043,7 +1043,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-move.pw.toml"
-hash = "e3a7a497195e32b9619b68044c0dcd5e2f581dd987655b84d73481d21e57c4f0"
+hash = "1ff69fec4148d168dfb1d428bac8bd8dc28ff972baff4993aa3a10c009b25aa7"
+metafile = true
+
+[[files]]
+file = "mods/milady-musings.pw.toml"
+hash = "170df7af2a06c676279f05ca235b51dd091cd7629ca3002c8d5fb0da0b276eb4"
 metafile = true
 
 [[files]]
@@ -1164,11 +1169,6 @@ metafile = true
 [[files]]
 file = "mods/nolijium.pw.toml"
 hash = "f448b2d9937031e57277bb9dee0425c9be9e3af552078d316d023f7af9a38b38"
-metafile = true
-
-[[files]]
-file = "mods/not-enough-animations.pw.toml"
-hash = "e0f1cef5482844e62c6fc3c7771fc9ef8385c47092248f76aa1fa271220b24e8"
 metafile = true
 
 [[files]]
