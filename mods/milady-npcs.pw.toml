@@ -1,8 +1,8 @@
 name = "Milady NPCs"
-filename = "milady_npcs-neoforge-1.21.1-0.1.0-alpha.7.jar"
+filename = "milady_npcs-neoforge-1.21.1-0.1.0-alpha.8.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-npcs-0.1.0-alpha.7/milady_npcs-neoforge-1.21.1-0.1.0-alpha.7.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-npcs-0.1.0-alpha.8/milady_npcs-neoforge-1.21.1-0.1.0-alpha.8.jar"
 hash-format = "sha512"
-hash = "a3493d2cc130fff18c572b4d8d3bafd6c2d51203810709dfa26673849d4efdd167f09471992a28121dd99348f633c5e76bd03041b90333a9dec3abcb04e16c98"
+hash = "083326065349aed12bb2e8e7787a124933438ee5c147d064f1b62e72e37cd5be7c982951f64e484da663215585f53a8996dce233b3f83c3ceff886d0628f1072"

@@ -911,7 +911,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-atelier.pw.toml"
-hash = "3e4000f0b34c1cc7f04fd8986b29db35dbc3dadc553c181d188fb2cd4b83dfbe"
+hash = "b8315d342bbe1cc8b210925075b935ee4b16e61c51a14e9b54e0d65d20f0f29b"
 metafile = true
 
 [[files]]
@@ -921,22 +921,22 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "78c5d226171bc3018aaef6a0910999eac484019571ffc158d64510fd55e8dc23"
+hash = "9ae39de3ef7798b72505d62559c2be6229ac7bac2d13188e8d03dc1973cd2b29"
 metafile = true
 
 [[files]]
 file = "mods/milady-move.pw.toml"
-hash = "f041ebc215afdd4675723a249aec81c47156a138a3526b9e93ffaebf71015aab"
+hash = "c9e7fd768aed5f1cc88d22b0f13bd493c4488f4a162480f2d7a77a11f45a1812"
 metafile = true
 
 [[files]]
 file = "mods/milady-musings.pw.toml"
-hash = "89b42a394972dd13d5cbf8e2cd704241461c4b6ba10a0892672616a716376c10"
+hash = "478f458b47157e4774d7b49e5e8d6ef763cd7f0859c9d5605b4793ef5ff6414a"
 metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "6c28b6d60cef566fe533ddf7abe1d801124d21933ba43f7b730c3361aedac5e4"
+hash = "9750d1a8c4f4818c25bc4cb003b0e8c1ff81068f7243e2765c11f494e98eaf6b"
 metafile = true
 
 [[files]]
@@ -946,7 +946,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-replay.pw.toml"
-hash = "7194b2c4bca94d47cba7c78aeeb847d69702b69717a8116398a55b01f82865ce"
+hash = "3f749949dd05a0fbc8fc359ea27bce60a17a511d548f652faf3b54a9fe24df20"
 metafile = true
 
 [[files]]
@@ -956,7 +956,7 @@ metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "96f244db070ac9afc9d2d08c76a1e8737e0ae615f6c7a011119a62957c4cdd6c"
+hash = "6a35dcb5cd06e8e985e2287aa5ec30789f02065c90078db15aea510e9e9287cf"
 metafile = true
 
 [[files]]
@@ -986,7 +986,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonedit.pw.toml"
-hash = "f74939511331fff28973eb33564c3c27781632c6303e807682f7baba24b99167"
+hash = "dbc5bda278cdf2b4a54b25fb1ad25b7b69d19cd975d10c809c61c16fdb8270ce"
 metafile = true
 
 [[files]]
@@ -1151,7 +1151,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "9565fd7374f27931d1ad622b9b0870fda4cdf19367eb97931f0a4463ec1c1f7d"
+hash = "22a95d96031978c5d7cb89ed88d60cea7bdce73722eebda2b1df260ec7e7629d"
 metafile = true
 
 [[files]]
@@ -1316,12 +1316,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "7f050314e344e611814534368f216e9bdbe08ce620172c4306cd600dd5442c47"
+hash = "84af0d16207ef6e871e8c77bd050ed99ae34a5b547a699b25b27dd3d882fbddd"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "de12c4221e5c46bba7c4067e60c054b4ba0c24bcff0c050bf191d4bba7736118"
+hash = "e94df3d5baf34a4cb8f188726a01f0060db7dcbbc1212ec49c74ad64e5ca6933"
 metafile = true
 
 [[files]]
