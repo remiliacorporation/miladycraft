@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 50,
-  "published_at": "2026-12-09T19:37:43.512698400+00:00",
-  "pack_version": "1.6.46-ball+dev.9879849",
-  "manifest_sha256": "cd1fddf5ee3d415ef15acb11a7122ede33bbece354ffe3c54aa3e28d496a4ed1",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/cd1fddf5ee3d415ef15acb11a7122ede33bbece354ffe3c54aa3e28d496a4ed1.json",
+  "seq": 51,
+  "published_at": "2026-12-09T20:01:58.814384500+00:00",
+  "pack_version": "1.6.47-ball+dev.20dc0d1",
+  "manifest_sha256": "6f070a39cdd3ad6df120f31ac1ef9825dcae637c5d0e14c4219064b4c5f009ea",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/6f070a39cdd3ad6df120f31ac1ef9825dcae637c5d0e14c4219064b4c5f009ea.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Netspi Extras to 0.3.0 (decoupled 3D resolution scaler with macOS Retina HiDPI support), Milady Dance to 0.1.0-alpha.21 (resource-pack-driven emote wheel + 9-slice dropdown), Milady Musings to 0.1.0-alpha.7 (textured 9-slice chat bar), and refreshed netspi.zip (1.6.46-ball)"
+  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.33 (calibrated 8.5u giant growth flask 1P/3P/tabletop scale, redesigned dissociative_float and depressant_drift icons, and reworked surface-hugging 6-item tabletop placements)"
 }

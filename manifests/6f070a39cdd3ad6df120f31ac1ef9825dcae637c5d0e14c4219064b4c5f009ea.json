@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.46-ball+dev.9879849",
+  "version": "1.6.47-ball+dev.20dc0d1",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2189,14 +2189,14 @@
     {
       "id": "milady-drinks",
       "name": "Milady Drinks",
-      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.32.jar",
+      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.33.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "52d3498d68e619cc6f6f37fd3f5fbb883868c49a7edaccb19470ad96589fe60ece3383adf326dcda071c07446069784033292b847dc47b0d0fabe9098178d8cb"
+        "value": "94506b6c9bfedc58c2064ed61e520cd765be521aba24c2322c67bd137d40d34495df542a51a2ef303b1c0e2eab1a7c655127f7848156105903751bad139d796d"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.32/milady_drinks-neoforge-1.21.1-0.1.0-alpha.32.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.33/milady_drinks-neoforge-1.21.1-0.1.0-alpha.33.jar"
       ],
       "distribution": "direct"
     },
