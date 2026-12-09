@@ -110,7 +110,7 @@ hash = "e5d4786d307a7b2de37d94893bc3106207cd8012da8222ce91edfd4de45523e6"
 
 [[files]]
 file = "config/netspi_extras.json"
-hash = "dd8ea092d6e61dcd6e4d733cfa36dbddf433e69d91803777407704cd5f4b3f7a"
+hash = "2d2b49c6b8b78613c72376769520c3d5ce48ee125bd489c450eaacf8fef5d38c"
 
 [[files]]
 file = "config/netspi_extras/resourcepacks/Slightly-Improved-Font-1.1.5.zip"
@@ -122,7 +122,7 @@ hash = "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6"
 
 [[files]]
 file = "config/netspi_extras/resourcepacks/netspi.zip"
-hash = "58d8f7a9507fa5a08b085d3f8a634f7f8f009b3b510693a9b3c112877c99fa33"
+hash = "95eb9efc53924908b8a2d91b4bb8a3856a483a6eb0ddbb5c608cf8a394dff5c3"
 
 [[files]]
 file = "config/recolouredtooltips.json"
@@ -1054,7 +1054,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "c7d4bad02f605dc68f5dccdc421594eb4d74622668b9ff978d5717a7f404ee86"
+hash = "ff0136b709a64cbedaa276653ae000bd9069675493f5ee14eceab7af0010a9e9"
 metafile = true
 
 [[files]]
@@ -1069,7 +1069,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-musings.pw.toml"
-hash = "4a744484060efc1265252c9262222c4ddebad7c54a1ac4c96ec81e2d4a8f82f1"
+hash = "89b42a394972dd13d5cbf8e2cd704241461c4b6ba10a0892672616a716376c10"
 metafile = true
 
 [[files]]
@@ -1164,7 +1164,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-extras.pw.toml"
-hash = "bf70eb22d213aa065efd54267dab1c937b071a7cb38e6f05b943116f5df40829"
+hash = "a0eeb84bd4fa7f3eb357e44f61e049012a55843365e8fdd5855ced9ceae4bcce"
 metafile = true
 
 [[files]]
