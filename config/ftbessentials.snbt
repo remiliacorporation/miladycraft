@@ -99,19 +99,19 @@
 		# Allows users to set a custom hat as their head item by using a command
 		hat: {
 			# Default: true
-			enabled: true
+			enabled: false
 		}
 		
 		# Allows users to kick themselves from the server, for example if they are stuck or desynced
 		kickme: {
 			# Default: true
-			enabled: true
+			enabled: false
 		}
 		
 		# Allows users to view leaderboard stats about everyone on the server.
 		leaderboard: {
 			# Default: true
-			enabled: true
+			enabled: false
 		}
 		
 		# Allows users to list nearby players, sorted by distance
@@ -123,13 +123,13 @@
 		# Allows users to change their display name, as well as admins to change nicknames for other users
 		nick: {
 			# Default: true
-			enabled: true
+			enabled: false
 		}
 		
 		# Allows users to announce their recording or streaming status to the server by using commands
 		rec: {
 			# Default: true
-			enabled: true
+			enabled: false
 		}
 		
 		# Allows users to access a Smithing Table GUI without needing a Smithing Table.
@@ -192,11 +192,11 @@
 		blacklists: {
 			# Dimensions players aren't permitted to run teleport commands in.
 			# Default: []
-			from: [ ]
+			from: ["miladycraft:manor"]
 			
 			# Dimensions players aren't permitted to teleport into.
 			# Default: []
-			to: [ ]
+			to: ["miladycraft:manor"]
 		}
 		
 		# Allows users to set 'homes', which they can then freely teleport to by using /home afterwards

@@ -1,0 +1,12 @@
+{
+  "version": 5,
+  "max_image_bytes": 500000,
+  "max_image_resolution": 1920,
+  "ms_per_picture": 1000,
+  "can_rotate_pictures": true,
+  "check_frame_position": true,
+  "permission_levels": {
+    "take_picture": 0,
+    "upload": 2
+  }
+}

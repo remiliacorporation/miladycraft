@@ -13,9 +13,9 @@ snowReduceFallDamage: true
 snowStepUpMultiplier: 1.0
 snowStepUpMaxIncrease: 1.0
 sustainGrassIfLayerMoreThanOne: true
-sneakSnowball: true
+sneakSnowball: false
 fancySnowOnUpperSlab: true
-rightClickToggleFancySnow: true
+rightClickToggleFancySnow: false
 mobSpawningMaxLayers: 8
 snow-cover:
   placeSnowOnBlock: true

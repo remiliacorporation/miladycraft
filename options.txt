@@ -30,7 +30,7 @@ reducedDebugInfo:false
 renderClouds:"true"
 renderDistance:12
 simulationDistance:10
-screenEffectScale:0.15
+screenEffectScale:0.0
 soundDevice:""
 autoJump:false
 operatorItemsTab:false

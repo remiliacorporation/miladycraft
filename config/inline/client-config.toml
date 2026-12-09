@@ -1,2 +1,2 @@
 modIconInTooltip = false
-disabledMatchers = [      ]
+disabledMatchers = ["inline:entity", "inline:item", "inline:modicon", "inline:playerface"]
