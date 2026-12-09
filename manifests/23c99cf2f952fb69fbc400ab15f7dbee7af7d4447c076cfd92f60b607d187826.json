@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.33-ball+dev.adc568d",
+  "version": "1.6.34-ball+dev.2d05584",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2493,6 +2493,20 @@
       "distribution": "open"
     },
     {
+      "id": "netspi-extras",
+      "name": "Netspi Extras",
+      "dest": "mods/netspi_extras-neoforge-1.21.1-0.1.0.jar",
+      "side": "client",
+      "upstream_hash": {
+        "algorithm": "sha512",
+        "value": "45ad64df2279b0c1f096a9c7ff58d94cebb986aa8acd9bbe0e9ad6b2a46ef20222f4dcff4b0dd3a08f0b267734573770e224ba37ea83a5a0b8c37c50d93eff13"
+      },
+      "sources": [
+        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.1.0/netspi_extras-neoforge-1.21.1-0.1.0.jar"
+      ],
+      "distribution": "direct"
+    },
+    {
       "id": "netspi-lights",
       "name": "Netspi Lights",
       "dest": "mods/netspi_lights-neoforge-1.21.1-0.1.0-alpha.7.jar",
@@ -2771,21 +2785,6 @@
       "sources": [
         "https://mediafilez.forgecdn.net/files/5786/351/plushies-neoforge-1.5.1.jar",
         "https://edge.forgecdn.net/files/5786/351/plushies-neoforge-1.5.1.jar"
-      ],
-      "distribution": "open"
-    },
-    {
-      "id": "polytone",
-      "name": "Polytone",
-      "dest": "mods/polytone-1.21-5.3.1-neoforge.jar",
-      "side": "client",
-      "upstream_hash": {
-        "algorithm": "sha1",
-        "value": "50b990a4d6aba3c0faa318ef08c85516c8058a5d"
-      },
-      "sources": [
-        "https://mediafilez.forgecdn.net/files/9325/272/polytone-1.21-5.3.1-neoforge.jar",
-        "https://edge.forgecdn.net/files/9325/272/polytone-1.21-5.3.1-neoforge.jar"
       ],
       "distribution": "open"
     },
@@ -3731,9 +3730,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "f412b586eb3aafa1e52c214192d7f3aa53b606477587f5246694d2b4612c1df3",
-    "size": 12255359,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/f412b586eb3aafa1e52c214192d7f3aa53b606477587f5246694d2b4612c1df3.zip"
+    "sha256": "ba574297995c2e8c9442de54300de12cab95a17a9bfbe7acc9ab225cdcaac226",
+    "size": 13030972,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/ba574297995c2e8c9442de54300de12cab95a17a9bfbe7acc9ab225cdcaac226.zip"
   },
   "override_files": [
     {
@@ -3927,8 +3926,8 @@
     },
     {
       "path": "config/openloader/packs/netspi.zip",
-      "sha256": "9ac162f42c4399db3279ac1217cccba1c02d9d90dc13b607e8e026abf2b89475",
-      "size": 37609,
+      "sha256": "af98a0c608ed538bd6a3db1673db0ec0f901c80f04b656b04f566b2fb2ec7cbe",
+      "size": 1082426,
       "side": "both",
       "policy": "track"
     },
@@ -3999,6 +3998,13 @@
       "path": "config/system_milady_crowd-startup.toml",
       "sha256": "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317",
       "size": 153,
+      "side": "both",
+      "policy": "track"
+    },
+    {
+      "path": "config/tipsmod.json",
+      "sha256": "f5471df1c57e3defd6aec42551d2695e849401d6c1b506c0c4e4ade3547032d8",
+      "size": 911,
       "side": "both",
       "policy": "track"
     },

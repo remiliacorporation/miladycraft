@@ -110,7 +110,7 @@ hash = "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6"
 
 [[files]]
 file = "config/openloader/packs/netspi.zip"
-hash = "9ac162f42c4399db3279ac1217cccba1c02d9d90dc13b607e8e026abf2b89475"
+hash = "af98a0c608ed538bd6a3db1673db0ec0f901c80f04b656b04f566b2fb2ec7cbe"
 
 [[files]]
 file = "config/recolouredtooltips.json"
@@ -151,6 +151,10 @@ hash = "993c1e7888c4a543cce4843a9b76006eadd7c5fb66bab165e5387ae977d38b15"
 [[files]]
 file = "config/system_milady_crowd-startup.toml"
 hash = "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317"
+
+[[files]]
+file = "config/tipsmod.json"
+hash = "f5471df1c57e3defd6aec42551d2695e849401d6c1b506c0c4e4ade3547032d8"
 
 [[files]]
 file = "config/transmog.json"
@@ -1147,6 +1151,11 @@ hash = "44712bc049291758d2d7b7bd1de5ef72b528ddc5c0dab50745d9c2a32951e4db"
 metafile = true
 
 [[files]]
+file = "mods/netspi-extras.pw.toml"
+hash = "4d6c1cdb820b5e4ee3b3c5bbca064f04edfe3b716bdc13d1d728eb39d4641c57"
+metafile = true
+
+[[files]]
 file = "mods/netspi-lights.pw.toml"
 hash = "0ec8880e252ff1f3aa0ea3b51a769b599360c5fe91fa0403686b9e6742f0951b"
 metafile = true
@@ -1239,11 +1248,6 @@ metafile = true
 [[files]]
 file = "mods/plushie-mod.pw.toml"
 hash = "3c51672c9db76906594697cf35d3bda369b39ce9968758b3be5146eec8f0bdef"
-metafile = true
-
-[[files]]
-file = "mods/polytone.pw.toml"
-hash = "1acf5ec0d6f0c99b5abf52cec8cb4d7cfa1a53bc07fca1147b9b54a0746376f7"
 metafile = true
 
 [[files]]
