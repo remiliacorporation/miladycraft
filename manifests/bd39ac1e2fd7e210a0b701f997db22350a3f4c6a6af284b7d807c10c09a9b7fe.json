@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.53-ball+dev.ca1c1f6",
+  "version": "1.6.54-ball+dev.ea39cde",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -1831,7 +1831,7 @@
     },
     {
       "id": "jade",
-      "name": "Jade 🔍",
+      "name": "Jade \ud83d\udd0d",
       "dest": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "side": "both",
       "upstream_hash": {
@@ -1951,7 +1951,7 @@
     },
     {
       "id": "kiwi",
-      "name": "Kiwi 🥝 (Neo/Forge)",
+      "name": "Kiwi \ud83e\udd5d (Neo/Forge)",
       "dest": "mods/Kiwi-1.21.1-NeoForge-15.8.7.jar",
       "side": "both",
       "upstream_hash": {
@@ -2434,7 +2434,7 @@
     },
     {
       "id": "neo-blahaj",
-      "name": "Neo-Blåhaj",
+      "name": "Neo-Bl\u00e5haj",
       "dest": "mods/blahaj-neoforge-1.21.1-2.0.2.jar",
       "side": "both",
       "upstream_hash": {
@@ -2836,14 +2836,14 @@
     {
       "id": "reminet-connect",
       "name": "RemiNET Connect",
-      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.15.jar",
+      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.16.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "63e2fb8df13615b4e04e0e057642e1218aea2b49a08465472a614de1261be85c51dc2311d0159166434fd7236e83536351d659707f69a9121963d42165bf4125"
+        "value": "7daa69f2d5dca63c1ebf8bfda81d92514f1b3b04197ed3c3a7f267de37ccc1eaff9265f858198395aaffb9a6e77d4793b3611e41e27f3ebe5a249ad3d873b419"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.15/reminet_connect-neoforge-1.21.1-0.1.0-alpha.15.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.16/reminet_connect-neoforge-1.21.1-0.1.0-alpha.16.jar"
       ],
       "distribution": "direct"
     },
@@ -2968,7 +2968,7 @@
     },
     {
       "id": "seasonal-decorations",
-      "name": "[🎄] Seasonal Decorations",
+      "name": "[\ud83c\udf84] Seasonal Decorations",
       "dest": "mods/seasonal_decorations-1.0612-neoforge-1.21.1.jar",
       "side": "both",
       "upstream_hash": {
@@ -3118,7 +3118,7 @@
     },
     {
       "id": "snow-real-magic",
-      "name": "Snow! Real Magic! ⛄ (Neo/Forge)",
+      "name": "Snow! Real Magic! \u26c4 (Neo/Forge)",
       "dest": "mods/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar",
       "side": "both",
       "upstream_hash": {
@@ -3329,28 +3329,28 @@
     {
       "id": "system-milady",
       "name": "System Milady",
-      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.33.jar",
+      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.34.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "c1e9406997c4fea491706540aa013978485d9367f5f48df369e5af81e16403ad99bab001d669ac10710d1381d5b344edccbc72f5d377bb4e0c7eb4e004a2ff89"
+        "value": "ae8ea91010bcd9eef1029c7362960a4e2c44c2ef7608f60eefa4ae506566838464dcd1b978f44e7cc057887f843a9acfc3d7c419fbc0e5c1d0176434692ff6e0"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.33/system_milady-neoforge-1.21.1-0.1.0-alpha.33.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.34/system_milady-neoforge-1.21.1-0.1.0-alpha.34.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "system-milady-crowd",
       "name": "System Milady Crowd",
-      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.33.jar",
+      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.34.jar",
       "side": "server",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "1a7cb954eea28d319a238543abaf509186c457588c55a90a138ead212d43c6056a782de9e0d6b28271353810584789a71ba8d1d6f63bbcff37297e85bd5c9835"
+        "value": "33bde02dd826031cd4985f47ee3e4a1afaecc22caca252ba6cb893ba60378ad578554371d7cdeca7fdcec2593a2716db6fb01fcf9052cf4baad540caa3907d3a"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.33/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.33.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.34/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.34.jar"
       ],
       "distribution": "direct"
     },
