@@ -1048,12 +1048,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-move.pw.toml"
-hash = "1ff69fec4148d168dfb1d428bac8bd8dc28ff972baff4993aa3a10c009b25aa7"
+hash = "263d1f838fbdde0d55f6ceca8dbe50c3a64efc36ad75bd3b6352a6c6b81f4bd4"
 metafile = true
 
 [[files]]
 file = "mods/milady-musings.pw.toml"
-hash = "f4bb1faeed916b5e49d531928c65b32fe3ac706419bdd96e56a40a39fa76ac7a"
+hash = "317e4903509dad19fccba98111c6d4df00ca9523df42553ec3fd2d811e3bf1e7"
 metafile = true
 
 [[files]]

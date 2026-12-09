@@ -1,8 +1,8 @@
 name = "Milady Move"
-filename = "milady_move-neoforge-1.21.1-0.1.0-alpha.2.jar"
+filename = "milady_move-neoforge-1.21.1-0.1.0-alpha.3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.2/milady_move-neoforge-1.21.1-0.1.0-alpha.2.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.3/milady_move-neoforge-1.21.1-0.1.0-alpha.3.jar"
 hash-format = "sha512"
-hash = "5f2073d595fcc3a85aecbe2ec5bccd47742d397d95f005bb8baa70e86443c695bb29154af0f3aa9bb67cd590cf3a0202459b3e9cf171d3b38bb54bc1450cdbbf"
+hash = "326f6f93fd5af1c6e4801f6478348ab49c2e56a136f629f20aafd874296692f2137f8e98de500982e1c29e7965a2f59f017a7f6adc6ebbcd48c7b93c2435a281"
