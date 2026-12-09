@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 40,
-  "published_at": "2026-12-09T17:32:26.819977200+00:00",
-  "pack_version": "1.6.36-ball+dev.3610540",
-  "manifest_sha256": "72b6f636796c6577b43d4b2d09f624f007ea0ec906f499bcc44b4f3e8f51c32b",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/72b6f636796c6577b43d4b2d09f624f007ea0ec906f499bcc44b4f3e8f51c32b.json",
+  "seq": 41,
+  "published_at": "2026-12-09T17:40:49.2998886+00:00",
+  "pack_version": "1.6.37-ball+dev.84dbbbf",
+  "manifest_sha256": "5890dec08837d28f5a73e35924846d5260741df0b76d714ed7837c71cf321752",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/5890dec08837d28f5a73e35924846d5260741df0b76d714ed7837c71cf321752.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports (0.1.0-alpha.7: 500-player scaling, Skate 3 1x-3x line scoring, 999M leaderboard) and Netspi Patches (0.2.1: entity shader fix & r5.8/low-preset fallbacks) (1.6.36-ball)"
+  "changelog_summary": "Update Milady Musings (0.1.0-alpha.5: invoker-facing floating chat bars, Vanilla GUIs, signs, books, and third-person maps) (1.6.37-ball)"
 }

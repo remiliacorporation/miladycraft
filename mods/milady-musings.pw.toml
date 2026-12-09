@@ -1,8 +1,8 @@
 name = "Milady Musings"
-filename = "milady_musings-neoforge-1.21.1-0.1.0-alpha.4.jar"
+filename = "milady_musings-neoforge-1.21.1-0.1.0-alpha.5.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.4/milady_musings-neoforge-1.21.1-0.1.0-alpha.4.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.5/milady_musings-neoforge-1.21.1-0.1.0-alpha.5.jar"
 hash-format = "sha512"
-hash = "1e77ccee3cab23696a0eff06e42828236143677d760a4189afcef20daf61d86018827c810ba7d31591144d6574183cab1eeedfbfeedbfeb9a09e7493101829f3"
+hash = "8aec06f9f8d224a67db34e9e6c8d3f2b970776c0e8fd9bbf78f69a3c9a0ff6aaf1aea0d3500e3cdc3c552619a75847a7ffca5840cc5897b24aa6a379ad14a28f"
