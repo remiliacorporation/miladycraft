@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 52,
-  "published_at": "2026-12-09T20:15:34.202507600+00:00",
-  "pack_version": "1.6.48-ball+dev.9297abd",
-  "manifest_sha256": "795898f4ec989e17111262a7ce27a5db83b351a3c798092fd7b24f8a1eed114c",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/795898f4ec989e17111262a7ce27a5db83b351a3c798092fd7b24f8a1eed114c.json",
+  "seq": 53,
+  "published_at": "2026-12-09T20:28:43.132646800+00:00",
+  "pack_version": "1.6.49-ball+dev.312c0f5",
+  "manifest_sha256": "16a130462b972a5f34fc8c15375d157978a75d52f70b857bf1c75083e6e50a10",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/16a130462b972a5f34fc8c15375d157978a75d52f70b857bf1c75083e6e50a10.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Netspi Extras to 0.3.1: native Resolution tab in Embeddium Video Settings, reworked clean config screen (Mods -> Config), zero-config macOS Retina fullscreen support, and zero-allocation per-frame scaler caching (1.6.48-ball)"
+  "changelog_summary": "Update Miladycraft custom splash texts in netspi.zip (1.6.49-ball)"
 }

@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.48-ball+dev.9297abd",
+  "version": "1.6.49-ball+dev.312c0f5",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -3655,9 +3655,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "e909f1d92ddc3ff8b0f7294573409a8cbbae92a93e42577fee4211c2ddc07008",
-    "size": 13961886,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/e909f1d92ddc3ff8b0f7294573409a8cbbae92a93e42577fee4211c2ddc07008.zip"
+    "sha256": "d3f76c181fc4de7724efc384fdf6bdf05774b8f7ffeb14caf563a3d3ca492845",
+    "size": 13960888,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/d3f76c181fc4de7724efc384fdf6bdf05774b8f7ffeb14caf563a3d3ca492845.zip"
   },
   "override_files": [
     {
@@ -3879,8 +3879,8 @@
     },
     {
       "path": "config/netspi_extras/resourcepacks/netspi.zip",
-      "sha256": "95eb9efc53924908b8a2d91b4bb8a3856a483a6eb0ddbb5c608cf8a394dff5c3",
-      "size": 2024976,
+      "sha256": "d33202159581fc68671a21cefc2fedab30c4a59650a94a8b28ed793e3f5d87e4",
+      "size": 2024014,
       "side": "both",
       "policy": "track"
     },
