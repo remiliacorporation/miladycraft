@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.59-ball+dev.48251d9",
+  "version": "1.6.60-ball+dev.997112e",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2131,14 +2131,14 @@
     {
       "id": "milady-atelier",
       "name": "Milady Atelier",
-      "dest": "mods/milady_atelier-neoforge-1.21.1-0.1.0-alpha.7.jar",
+      "dest": "mods/milady_atelier-neoforge-1.21.1-0.1.0-alpha.8.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "f2a53ae51c749b744b1c4ec1eb08fa76093af30b67c5921f43062f5d8836bc7bc8daa8cff8b1cd54668ab2f9c72c21c9ca371354d1c740497c5d821922c95ad8"
+        "value": "5d01f2e2e69b09d8cce3b760779dd04e26525b1b24ddbead42ff7a961418673d8adeb60c4c1914c7641b94e1cce0c7e060f57b9908d67a785b2e1d4a37ab930f"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.7/milady_atelier-neoforge-1.21.1-0.1.0-alpha.7.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.8/milady_atelier-neoforge-1.21.1-0.1.0-alpha.8.jar"
       ],
       "distribution": "direct"
     },
@@ -2159,56 +2159,56 @@
     {
       "id": "milady-drinks",
       "name": "Milady Drinks",
-      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.37.jar",
+      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.39.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "48bb40eef0a7b2f05055d524ae87ae2a869c2a619297c937ff6ea09db76c11afe7cd5d323df979e5587c87d2a35ea82b49083cd160f10615af76619119aeca91"
+        "value": "417fe95ca7e17e64153aa759020f7220efe94a7484cfdd2417b9a1bc2c5fb0becb7bfbc830639872c79a0bef7719a54ffdd5f4b5aacbd0fd2bb17a498ef43c51"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.37/milady_drinks-neoforge-1.21.1-0.1.0-alpha.37.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.39/milady_drinks-neoforge-1.21.1-0.1.0-alpha.39.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-move",
       "name": "Milady Move",
-      "dest": "mods/milady_move-neoforge-1.21.1-0.1.0-alpha.6.jar",
+      "dest": "mods/milady_move-neoforge-1.21.1-0.1.0-alpha.7.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "05a5c619b924adf96d48dbadd135bf2e43ff11013145809be4b5a72e475f1fc5f467959ece3d1ba71fac014fd3685cf4e278a8bb37850c0a41a8becd0366e43e"
+        "value": "aa9aac8b7202b8278ff961ce8cf463e33edd00b705d4191100b59834fb2647ce0519c05140e0ed5e914fbcb2cc7fe2adf0c06d70f589812d5a4da706632a2341"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.6/milady_move-neoforge-1.21.1-0.1.0-alpha.6.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.7/milady_move-neoforge-1.21.1-0.1.0-alpha.7.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-musings",
       "name": "Milady Musings",
-      "dest": "mods/milady_musings-neoforge-1.21.1-0.1.0-alpha.7.jar",
+      "dest": "mods/milady_musings-neoforge-1.21.1-0.1.0-alpha.8.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "0c8a9835822185e24182bbc6f253aaff09e944d3e235d694c7cf793bd782234761a2e63c268cf0b448162a487595629063e481e049c134c094fd0dc7e3577115"
+        "value": "6237dede4005f527e0b9df173db45baada668bead446307e2404ae549ad4007ee27f9be202adb5f76907c32d718e5f4ea1b5de51eff7908ce79d2b890fd5c408"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.7/milady_musings-neoforge-1.21.1-0.1.0-alpha.7.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.8/milady_musings-neoforge-1.21.1-0.1.0-alpha.8.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-npcs",
       "name": "Milady NPCs",
-      "dest": "mods/milady_npcs-neoforge-1.21.1-0.1.0-alpha.7.jar",
+      "dest": "mods/milady_npcs-neoforge-1.21.1-0.1.0-alpha.8.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "a3493d2cc130fff18c572b4d8d3bafd6c2d51203810709dfa26673849d4efdd167f09471992a28121dd99348f633c5e76bd03041b90333a9dec3abcb04e16c98"
+        "value": "083326065349aed12bb2e8e7787a124933438ee5c147d064f1b62e72e37cd5be7c982951f64e484da663215585f53a8996dce233b3f83c3ceff886d0628f1072"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-npcs-0.1.0-alpha.7/milady_npcs-neoforge-1.21.1-0.1.0-alpha.7.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-npcs-0.1.0-alpha.8/milady_npcs-neoforge-1.21.1-0.1.0-alpha.8.jar"
       ],
       "distribution": "direct"
     },
@@ -2229,14 +2229,14 @@
     {
       "id": "milady-replay",
       "name": "Milady Replay",
-      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.7.jar",
+      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.8.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "98f2f33030810e4c5dc2c9340e80d0facd75f74c05ca1dc639475a0fce6b903bb02a53920394c5162f2d9bc540be27f8146dff8db106cae082db9c001822e05c"
+        "value": "075e7ff9aea9cf82d34b967d7975f3aa8aaeac90fe2febc5c4ebcb3a24174622fbbd7422e9e6b8497d27add7306688c82f20da9aa6886acd1dc671a45113dc4d"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.7/milady_replay-neoforge-1.21.1-0.1.0-alpha.7.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.8/milady_replay-neoforge-1.21.1-0.1.0-alpha.8.jar"
       ],
       "distribution": "direct"
     },
@@ -2257,14 +2257,14 @@
     {
       "id": "miladyvoice",
       "name": "MiladyVoice",
-      "dest": "mods/miladyvoice-neoforge-1.21.1-0.1.0-alpha.18.jar",
+      "dest": "mods/miladyvoice-neoforge-1.21.1-0.1.0-alpha.19.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "e02701f501ecedb88fb44d268d1b8b2323a21333dc65bb9cabf46c320d1eed723ba8c75d77b691fb197d170ee1daa170ff9152cedf1d1de1d843e20aa46ca7ca"
+        "value": "4e533eadf04016d99abd24a703be7e64d30af4b5848beaa6f2fe59018df9a20d00c1b81ef13eed40236f7aacac808cc05de576f3f5cc333a57e60fa33437067c"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/miladyvoice-0.1.0-alpha.18/miladyvoice-neoforge-1.21.1-0.1.0-alpha.18.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/miladyvoice-0.1.0-alpha.19/miladyvoice-neoforge-1.21.1-0.1.0-alpha.19.jar"
       ],
       "distribution": "direct"
     },
@@ -2346,14 +2346,14 @@
     {
       "id": "moonedit",
       "name": "moonedit",
-      "dest": "mods/moonedit-neoforge-1.21.1-0.1.0-alpha.10.jar",
+      "dest": "mods/moonedit-neoforge-1.21.1-0.1.0-alpha.11.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "6697630b6835911d34d1cdfcf66cb0b40cb6455dfa1582c7796376ca6b1fce2f25d979286b5a1c0f909af005a182b0f2f5d61f598bc412cba5e84c963a9b55bc"
+        "value": "e5b9fd8a9dd95d7de86cf36dca1302d80070fa2410d0ea52fc22c62c71a02fe10c63ee05f8862c453431aa295b2b321cbcc4dab6df8824bddbd0e228460830d1"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/moonedit-0.1.0-alpha.10/moonedit-neoforge-1.21.1-0.1.0-alpha.10.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/moonedit-0.1.0-alpha.11/moonedit-neoforge-1.21.1-0.1.0-alpha.11.jar"
       ],
       "distribution": "direct"
     },
@@ -2836,14 +2836,14 @@
     {
       "id": "reminet-connect",
       "name": "RemiNET Connect",
-      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.17.jar",
+      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.18.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "4ec5fdb24fdb07b93921f1807caf42ce6a5bba48301304e94dc1115253d299ba8c63169c06e05d9ec36a6fb402cfa233c41610cffa029085d9f51103aed00a02"
+        "value": "d33914e63f62290a5760694afc1cce50ac8a06484de59d5508f1d75312588379b80ef51f2976f510c4c96578bfbddf524ec167e08e3eaa02e79d72a8050cb491"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.17/reminet_connect-neoforge-1.21.1-0.1.0-alpha.17.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.18/reminet_connect-neoforge-1.21.1-0.1.0-alpha.18.jar"
       ],
       "distribution": "direct"
     },
@@ -3329,28 +3329,28 @@
     {
       "id": "system-milady",
       "name": "System Milady",
-      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.34.jar",
+      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.35.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "ae8ea91010bcd9eef1029c7362960a4e2c44c2ef7608f60eefa4ae506566838464dcd1b978f44e7cc057887f843a9acfc3d7c419fbc0e5c1d0176434692ff6e0"
+        "value": "b83ae0f9da8bdc4338804a5a46b72764b1438efb463b4e5ae96f28235b9a88cb250711a220a484b625aad369f322c84e6378d245664e33d4afbcc82e8055d3d8"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.34/system_milady-neoforge-1.21.1-0.1.0-alpha.34.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.35/system_milady-neoforge-1.21.1-0.1.0-alpha.35.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "system-milady-crowd",
       "name": "System Milady Crowd",
-      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.34.jar",
+      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.35.jar",
       "side": "server",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "33bde02dd826031cd4985f47ee3e4a1afaecc22caca252ba6cb893ba60378ad578554371d7cdeca7fdcec2593a2716db6fb01fcf9052cf4baad540caa3907d3a"
+        "value": "c3a8e9ef6d4c034fc053d73e44526d98c34279b8c7b8bc5cb063a5ba0d6434eadb2b2b5cc7bbe3c8aaccf5a64944830dd59b4159a624c69720ccabcf4e9ecc51"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.34/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.34.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.35/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.35.jar"
       ],
       "distribution": "direct"
     },

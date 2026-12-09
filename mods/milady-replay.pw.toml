@@ -1,8 +1,8 @@
 name = "Milady Replay"
-filename = "milady_replay-neoforge-1.21.1-0.1.0-alpha.7.jar"
+filename = "milady_replay-neoforge-1.21.1-0.1.0-alpha.8.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.7/milady_replay-neoforge-1.21.1-0.1.0-alpha.7.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.8/milady_replay-neoforge-1.21.1-0.1.0-alpha.8.jar"
 hash-format = "sha512"
-hash = "98f2f33030810e4c5dc2c9340e80d0facd75f74c05ca1dc639475a0fce6b903bb02a53920394c5162f2d9bc540be27f8146dff8db106cae082db9c001822e05c"
+hash = "075e7ff9aea9cf82d34b967d7975f3aa8aaeac90fe2febc5c4ebcb3a24174622fbbd7422e9e6b8497d27add7306688c82f20da9aa6886acd1dc671a45113dc4d"
