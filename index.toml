@@ -110,7 +110,7 @@ hash = "e5d4786d307a7b2de37d94893bc3106207cd8012da8222ce91edfd4de45523e6"
 
 [[files]]
 file = "config/netspi_extras.json"
-hash = "2d2b49c6b8b78613c72376769520c3d5ce48ee125bd489c450eaacf8fef5d38c"
+hash = "3a9c7a557a01bb21b59549f5c50f6aea2afe16d2778b4fb5aae98c74a55eb333"
 
 [[files]]
 file = "config/netspi_extras/datapacks/miladycraft-overrides.zip"
@@ -121,12 +121,8 @@ file = "config/netspi_extras/resourcepacks/Slightly-Improved-Font-1.1.5.zip"
 hash = "b991537dd86f7dee818d8d059b8beb21d17d606ae797865e0c71b8cc9918c1de"
 
 [[files]]
-file = "config/netspi_extras/resourcepacks/miladycraft-title.zip"
-hash = "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6"
-
-[[files]]
 file = "config/netspi_extras/resourcepacks/netspi.zip"
-hash = "d33202159581fc68671a21cefc2fedab30c4a59650a94a8b28ed793e3f5d87e4"
+hash = "6f30e745a716b8f04c2f38051538b3e750f39ae41ae02246835d8e123f83fa46"
 
 [[files]]
 file = "config/recolouredtooltips.json"
