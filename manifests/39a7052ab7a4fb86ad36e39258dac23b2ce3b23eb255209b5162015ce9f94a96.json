@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.47-ball+dev.20dc0d1",
+  "version": "1.6.47-ball+dev.9d8f755",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -1266,14 +1266,14 @@
     {
       "id": "fairy-lights-neo",
       "name": "Fairy Lights Neo",
-      "dest": "mods/fairylights_neo-neoforge-1.21.1-0.1.0-alpha.4.jar",
+      "dest": "mods/fairylights_neo-neoforge-1.21.1-0.1.0-alpha.5.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "3fb13ffd041ec8c4eb84af432c2758189ed2a5a5c089e033b834e2ab9db62cdd6f0417a72653c1816d000127031d5cf23708dc1f803c588092140b2d93cb8d2a"
+        "value": "f4efe17b066602cb8c596183b52672e77f60adee8011a151613928b8e8a2703b50bb14532a57bf4f278f8b720662599726eb2add05651961344a0c927e972de1"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/fairy-lights-neo-0.1.0-alpha.4/fairylights_neo-neoforge-1.21.1-0.1.0-alpha.4.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/fairy-lights-neo-0.1.0-alpha.5/fairylights_neo-neoforge-1.21.1-0.1.0-alpha.5.jar"
       ],
       "distribution": "direct"
     },
@@ -1995,36 +1995,6 @@
       "distribution": "open"
     },
     {
-      "id": "kubejs",
-      "name": "KubeJS",
-      "dest": "mods/kubejs-neoforge-2101.7.2-build.368.jar",
-      "side": "both",
-      "upstream_hash": {
-        "algorithm": "sha1",
-        "value": "cd8e1e392d642e4d0f1fbc099d93da105c263d0d"
-      },
-      "sources": [
-        "https://mediafilez.forgecdn.net/files/8083/208/kubejs-neoforge-2101.7.2-build.368.jar",
-        "https://edge.forgecdn.net/files/8083/208/kubejs-neoforge-2101.7.2-build.368.jar"
-      ],
-      "distribution": "open"
-    },
-    {
-      "id": "kubejs-tweaks",
-      "name": "KubeJS Tweaks",
-      "dest": "mods/kubejstweaks-1.0.6.jar",
-      "side": "both",
-      "upstream_hash": {
-        "algorithm": "sha1",
-        "value": "6548ec47aa6b0498c3018cde40d9d0a203b67446"
-      },
-      "sources": [
-        "https://mediafilez.forgecdn.net/files/7516/288/kubejstweaks-1.0.6.jar",
-        "https://edge.forgecdn.net/files/7516/288/kubejstweaks-1.0.6.jar"
-      ],
-      "distribution": "open"
-    },
-    {
       "id": "labels",
       "name": "Storage Labels",
       "dest": "mods/labels-neoforge-1.21-2.1.1.jar",
@@ -2231,14 +2201,14 @@
     {
       "id": "milady-npcs",
       "name": "Milady NPCs",
-      "dest": "mods/milady_npcs-neoforge-1.21.1-0.1.0-alpha.6.jar",
+      "dest": "mods/milady_npcs-neoforge-1.21.1-0.1.0-alpha.7.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "a7d346562dd1dc9a5fe5889ce3ebcb41b68c25017fadfaa29621162615136a563041e81030f55d45c7ead0b840ec760d0de4f968688d70ea571241c76bd8daf5"
+        "value": "a3493d2cc130fff18c572b4d8d3bafd6c2d51203810709dfa26673849d4efdd167f09471992a28121dd99348f633c5e76bd03041b90333a9dec3abcb04e16c98"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-npcs-0.1.0-alpha.6/milady_npcs-neoforge-1.21.1-0.1.0-alpha.6.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-npcs-0.1.0-alpha.7/milady_npcs-neoforge-1.21.1-0.1.0-alpha.7.jar"
       ],
       "distribution": "direct"
     },
@@ -2259,28 +2229,28 @@
     {
       "id": "milady-replay",
       "name": "Milady Replay",
-      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.5.jar",
+      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.7.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "24daef5939ee8ddb819244bd68736fc5fbb84fedb9d640952fe9abb4df016fc5f06cb471c46a963b4e38c8708aa038d28d0405345b0aded91bd599ce38ea1439"
+        "value": "98f2f33030810e4c5dc2c9340e80d0facd75f74c05ca1dc639475a0fce6b903bb02a53920394c5162f2d9bc540be27f8146dff8db106cae082db9c001822e05c"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.5/milady_replay-neoforge-1.21.1-0.1.0-alpha.5.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.7/milady_replay-neoforge-1.21.1-0.1.0-alpha.7.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-xtremesports",
       "name": "Milady Xtremesports",
-      "dest": "mods/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "dest": "mods/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.9.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "7441e752abda106a7db06a2c45ac52b9c2a733b96972d6f52af2660e290a66dea2c6faec43c375ad69493ade010926c0b7a60b4038afa55c6aca21e0b7348a82"
+        "value": "7ba265f6a4492f6af4f405ce8e3968bee2165fbd0c8e84f1ae6ef4a19fa31ff001a2556ec4f052f9d05114ff5926674b198e305ea8728d5347466d5784e5d97c"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-xtremesports-0.1.0-alpha.8/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.8.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-xtremesports-0.1.0-alpha.9/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.9.jar"
       ],
       "distribution": "direct"
     },
@@ -2509,14 +2479,14 @@
     {
       "id": "netspi-lights",
       "name": "Netspi Lights",
-      "dest": "mods/netspi_lights-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "dest": "mods/netspi_lights-neoforge-1.21.1-0.1.0-alpha.9.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "806837927f4420a629c57e1f42993a69eb6e44cd1f2b787563524b0463993ef09f853c3170655a0e63ca6aba75abb3e040a4b596eda1a297fdac386637930c38"
+        "value": "f0814b7cdc85e331a0aa329cf2a7621dcb168d14326121bb812d979566af26d2f3acdbcb6e7f55901712f06b9e142b810f59a561ea46def8ac6fea42283d8962"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-lights-0.1.0-alpha.8/netspi_lights-neoforge-1.21.1-0.1.0-alpha.8.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-lights-0.1.0-alpha.9/netspi_lights-neoforge-1.21.1-0.1.0-alpha.9.jar"
       ],
       "distribution": "direct"
     },
@@ -2866,14 +2836,14 @@
     {
       "id": "reminet-connect",
       "name": "RemiNET Connect",
-      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.14.jar",
+      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.15.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "85eeb46e4c4c004c4bd1e615b8842e7c85ec3ad7c9b4f8072a4d785d4ef238966df0795daf163a2233053e61895248d3b986e7ef76171db2775c5dc2b952fc1c"
+        "value": "63e2fb8df13615b4e04e0e057642e1218aea2b49a08465472a614de1261be85c51dc2311d0159166434fd7236e83536351d659707f69a9121963d42165bf4125"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.14/reminet_connect-neoforge-1.21.1-0.1.0-alpha.14.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.15/reminet_connect-neoforge-1.21.1-0.1.0-alpha.15.jar"
       ],
       "distribution": "direct"
     },
@@ -2904,21 +2874,6 @@
       "sources": [
         "https://mediafilez.forgecdn.net/files/5973/188/resourcefullib-neoforge-1.21-3.0.12.jar",
         "https://edge.forgecdn.net/files/5973/188/resourcefullib-neoforge-1.21-3.0.12.jar"
-      ],
-      "distribution": "open"
-    },
-    {
-      "id": "rhino",
-      "name": "Rhino",
-      "dest": "mods/rhino-2101.2.8-build.91.jar",
-      "side": "both",
-      "upstream_hash": {
-        "algorithm": "sha1",
-        "value": "56eab1d464ed0811c64040c64bd047df5cbc3aad"
-      },
-      "sources": [
-        "https://mediafilez.forgecdn.net/files/8463/898/rhino-2101.2.8-build.91.jar",
-        "https://edge.forgecdn.net/files/8463/898/rhino-2101.2.8-build.91.jar"
       ],
       "distribution": "open"
     },
@@ -3374,28 +3329,28 @@
     {
       "id": "system-milady",
       "name": "System Milady",
-      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.32.jar",
+      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.33.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "668fd1501e4dd22b981d3f6221aad4158d7a60dc4b1fe89f20331167fce581349e086fd791b33f4fdce12daa99e113868305cddabf91dd17cd1916f8c6631fba"
+        "value": "c1e9406997c4fea491706540aa013978485d9367f5f48df369e5af81e16403ad99bab001d669ac10710d1381d5b344edccbc72f5d377bb4e0c7eb4e004a2ff89"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.32/system_milady-neoforge-1.21.1-0.1.0-alpha.32.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.33/system_milady-neoforge-1.21.1-0.1.0-alpha.33.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "system-milady-crowd",
       "name": "System Milady Crowd",
-      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.32.jar",
+      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.33.jar",
       "side": "server",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "838b803204a4ff5df56e616b267d68a7da1f021c67be0125c9cc951d5f7bd368829999fbafb3430de8c3dceed97e01b9dcc01879bb5674907c817471461a64f4"
+        "value": "1a7cb954eea28d319a238543abaf509186c457588c55a90a138ead212d43c6056a782de9e0d6b28271353810584789a71ba8d1d6f63bbcff37297e85bd5c9835"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.32/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.32.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.33/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.33.jar"
       ],
       "distribution": "direct"
     },
@@ -3486,21 +3441,6 @@
       "sources": [
         "https://mediafilez.forgecdn.net/files/7455/223/tntutils-neoforge-1.21.1-2.0.4.jar",
         "https://edge.forgecdn.net/files/7455/223/tntutils-neoforge-1.21.1-2.0.4.jar"
-      ],
-      "distribution": "open"
-    },
-    {
-      "id": "too-fast",
-      "name": "Too Fast",
-      "dest": "mods/toofast-1.21.0-0.4.3.6.jar",
-      "side": "both",
-      "upstream_hash": {
-        "algorithm": "sha1",
-        "value": "4a1f4307fc8dea95667fe88c8d39f87e2b370643"
-      },
-      "sources": [
-        "https://mediafilez.forgecdn.net/files/6819/714/toofast-1.21.0-0.4.3.6.jar",
-        "https://edge.forgecdn.net/files/6819/714/toofast-1.21.0-0.4.3.6.jar"
       ],
       "distribution": "open"
     },
@@ -3715,9 +3655,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "81424f5bbb23d667a074bccc7430b56780a7bb1bc5f71b443b1a1070f6390a68",
-    "size": 13973666,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/81424f5bbb23d667a074bccc7430b56780a7bb1bc5f71b443b1a1070f6390a68.zip"
+    "sha256": "e909f1d92ddc3ff8b0f7294573409a8cbbae92a93e42577fee4211c2ddc07008",
+    "size": 13961886,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/e909f1d92ddc3ff8b0f7294573409a8cbbae92a93e42577fee4211c2ddc07008.zip"
   },
   "override_files": [
     {
@@ -3917,6 +3857,13 @@
       "policy": "track"
     },
     {
+      "path": "config/netspi_extras/datapacks/miladycraft-overrides.zip",
+      "sha256": "ea42428f2917307b156d11d003460152c36a96ef2beef4b6936e715f714750a2",
+      "size": 14441,
+      "side": "both",
+      "policy": "track"
+    },
+    {
       "path": "config/netspi_extras/resourcepacks/Slightly-Improved-Font-1.1.5.zip",
       "sha256": "b991537dd86f7dee818d8d059b8beb21d17d606ae797865e0c71b8cc9918c1de",
       "size": 74599,
@@ -4001,6 +3948,20 @@
       "policy": "track"
     },
     {
+      "path": "config/system_milady/scripts/01-startup.symi",
+      "sha256": "9a426fbbf841d7ea49875e9df096ccda2cc0d3303a202be3f90e008d3685dea0",
+      "size": 160,
+      "side": "both",
+      "policy": "track"
+    },
+    {
+      "path": "config/system_milady/scripts/02-protected-event-zones.symi",
+      "sha256": "64c0bd7df1833f54034d8221c01ebab0ce06299520d2ff74a7bd38f8ef6d9718",
+      "size": 310,
+      "side": "both",
+      "policy": "track"
+    },
+    {
       "path": "config/system_milady_crowd-startup.toml",
       "sha256": "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317",
       "size": 153,
@@ -4062,244 +4023,6 @@
       "size": 10825,
       "side": "both",
       "policy": "seed"
-    },
-    {
-      "path": "kubejs/config/web_server.json",
-      "sha256": "62e7dc15d755bfdb73271fa00bb3223ad04b2cde2fb93f696050e2fe58ad19a8",
-      "size": 64,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/acacia_trellis.json",
-      "sha256": "5a296a60bdfc82b70f25c758b304882f664bfe5484a8944e9cf47cbf2d114816",
-      "size": 3490,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/birch_trellis.json",
-      "sha256": "9c17f9e6eb5fc64a8da1df4686e6090bf24bef9cc53ca48dc1a48cb44e9b7865",
-      "size": 3472,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/crimson_trellis.json",
-      "sha256": "edca772dc36732ed1ed1bb98db01a274ff8fd41cd505f4c9e54168762408f7c8",
-      "size": 3508,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/dark_oak_trellis.json",
-      "sha256": "44c3b8223a9d25d39a760c20b6b10ca488d87ccfb0d41281b31fb4bdfb2fec77",
-      "size": 3526,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/hanging_pot.json",
-      "sha256": "b4177866817be4145cbb41c35dcb968a69d25b3766316dcaf16f91e4c9ee0ad6",
-      "size": 10018,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/jungle_trellis.json",
-      "sha256": "5376c32eaf1ff422cb53e3b3a2355d4c3faf71f93ae3a10d8fdd409d266203d3",
-      "size": 3490,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/lamp_jar.json",
-      "sha256": "d981cc1add095ca5309b11750735057ae6da0d2c7c9cb2b8d18d048b4f397a7a",
-      "size": 1541,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/mangrove_trellis.json",
-      "sha256": "12333c69efb9fc54dd4ac0b52173e06737c4272c54d587e219d3e2b09fd1d048",
-      "size": 3526,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/oak_trellis.json",
-      "sha256": "b58b62c6cfcf04fa44027c518d62f6742528ed80201640815291b92f581417fc",
-      "size": 3436,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/spruce_trellis.json",
-      "sha256": "91bd1d3ca493666087dee4adbac0f30ae5f8b009630b09e19097a06ae6b3e693",
-      "size": 3490,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/beautify/loot_table/blocks/warped_trellis.json",
-      "sha256": "1ce6048bc00c7ef76d307f46ac9bf393f64807c9931f33a62de0364750be8280",
-      "size": 3490,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/ftbchunks/tags/block/edit_whitelist.json",
-      "sha256": "ad4af8fda0ccb065ad27f1feb91495c71502a9eddac20dc2bb3968213d3febef",
-      "size": 101,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/ftbchunks/tags/block/interact_whitelist.json",
-      "sha256": "cfd3a96bf62b5cb3d12b9f6cbec4bd4ca55dfe2c88eb3ea6f3343da3151a1615",
-      "size": 1255,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/ftbchunks/tags/entity_type/entity_interact_whitelist.json",
-      "sha256": "21aac54b697b1a14c90593c5eef1df128fa3dbe564e6deb4d629ef2f4d4450b3",
-      "size": 1007,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/ftbchunks/tags/entity_type/entity_mob_griefing_blacklist.json",
-      "sha256": "55bbd2c02a21e46248894700d58b044ea8779a1885d170e3ead6b4b304eac7eb",
-      "size": 66,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/ftbchunks/tags/item/right_click_blacklist.json",
-      "sha256": "a37e7db10b3fdaf12f962544a93eab0d0e5d67af47eb3f626dbc243ff4b3b842",
-      "size": 220,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/ftbchunks/tags/item/right_click_whitelist.json",
-      "sha256": "0e69a7d8aed88d7b888df80aa3c25c28d05c373ea559efb668b4925a0aa00a41",
-      "size": 109,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/irons_spellbooks/tags/block/pocket_dimension_prevent_placement.json",
-      "sha256": "8116c3d0868315499d5640c860ded4569e276411a19a0caac4f9f07d26b2e268",
-      "size": 518,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/minecraft/recipe/beetroot_soup.json",
-      "sha256": "1f1f47f26013505b12b1625d530492da2c89233b4fc112b8fab16e87de0efb7a",
-      "size": 493,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/minecraft/recipe/fermented_spider_eye.json",
-      "sha256": "14c66304a487e744ef05276485ff05ad2d9a94f71435681fb498179bec220397",
-      "size": 316,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/minecraft/recipe/mushroom_stew.json",
-      "sha256": "e4ed40a24bd44fb0071d47df6061c3f8dd98dffc6aca683a98c87d25f7a764c6",
-      "size": 310,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/minecraft/recipe/rabbit_stew_from_brown_mushroom.json",
-      "sha256": "1fa1814f0725764ff396ded03657d6789425dc0e18dbff40aa9d974dcb948998",
-      "size": 433,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/minecraft/recipe/rabbit_stew_from_red_mushroom.json",
-      "sha256": "5afb432609f373b8c8decad0ddeb76dcb26bc4cc55bf21fe6e4cf547849ee6fc",
-      "size": 431,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/tntutils/tags/block/explosion_whitelist.json",
-      "sha256": "78f1d22e64ecc404fd986cbabae6525e4ef028f89bb29f57cbc614f7f2df6cc6",
-      "size": 71,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/tntutils/tags/entity_type/explosion_whitelist.json",
-      "sha256": "9ab9d2868bd6537a90ab362986f98975c48cd74ae0485932bcac617ba3278101",
-      "size": 546,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/data/tntutils/tags/item/explosion_whitelist.json",
-      "sha256": "78f1d22e64ecc404fd986cbabae6525e4ef028f89bb29f57cbc614f7f2df6cc6",
-      "size": 71,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/server_scripts/missing-tag-references.js",
-      "sha256": "f75807cf3fb5761e570c84903d89d53c0792d92c72314f4f4000bafa01ad8f3f",
-      "size": 723,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/server_scripts/protected-event-zones.js",
-      "sha256": "6ab171127db81ad0385832cb7739c7c79d8e07b2aefbdd0e0e700172e30b65d1",
-      "size": 25382,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/server_scripts/removedRecipes.js",
-      "sha256": "fcf2a6df6c5400ff95ece51d15557e9d27a2678bf37a0d3dab6c64601331b330",
-      "size": 553,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/server_scripts/serverStartup.js",
-      "sha256": "05663b030253a7c5ed427934a544517edf5ef46bcb5a204648fc71064178233d",
-      "size": 444,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/unused/server_scripts/clearExplosionBlockDamage.js",
-      "sha256": "cf5da725dc82a9aceedb76016ecf68c0f807468e7ec5fc9795016d887bea8dee",
-      "size": 287,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/unused/server_scripts/invisTrail.js",
-      "sha256": "cda16c4f612284753e2ba77f80e44bfd480198154e25bd1a60ed47bb217c1cba",
-      "size": 666,
-      "side": "both",
-      "policy": "replace"
-    },
-    {
-      "path": "kubejs/unused/server_scripts/stripInvisInWater.js",
-      "sha256": "ce8c1a10301f6649a97795ca16f7e9ecd8db2257db930d1c7104e655e4cf3ddb",
-      "size": 1194,
-      "side": "both",
-      "policy": "replace"
     },
     {
       "path": "local/ftbchunks/client-config.snbt",

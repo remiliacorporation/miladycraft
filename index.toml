@@ -113,6 +113,10 @@ file = "config/netspi_extras.json"
 hash = "2d2b49c6b8b78613c72376769520c3d5ce48ee125bd489c450eaacf8fef5d38c"
 
 [[files]]
+file = "config/netspi_extras/datapacks/miladycraft-overrides.zip"
+hash = "ea42428f2917307b156d11d003460152c36a96ef2beef4b6936e715f714750a2"
+
+[[files]]
 file = "config/netspi_extras/resourcepacks/Slightly-Improved-Font-1.1.5.zip"
 hash = "b991537dd86f7dee818d8d059b8beb21d17d606ae797865e0c71b8cc9918c1de"
 
@@ -161,6 +165,14 @@ file = "config/system_milady/launch.properties"
 hash = "993c1e7888c4a543cce4843a9b76006eadd7c5fb66bab165e5387ae977d38b15"
 
 [[files]]
+file = "config/system_milady/scripts/01-startup.symi"
+hash = "9a426fbbf841d7ea49875e9df096ccda2cc0d3303a202be3f90e008d3685dea0"
+
+[[files]]
+file = "config/system_milady/scripts/02-protected-event-zones.symi"
+hash = "64c0bd7df1833f54034d8221c01ebab0ce06299520d2ff74a7bd38f8ef6d9718"
+
+[[files]]
 file = "config/system_milady_crowd-startup.toml"
 hash = "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317"
 
@@ -196,142 +208,6 @@ hash = "f95d90f49f6cebec922e36caf63449051a84c6aa414e24e7f90efacc73a199da"
 file = "knownkeys.txt"
 hash = "018bba37d909e59719cf7641ba997b24cc28627d6aa7298fd4a528e004e09fcc"
 preserve = true
-
-[[files]]
-file = "kubejs/config/web_server.json"
-hash = "62e7dc15d755bfdb73271fa00bb3223ad04b2cde2fb93f696050e2fe58ad19a8"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/acacia_trellis.json"
-hash = "5a296a60bdfc82b70f25c758b304882f664bfe5484a8944e9cf47cbf2d114816"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/birch_trellis.json"
-hash = "9c17f9e6eb5fc64a8da1df4686e6090bf24bef9cc53ca48dc1a48cb44e9b7865"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/crimson_trellis.json"
-hash = "edca772dc36732ed1ed1bb98db01a274ff8fd41cd505f4c9e54168762408f7c8"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/dark_oak_trellis.json"
-hash = "44c3b8223a9d25d39a760c20b6b10ca488d87ccfb0d41281b31fb4bdfb2fec77"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/hanging_pot.json"
-hash = "b4177866817be4145cbb41c35dcb968a69d25b3766316dcaf16f91e4c9ee0ad6"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/jungle_trellis.json"
-hash = "5376c32eaf1ff422cb53e3b3a2355d4c3faf71f93ae3a10d8fdd409d266203d3"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/lamp_jar.json"
-hash = "d981cc1add095ca5309b11750735057ae6da0d2c7c9cb2b8d18d048b4f397a7a"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/mangrove_trellis.json"
-hash = "12333c69efb9fc54dd4ac0b52173e06737c4272c54d587e219d3e2b09fd1d048"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/oak_trellis.json"
-hash = "b58b62c6cfcf04fa44027c518d62f6742528ed80201640815291b92f581417fc"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/spruce_trellis.json"
-hash = "91bd1d3ca493666087dee4adbac0f30ae5f8b009630b09e19097a06ae6b3e693"
-
-[[files]]
-file = "kubejs/data/beautify/loot_table/blocks/warped_trellis.json"
-hash = "1ce6048bc00c7ef76d307f46ac9bf393f64807c9931f33a62de0364750be8280"
-
-[[files]]
-file = "kubejs/data/ftbchunks/tags/block/edit_whitelist.json"
-hash = "ad4af8fda0ccb065ad27f1feb91495c71502a9eddac20dc2bb3968213d3febef"
-
-[[files]]
-file = "kubejs/data/ftbchunks/tags/block/interact_whitelist.json"
-hash = "cfd3a96bf62b5cb3d12b9f6cbec4bd4ca55dfe2c88eb3ea6f3343da3151a1615"
-
-[[files]]
-file = "kubejs/data/ftbchunks/tags/entity_type/entity_interact_whitelist.json"
-hash = "21aac54b697b1a14c90593c5eef1df128fa3dbe564e6deb4d629ef2f4d4450b3"
-
-[[files]]
-file = "kubejs/data/ftbchunks/tags/entity_type/entity_mob_griefing_blacklist.json"
-hash = "55bbd2c02a21e46248894700d58b044ea8779a1885d170e3ead6b4b304eac7eb"
-
-[[files]]
-file = "kubejs/data/ftbchunks/tags/item/right_click_blacklist.json"
-hash = "a37e7db10b3fdaf12f962544a93eab0d0e5d67af47eb3f626dbc243ff4b3b842"
-
-[[files]]
-file = "kubejs/data/ftbchunks/tags/item/right_click_whitelist.json"
-hash = "0e69a7d8aed88d7b888df80aa3c25c28d05c373ea559efb668b4925a0aa00a41"
-
-[[files]]
-file = "kubejs/data/irons_spellbooks/tags/block/pocket_dimension_prevent_placement.json"
-hash = "8116c3d0868315499d5640c860ded4569e276411a19a0caac4f9f07d26b2e268"
-
-[[files]]
-file = "kubejs/data/minecraft/recipe/beetroot_soup.json"
-hash = "1f1f47f26013505b12b1625d530492da2c89233b4fc112b8fab16e87de0efb7a"
-
-[[files]]
-file = "kubejs/data/minecraft/recipe/fermented_spider_eye.json"
-hash = "14c66304a487e744ef05276485ff05ad2d9a94f71435681fb498179bec220397"
-
-[[files]]
-file = "kubejs/data/minecraft/recipe/mushroom_stew.json"
-hash = "e4ed40a24bd44fb0071d47df6061c3f8dd98dffc6aca683a98c87d25f7a764c6"
-
-[[files]]
-file = "kubejs/data/minecraft/recipe/rabbit_stew_from_brown_mushroom.json"
-hash = "1fa1814f0725764ff396ded03657d6789425dc0e18dbff40aa9d974dcb948998"
-
-[[files]]
-file = "kubejs/data/minecraft/recipe/rabbit_stew_from_red_mushroom.json"
-hash = "5afb432609f373b8c8decad0ddeb76dcb26bc4cc55bf21fe6e4cf547849ee6fc"
-
-[[files]]
-file = "kubejs/data/tntutils/tags/block/explosion_whitelist.json"
-hash = "78f1d22e64ecc404fd986cbabae6525e4ef028f89bb29f57cbc614f7f2df6cc6"
-
-[[files]]
-file = "kubejs/data/tntutils/tags/entity_type/explosion_whitelist.json"
-hash = "9ab9d2868bd6537a90ab362986f98975c48cd74ae0485932bcac617ba3278101"
-
-[[files]]
-file = "kubejs/data/tntutils/tags/item/explosion_whitelist.json"
-hash = "78f1d22e64ecc404fd986cbabae6525e4ef028f89bb29f57cbc614f7f2df6cc6"
-
-[[files]]
-file = "kubejs/server_scripts/missing-tag-references.js"
-hash = "f75807cf3fb5761e570c84903d89d53c0792d92c72314f4f4000bafa01ad8f3f"
-
-[[files]]
-file = "kubejs/server_scripts/protected-event-zones.js"
-hash = "6ab171127db81ad0385832cb7739c7c79d8e07b2aefbdd0e0e700172e30b65d1"
-
-[[files]]
-file = "kubejs/server_scripts/removedRecipes.js"
-hash = "fcf2a6df6c5400ff95ece51d15557e9d27a2678bf37a0d3dab6c64601331b330"
-
-[[files]]
-file = "kubejs/server_scripts/serverStartup.js"
-hash = "05663b030253a7c5ed427934a544517edf5ef46bcb5a204648fc71064178233d"
-
-[[files]]
-file = "kubejs/unused/server_scripts/clearExplosionBlockDamage.js"
-hash = "cf5da725dc82a9aceedb76016ecf68c0f807468e7ec5fc9795016d887bea8dee"
-
-[[files]]
-file = "kubejs/unused/server_scripts/invisTrail.js"
-hash = "cda16c4f612284753e2ba77f80e44bfd480198154e25bd1a60ed47bb217c1cba"
-
-[[files]]
-file = "kubejs/unused/server_scripts/stripInvisInWater.js"
-hash = "ce8c1a10301f6649a97795ca16f7e9ecd8db2257db930d1c7104e655e4cf3ddb"
 
 [[files]]
 file = "local/ftbchunks/client-config.snbt"
@@ -749,7 +625,7 @@ metafile = true
 
 [[files]]
 file = "mods/fairy-lights-neo.pw.toml"
-hash = "b0f278fb96f9493a5bf8134f2649e4ac49b766d27387219c6e06376f3f0e8bf9"
+hash = "cbd1c78d9be95150bf056bf51d883abe51b649277f2f99d8af5416932277d874"
 metafile = true
 
 [[files]]
@@ -993,16 +869,6 @@ hash = "1506a3d749a45bc760b3ad57ef1fbb959f0c166b6d1d4955114fd66db7a4855d"
 metafile = true
 
 [[files]]
-file = "mods/kubejs-tweaks.pw.toml"
-hash = "f8207cca95fb83e76e544bbfe2af4ed6e00bf30a827022c5c2c9767434d0822a"
-metafile = true
-
-[[files]]
-file = "mods/kubejs.pw.toml"
-hash = "7ca9c95121266885166af805b30fff18adabdda631f9987bb983e8548e7e638b"
-metafile = true
-
-[[files]]
 file = "mods/labels.pw.toml"
 hash = "a062ae32ce689240dd304e4e0427145b281d6221e5464282ca629cf5f064746f"
 metafile = true
@@ -1074,7 +940,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "c3a6e5231a902e79c84dd56d49ac2f14998af885dd88787ee46236021ea609d0"
+hash = "6c28b6d60cef566fe533ddf7abe1d801124d21933ba43f7b730c3361aedac5e4"
 metafile = true
 
 [[files]]
@@ -1084,12 +950,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-replay.pw.toml"
-hash = "fd73655caf12c990ddedbe653661b9b5760a8096efa246b4b7d524025e7a0951"
+hash = "326b9893ae961d9f2cdc15b6661f4a54aedbd49fbf94eec9f59c45914278d3ca"
 metafile = true
 
 [[files]]
 file = "mods/milady-xtremesports.pw.toml"
-hash = "7ee88ac9c97d9592893ae0f3dd61c38894164bd119bb6d4286f72f1e16351c25"
+hash = "8bf0a177806215e5e41eb0f44061ed97956cc78b57ff84d98baafa00dac9a881"
 metafile = true
 
 [[files]]
@@ -1169,7 +1035,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-lights.pw.toml"
-hash = "152950ea029ef7200c84d42a913324392e371ad799cb9b48a018cb40b11769d2"
+hash = "60529810b2d0e246315a31b6e9d4a52db21a2b04b46b5458e1e81dfd7db2dbaf"
 metafile = true
 
 [[files]]
@@ -1289,7 +1155,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "700189a98a5a13df2976f1546d232829ba38e10538aeeab45032d0dd66ce78e1"
+hash = "360bb139b70495fb615c4a0470ea410d5e665cd9daf9a0828790ee78e2f82829"
 metafile = true
 
 [[files]]
@@ -1300,11 +1166,6 @@ metafile = true
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "aa83553db30adc47f86010f6443340251323a62ee3f9415a0c4332cb6d502419"
-metafile = true
-
-[[files]]
-file = "mods/rhino.pw.toml"
-hash = "985a99f7465b68e43b98f3dbe1081b7113d957c7926a8caab163503528910f42"
 metafile = true
 
 [[files]]
@@ -1459,12 +1320,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "6048419acc41ac92e3a314a3ddb08a532de617a4f6cab69677ce1af785ea7809"
+hash = "3cabf410ab775e9f9f6cc07d456041a8217004b8cc8cfc3a28ae4dd27f8a45b6"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "e6b30c1751354ae0eef538079c5a5e15534d6716eba56ee416db0dfab0ecc9d5"
+hash = "a9d6b5a253752794477c178fea1c56b6b1212cf06189dac17e869f70d57fbafa"
 metafile = true
 
 [[files]]
@@ -1495,11 +1356,6 @@ metafile = true
 [[files]]
 file = "mods/tntutils.pw.toml"
 hash = "17532c90728e18e98595b3251d13f1576316901b9c9ec7c061dae8c8c38b8805"
-metafile = true
-
-[[files]]
-file = "mods/too-fast.pw.toml"
-hash = "652bc2a41a85b48d4b4e8103b4be578326b42afad1cdcfb8257a114dd713f1bb"
 metafile = true
 
 [[files]]

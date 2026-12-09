@@ -1,8 +1,8 @@
 name = "Netspi Lights"
-filename = "netspi_lights-neoforge-1.21.1-0.1.0-alpha.8.jar"
+filename = "netspi_lights-neoforge-1.21.1-0.1.0-alpha.9.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-lights-0.1.0-alpha.8/netspi_lights-neoforge-1.21.1-0.1.0-alpha.8.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-lights-0.1.0-alpha.9/netspi_lights-neoforge-1.21.1-0.1.0-alpha.9.jar"
 hash-format = "sha512"
-hash = "806837927f4420a629c57e1f42993a69eb6e44cd1f2b787563524b0463993ef09f853c3170655a0e63ca6aba75abb3e040a4b596eda1a297fdac386637930c38"
+hash = "f0814b7cdc85e331a0aa329cf2a7621dcb168d14326121bb812d979566af26d2f3acdbcb6e7f55901712f06b9e142b810f59a561ea46def8ac6fea42283d8962"
