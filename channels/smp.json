@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 22,
-  "published_at": "2026-12-09T00:13:53.201865100+00:00",
-  "pack_version": "1.6.22-ball",
-  "manifest_sha256": "539e8be5531b31afa7ea8527f8e1734994e613c063d1e132f654a3787a285261",
-  "manifest_url": "https://update.miladycraft.net/manifests/539e8be5531b31afa7ea8527f8e1734994e613c063d1e132f654a3787a285261.json",
+  "seq": 23,
+  "published_at": "2026-12-09T00:33:27.093291+00:00",
+  "pack_version": "1.6.23-ball",
+  "manifest_sha256": "45e4f757e165326fad5f04e8c4b6aab56bf73c2062304e065373c4b0ae1635d3",
+  "manifest_url": "https://update.miladycraft.net/manifests/45e4f757e165326fad5f04e8c4b6aab56bf73c2062304e065373c4b0ae1635d3.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Atelier to 0.1.0-alpha.3 (20-segment rolled toroidal mushroom cloud, dual Wilson collars, Manor crater vitrification & container-clear safety, armed countdown HUD & /atelier nuke abort, fixed upward firework console trajectories, Fleur-de-Lis & Meteor Rain patterns, 24 effects, 10 shows, and Redstone Signal Show) (1.6.22-ball)"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.2 (FramedBlocks slope/camo/rail-slope support, ramp launches, wallrides, late flips, item-bound toggle Ice Skates with 3D worn boots, hidden active gear in hand, above-head outlined trick HUD, and full-sized classic skateboard) (1.6.23-ball)"
 }
