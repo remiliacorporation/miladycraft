@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.41-ball+dev.e68d378",
+  "version": "1.6.42-ball+dev.79062de",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2495,14 +2495,14 @@
     {
       "id": "netspi-extras",
       "name": "Netspi Extras",
-      "dest": "mods/netspi_extras-neoforge-1.21.1-0.1.0.jar",
-      "side": "client",
+      "dest": "mods/netspi_extras-neoforge-1.21.1-0.2.0.jar",
+      "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "45ad64df2279b0c1f096a9c7ff58d94cebb986aa8acd9bbe0e9ad6b2a46ef20222f4dcff4b0dd3a08f0b267734573770e224ba37ea83a5a0b8c37c50d93eff13"
+        "value": "b7f281566fb45587ead2cc765e48e30b9acb48808904500ade95a310eb0227d69411ecdd4bc12f3fa80209c1b681cef49d732ac585cb61d7c50946d374ecbf63"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.1.0/netspi_extras-neoforge-1.21.1-0.1.0.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.2.0/netspi_extras-neoforge-1.21.1-0.2.0.jar"
       ],
       "distribution": "direct"
     },
@@ -2650,21 +2650,6 @@
       "sources": [
         "https://mediafilez.forgecdn.net/files/8040/848/OctoLib-NEOFORGE-0.6.2%2B1.21.jar",
         "https://edge.forgecdn.net/files/8040/848/OctoLib-NEOFORGE-0.6.2%2B1.21.jar"
-      ],
-      "distribution": "open"
-    },
-    {
-      "id": "open-loader",
-      "name": "Open Loader",
-      "dest": "mods/OpenLoader-neoforge-1.21.1-21.1.5.jar",
-      "side": "both",
-      "upstream_hash": {
-        "algorithm": "sha1",
-        "value": "b4b49fa0bbefcecd41aaba60aca38c3658ac2c46"
-      },
-      "sources": [
-        "https://mediafilez.forgecdn.net/files/6546/293/OpenLoader-neoforge-1.21.1-21.1.5.jar",
-        "https://edge.forgecdn.net/files/6546/293/OpenLoader-neoforge-1.21.1-21.1.5.jar"
       ],
       "distribution": "open"
     },
@@ -3730,9 +3715,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "3b5a3419eb2498721f1d18a80c74d5ff59fe25e92283920987bc34a4d619f625",
-    "size": 13033324,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/3b5a3419eb2498721f1d18a80c74d5ff59fe25e92283920987bc34a4d619f625.zip"
+    "sha256": "6fba9efa4ea38b21de39a26b7ae8ea4fc9032fdfda9007fad4d9a4630c0a0566",
+    "size": 13972528,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/6fba9efa4ea38b21de39a26b7ae8ea4fc9032fdfda9007fad4d9a4630c0a0566.zip"
   },
   "override_files": [
     {
@@ -3925,30 +3910,30 @@
       "policy": "track"
     },
     {
-      "path": "config/openloader/options.json",
-      "sha256": "2edc0a631f0369e7e30a949421855c70d14df6adddd6d4b5c7107e44e5fda955",
-      "size": 720,
+      "path": "config/netspi_extras.json",
+      "sha256": "dd8ea092d6e61dcd6e4d733cfa36dbddf433e69d91803777407704cd5f4b3f7a",
+      "size": 549,
       "side": "both",
       "policy": "track"
     },
     {
-      "path": "config/openloader/packs/Slightly-Improved-Font-1.1.5.zip",
+      "path": "config/netspi_extras/resourcepacks/Slightly-Improved-Font-1.1.5.zip",
       "sha256": "b991537dd86f7dee818d8d059b8beb21d17d606ae797865e0c71b8cc9918c1de",
       "size": 74599,
       "side": "both",
       "policy": "track"
     },
     {
-      "path": "config/openloader/packs/miladycraft-title.zip",
+      "path": "config/netspi_extras/resourcepacks/miladycraft-title.zip",
       "sha256": "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6",
       "size": 8202526,
       "side": "both",
       "policy": "track"
     },
     {
-      "path": "config/openloader/packs/netspi.zip",
-      "sha256": "af98a0c608ed538bd6a3db1673db0ec0f901c80f04b656b04f566b2fb2ec7cbe",
-      "size": 1082426,
+      "path": "config/netspi_extras/resourcepacks/netspi.zip",
+      "sha256": "58d8f7a9507fa5a08b085d3f8a634f7f8f009b3b510693a9b3c112877c99fa33",
+      "size": 2021516,
       "side": "both",
       "policy": "track"
     },

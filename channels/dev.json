@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 45,
-  "published_at": "2026-12-09T18:43:24.540280100+00:00",
-  "pack_version": "1.6.41-ball+dev.e68d378",
-  "manifest_sha256": "3eed7fc6d588f51ae3f263d2621e89cdd43f93ab2cfd1d2f0d4c10691d8d4444",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/3eed7fc6d588f51ae3f263d2621e89cdd43f93ab2cfd1d2f0d4c10691d8d4444.json",
+  "seq": 46,
+  "published_at": "2026-12-09T18:47:06.046966900+00:00",
+  "pack_version": "1.6.42-ball+dev.79062de",
+  "manifest_sha256": "d54d638bff8865147d9f40bb1008074b055171c3be84ded9bd08da5d77319d74",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/d54d638bff8865147d9f40bb1008074b055171c3be84ded9bd08da5d77319d74.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks (0.1.0-alpha.29: refined 8 Java Edition effect icons & Pass-2 shader polish across all 15 substances) and Netspi Patches (0.2.4: Pass-2 Complementary Reimagined HDR shader polish & warped-UV continuity fix) (1.6.41-ball)"
+  "changelog_summary": "Upgrade Netspi Extras to 0.2.0 (global resourcepack/datapack loader replacing OpenLoader, custom Remilia sunrise loading screen, balanced splash sentence wrapping, /netspi reload QoL) and ship updated Netspi pack with canonical splashes.txt & loadscreen.png (1.6.42-ball)"
 }
