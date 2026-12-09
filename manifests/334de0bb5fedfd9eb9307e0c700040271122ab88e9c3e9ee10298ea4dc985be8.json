@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.51-ball+dev.15f2b2c",
+  "version": "1.6.52-ball+dev.36e1c20",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2243,14 +2243,14 @@
     {
       "id": "milady-xtremesports",
       "name": "Milady Xtremesports",
-      "dest": "mods/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.9.jar",
+      "dest": "mods/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.10.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "7ba265f6a4492f6af4f405ce8e3968bee2165fbd0c8e84f1ae6ef4a19fa31ff001a2556ec4f052f9d05114ff5926674b198e305ea8728d5347466d5784e5d97c"
+        "value": "c0a5990ab978f879276a8fc498e34623001bf642e44971e5bf0218786b10d2eecf290ea1c9d71bfbcb977696e5a1d018a6dca3af99af6c4988a344caa10bea8b"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-xtremesports-0.1.0-alpha.9/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.9.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-xtremesports-0.1.0-alpha.10/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.10.jar"
       ],
       "distribution": "direct"
     },

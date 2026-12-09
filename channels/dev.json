@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 55,
-  "published_at": "2026-12-09T21:04:55.922104800+00:00",
-  "pack_version": "1.6.51-ball+dev.15f2b2c",
-  "manifest_sha256": "0f3c882275a9f4a7673c253fa075526f8208dcdb117b30b4a75cee12d7bb742a",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/0f3c882275a9f4a7673c253fa075526f8208dcdb117b30b4a75cee12d7bb742a.json",
+  "seq": 56,
+  "published_at": "2026-12-09T21:30:32.163877800+00:00",
+  "pack_version": "1.6.52-ball+dev.36e1c20",
+  "manifest_sha256": "334de0bb5fedfd9eb9307e0c700040271122ab88e9c3e9ee10298ea4dc985be8",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/334de0bb5fedfd9eb9307e0c700040271122ab88e9c3e9ee10298ea4dc985be8.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.34 (22 custom Foley sound events, 79/79 1P+3P vessel grips, 16/16 effect icons + Wax Chroma, Social Ballroom Rituals, 5 emergent synergies, Capsule Click, Das Boot mini-game, brand-tinted smoke, 106 taglines, core bug fixes), Netspi Patches to 0.2.6 (Complementary temporal MilkDrop parity, synergy & shader upgrades), and Milady Move to 0.1.0-alpha.6 (1.6.51-ball)"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.10: per-style 16x16 icons and 128x128 deck/skate textures, 3D beveled Skate Wax, physically modeled spatial audio across 34 clips, redesigned Trick Book UI with live style cards, HUD spin spotter & balance bands (1.6.52-ball)"
 }
