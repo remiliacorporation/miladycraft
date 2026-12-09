@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 44,
-  "published_at": "2026-12-09T18:16:23.718932300+00:00",
-  "pack_version": "1.6.40-ball+dev.2800d40",
-  "manifest_sha256": "686706f50f903b92641e4e45cf133289dfbd036fd783baa3ae4844b35a6e940b",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/686706f50f903b92641e4e45cf133289dfbd036fd783baa3ae4844b35a6e940b.json",
+  "seq": 45,
+  "published_at": "2026-12-09T18:43:24.540280100+00:00",
+  "pack_version": "1.6.41-ball+dev.e68d378",
+  "manifest_sha256": "3eed7fc6d588f51ae3f263d2621e89cdd43f93ab2cfd1d2f0d4c10691d8d4444",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/3eed7fc6d588f51ae3f263d2621e89cdd43f93ab2cfd1d2f0d4c10691d8d4444.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks (0.1.0-alpha.28: dedicated Green Fairy effect, weed jumping fleas & orbiting flies, Java Edition effect icons, 15 transfigured shaders) and Netspi Patches (0.2.3: Complementary Reimagined HDR shader transfiguration) (1.6.40-ball)"
+  "changelog_summary": "Update Milady Drinks (0.1.0-alpha.29: refined 8 Java Edition effect icons & Pass-2 shader polish across all 15 substances) and Netspi Patches (0.2.4: Pass-2 Complementary Reimagined HDR shader polish & warped-UV continuity fix) (1.6.41-ball)"
 }

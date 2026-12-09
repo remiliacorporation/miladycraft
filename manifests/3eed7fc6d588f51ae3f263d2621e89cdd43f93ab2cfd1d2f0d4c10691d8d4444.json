@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.40-ball+dev.2800d40",
+  "version": "1.6.41-ball+dev.e68d378",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2189,14 +2189,14 @@
     {
       "id": "milady-drinks",
       "name": "Milady Drinks",
-      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.28.jar",
+      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.29.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "9d7ccca46f6eb411b647b2ba32fb3969cddf8b12e1abbc543067f43a29d4d31a5179215aa95f45ef15c6af2a0e0ff057c9ded2adb4e5bfd71755be83965b1ba7"
+        "value": "8522ccf82c7795dd4d9e179500ca5fd8eb71a0cc48cb545c9ffb4462d56f059d8146b3c03b054b118f96534034f1dc9073d00ca267d7b9817023a01e3a7fe3da"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.28/milady_drinks-neoforge-1.21.1-0.1.0-alpha.28.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.29/milady_drinks-neoforge-1.21.1-0.1.0-alpha.29.jar"
       ],
       "distribution": "direct"
     },
@@ -2523,14 +2523,14 @@
     {
       "id": "netspi-patches",
       "name": "Netspi Patches",
-      "dest": "mods/netspi_patches-neoforge-1.21.1-0.2.3.jar",
+      "dest": "mods/netspi_patches-neoforge-1.21.1-0.2.4.jar",
       "side": "client",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "0577d9ece1c50db7d005453be47d35f1bb53bbcda6e610f656862c25504b7f97b75336eda445db51cf57f162b67602e30f8edc6d25685311e3cf67e6afcafd7e"
+        "value": "7472606649da8cff32548174473694752c242df9cbdfb0891b57f21291082d58a0f506658fcd09fb0f0bb2d38eef73a9b6f8be9bd9cfd6bda9719265a277d0b4"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-patches-0.2.3/netspi_patches-neoforge-1.21.1-0.2.3.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-patches-0.2.4/netspi_patches-neoforge-1.21.1-0.2.4.jar"
       ],
       "distribution": "direct"
     },
