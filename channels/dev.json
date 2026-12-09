@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 42,
-  "published_at": "2026-12-09T18:04:39.675312300+00:00",
-  "pack_version": "1.6.38-ball+dev.0da9e84",
-  "manifest_sha256": "e57d53148bbb4080857a285735fad9c72a8c2a768b94a74ac6399d33cb0c735f",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/e57d53148bbb4080857a285735fad9c72a8c2a768b94a74ac6399d33cb0c735f.json",
+  "seq": 43,
+  "published_at": "2026-12-09T18:10:16.5533408+00:00",
+  "pack_version": "1.6.39-ball+dev.3251d23",
+  "manifest_sha256": "b50c26adc1c025bb8f81f511176434bb8f76ef7dbe8be70d613edbeeb94f6c29",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/b50c26adc1c025bb8f81f511176434bb8f76ef7dbe8be70d613edbeeb94f6c29.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update System Milady (0.1.0-alpha.32: display-interact protection for mannequins/statues/displays, Atelier nuke carnage in pseudo-adventure, live inspect/target rules CLI), Milady Drinks (0.1.0-alpha.27: allow cocaine plate refill in adventure), Milady Atelier (0.1.0-alpha.7), and KubeJS ball prop rules (1.6.38-ball)"
+  "changelog_summary": "Update Milady Musings (0.1.0-alpha.6: unshaded zero-thickness mirrored floating UI screens) and Netspi Patches (0.2.2: Complementary Reimagined shader parity for floating UI overlays) (1.6.39-ball)"
 }

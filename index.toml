@@ -1069,7 +1069,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-musings.pw.toml"
-hash = "d7883a2911aa66fc8eb4c78a6fcf36396e23ccfd81d83bdce4a71bcfe57792d3"
+hash = "4a744484060efc1265252c9262222c4ddebad7c54a1ac4c96ec81e2d4a8f82f1"
 metafile = true
 
 [[files]]
@@ -1174,7 +1174,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-patches.pw.toml"
-hash = "9a1f30a07b5e6500c912e93aae3389cdeed27a60e1a8fc5107d445e8404d1212"
+hash = "0c2e15931feddd8d0e002d556e95acba77cff1068c0bfb065c9b791df961aa39"
 metafile = true
 
 [[files]]
