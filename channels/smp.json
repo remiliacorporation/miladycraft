@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 61,
-  "published_at": "2026-12-09T22:59:51.154837500+00:00",
-  "pack_version": "1.6.61-ball",
-  "manifest_sha256": "7b3162db60cc6ebb67700699d00bf0816f1e9af756763ef6abebebd2666f7176",
-  "manifest_url": "https://update.miladycraft.net/manifests/7b3162db60cc6ebb67700699d00bf0816f1e9af756763ef6abebebd2666f7176.json",
+  "seq": 62,
+  "published_at": "2026-12-09T23:08:42.297943800+00:00",
+  "pack_version": "1.6.62-ball",
+  "manifest_sha256": "f1fc83eef0f3c971de7edb2e89c46246cd6f0c970e6095c2839c3d459a3b6a65",
+  "manifest_url": "https://update.miladycraft.net/manifests/f1fc83eef0f3c971de7edb2e89c46246cd6f0c970e6095c2839c3d459a3b6a65.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.14: purge legacy style keys, aliases, old model/texture names, and compat shims cleanly before live play (1.6.61-ball)"
+  "changelog_summary": "1.6.62-ball: Milady Drinks 0.1.0-alpha.40, Netspi Patches 0.2.8, Milady Move 0.1.0-alpha.8, System Milady 0.1.0-alpha.36"
 }
