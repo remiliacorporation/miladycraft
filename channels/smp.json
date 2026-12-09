@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 51,
-  "published_at": "2026-12-09T21:06:14.290794500+00:00",
-  "pack_version": "1.6.51-ball",
-  "manifest_sha256": "ed1552ab39729c42cb15e07f43a6e7fb775fdd0482d58d3fd18ae92eeaf45d43",
-  "manifest_url": "https://update.miladycraft.net/manifests/ed1552ab39729c42cb15e07f43a6e7fb775fdd0482d58d3fd18ae92eeaf45d43.json",
+  "seq": 52,
+  "published_at": "2026-12-09T21:32:47.053414400+00:00",
+  "pack_version": "1.6.52-ball",
+  "manifest_sha256": "4bad2091ed0a47798847a357590b966366ff3d8534dd63e6b21a59084c88bc20",
+  "manifest_url": "https://update.miladycraft.net/manifests/4bad2091ed0a47798847a357590b966366ff3d8534dd63e6b21a59084c88bc20.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.34 (22 custom Foley sound events, 79/79 1P+3P vessel grips, 16/16 effect icons + Wax Chroma, Social Ballroom Rituals, 5 emergent synergies, Capsule Click, Das Boot mini-game, brand-tinted smoke, 106 taglines, core bug fixes), Netspi Patches to 0.2.6 (Complementary temporal MilkDrop parity, synergy & shader upgrades), and Milady Move to 0.1.0-alpha.6 (1.6.51-ball)"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.10: per-style 16x16 icons and 128x128 deck/skate textures, 3D beveled Skate Wax, physically modeled spatial audio across 34 clips, redesigned Trick Book UI with live style cards, HUD spin spotter & balance bands (1.6.52-ball)"
 }
