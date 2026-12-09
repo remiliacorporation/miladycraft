@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 26,
-  "published_at": "2026-12-09T00:33:30.856449+00:00",
-  "pack_version": "1.6.23-ball+dev.beb7857",
-  "manifest_sha256": "be454022efaa763a89018f18a358b96b4159229896349270129fc439ba317a26",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/be454022efaa763a89018f18a358b96b4159229896349270129fc439ba317a26.json",
+  "seq": 27,
+  "published_at": "2026-12-09T00:44:39.961549800+00:00",
+  "pack_version": "1.6.24-ball+dev.241f253",
+  "manifest_sha256": "40beedec467f7659a401279030108df24bf50d8c1553d89e72ae6e75c784c6fc",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/40beedec467f7659a401279030108df24bf50d8c1553d89e72ae6e75c784c6fc.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.2 (FramedBlocks slope/camo/rail-slope support, ramp launches, wallrides, late flips, item-bound toggle Ice Skates with 3D worn boots, hidden active gear in hand, above-head outlined trick HUD, and full-sized classic skateboard) (1.6.23-ball+dev.beb7857)"
+  "changelog_summary": "Update Milady Atelier to 0.1.0-alpha.4 (authentic Alex's Caves nuclear bomb/siren textures, models, 512x512 mushroom clouds, and audio; removed armed bomb action-bar countdown text; crisper full-frame firework stars, wider spread, and cleaner show pacing) (1.6.24-ball+dev.241f253)"
 }
