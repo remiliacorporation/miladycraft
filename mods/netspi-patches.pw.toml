@@ -1,8 +1,8 @@
 name = "Netspi Patches"
-filename = "netspi_patches-neoforge-1.21.1-0.2.6.jar"
+filename = "netspi_patches-neoforge-1.21.1-0.2.7.jar"
 side = "client"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-patches-0.2.6/netspi_patches-neoforge-1.21.1-0.2.6.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-patches-0.2.7/netspi_patches-neoforge-1.21.1-0.2.7.jar"
 hash-format = "sha512"
-hash = "49a39b2125f7ef30ab9d2e90c4bb4453765e10c601ab0e418904a623be5c612bce0e2061fdf12109e343dfa2b2a624e49111408db104ba28e1cfcbebf6193ba4"
+hash = "3dfdee683dce9dc5ef67cb1a0f27fb90fd52a963a3397900d0046384b4a87ef2d9f4e7dbfb4af7b5accd8fc8c759203dcbb5366b4a3716b514c433794754cbf9"
