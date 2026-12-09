@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 29,
-  "published_at": "2026-12-09T13:51:39.122464100+00:00",
-  "pack_version": "1.6.29-ball",
-  "manifest_sha256": "3827ce78976ed366aaf8e577daff5920ae48b340d6dc5efccbd060f69a7f81b1",
-  "manifest_url": "https://update.miladycraft.net/manifests/3827ce78976ed366aaf8e577daff5920ae48b340d6dc5efccbd060f69a7f81b1.json",
+  "seq": 30,
+  "published_at": "2026-12-09T15:13:31.150707900+00:00",
+  "pack_version": "1.6.30-ball",
+  "manifest_sha256": "cc40132ff31771627b3bd68ddd1be9efedfac63b4a8ceb0e7d76783f945e4392",
+  "manifest_url": "https://update.miladycraft.net/manifests/cc40132ff31771627b3bd68ddd1be9efedfac63b4a8ceb0e7d76783f945e4392.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Add Milady Move 0.1.0-alpha.1 central SO(3) animation library and update Milady Dance (0.1.0-alpha.18, vanilla sit + dance-while-sipping + universal wrist-locked items), Milady Drinks (0.1.0-alpha.25), Milady Xtremesports (0.1.0-alpha.5, Skate 3 procedural kinematics), Milady NPCs (0.1.0-alpha.5), and Milady Replay (0.1.0-alpha.5) (1.6.29-ball)"
+  "changelog_summary": "Update Milady Move (0.1.0-alpha.2) and Milady Dance (0.1.0-alpha.19, 13 partner emotes + 2P/3P silhouettes + fixed RPS/invite cues), add Milady Musings (0.1.0-alpha.1, straight-arm vanilla animations + WATUT micro-GUIs/typing/AFK), and remove Not Enough Animations (1.6.30-ball)"
 }

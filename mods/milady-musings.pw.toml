@@ -1,0 +1,8 @@
+name = "Milady Musings"
+filename = "milady_musings-neoforge-1.21.1-0.1.0-alpha.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.1/milady_musings-neoforge-1.21.1-0.1.0-alpha.1.jar"
+hash-format = "sha512"
+hash = "e6d1c677fb26a359f31a9ca6ff1ada6c78219c76f7b18ddcc6202ddd3678aff0c72a8c15ce6b54a23346fa40ee35acb640ab54f75e9e7f65434cd3a3529d65f4"
