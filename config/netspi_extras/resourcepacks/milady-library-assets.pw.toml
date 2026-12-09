@@ -1,0 +1,8 @@
+name = "Milady Library Assets"
+filename = "milady-library-assets.zip"
+side = "client"
+
+[download]
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-library-1.0.0/milady-library-assets.zip"
+hash-format = "sha512"
+hash = "64ac6b9e474dd82d7b406fcebd9ab36b8fa40d2b8213cfec9341f3f4ad7ceb5d69289e6504993969659ef928bc90743bc36d143c73ba266dbe36a483f4eea5a6"

@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.63-ball+dev.ace984c",
+  "version": "1.6.64-ball+dev.d75c85b",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -1831,7 +1831,7 @@
     },
     {
       "id": "jade",
-      "name": "Jade \ud83d\udd0d",
+      "name": "Jade 🔍",
       "dest": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "side": "both",
       "upstream_hash": {
@@ -1951,7 +1951,7 @@
     },
     {
       "id": "kiwi",
-      "name": "Kiwi \ud83e\udd5d (Neo/Forge)",
+      "name": "Kiwi 🥝 (Neo/Forge)",
       "dest": "mods/Kiwi-1.21.1-NeoForge-15.8.7.jar",
       "side": "both",
       "upstream_hash": {
@@ -2131,14 +2131,14 @@
     {
       "id": "milady-atelier",
       "name": "Milady Atelier",
-      "dest": "mods/milady_atelier-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "dest": "mods/milady_atelier-neoforge-1.21.1-0.1.0-alpha.9.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "5d01f2e2e69b09d8cce3b760779dd04e26525b1b24ddbead42ff7a961418673d8adeb60c4c1914c7641b94e1cce0c7e060f57b9908d67a785b2e1d4a37ab930f"
+        "value": "827f283d93f394159c2fe1c7611c63e19615fff9e0c9e6bb6cd34d1df5d403284612f75773d83d1e3f65728e08d35d4a6f4f732cb262ac955680904881edbde5"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.8/milady_atelier-neoforge-1.21.1-0.1.0-alpha.8.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.9/milady_atelier-neoforge-1.21.1-0.1.0-alpha.9.jar"
       ],
       "distribution": "direct"
     },
@@ -2167,6 +2167,20 @@
       },
       "sources": [
         "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.40/milady_drinks-neoforge-1.21.1-0.1.0-alpha.40.jar"
+      ],
+      "distribution": "direct"
+    },
+    {
+      "id": "milady-library-assets",
+      "name": "Milady Library Assets",
+      "dest": "config/netspi_extras/resourcepacks/milady-library-assets.zip",
+      "side": "client",
+      "upstream_hash": {
+        "algorithm": "sha512",
+        "value": "64ac6b9e474dd82d7b406fcebd9ab36b8fa40d2b8213cfec9341f3f4ad7ceb5d69289e6504993969659ef928bc90743bc36d143c73ba266dbe36a483f4eea5a6"
+      },
+      "sources": [
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-library-1.0.0/milady-library-assets.zip"
       ],
       "distribution": "direct"
     },
@@ -2434,7 +2448,7 @@
     },
     {
       "id": "neo-blahaj",
-      "name": "Neo-Bl\u00e5haj",
+      "name": "Neo-Blåhaj",
       "dest": "mods/blahaj-neoforge-1.21.1-2.0.2.jar",
       "side": "both",
       "upstream_hash": {
@@ -2968,7 +2982,7 @@
     },
     {
       "id": "seasonal-decorations",
-      "name": "[\ud83c\udf84] Seasonal Decorations",
+      "name": "[🎄] Seasonal Decorations",
       "dest": "mods/seasonal_decorations-1.0612-neoforge-1.21.1.jar",
       "side": "both",
       "upstream_hash": {
@@ -3118,7 +3132,7 @@
     },
     {
       "id": "snow-real-magic",
-      "name": "Snow! Real Magic! \u26c4 (Neo/Forge)",
+      "name": "Snow! Real Magic! ⛄ (Neo/Forge)",
       "dest": "mods/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar",
       "side": "both",
       "upstream_hash": {
@@ -3329,28 +3343,28 @@
     {
       "id": "system-milady",
       "name": "System Milady",
-      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.36.jar",
+      "dest": "mods/system_milady-neoforge-1.21.1-0.1.0-alpha.37.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "84ab749794ef519249dcd4e20bf9288bd4b26688b755ef1fe66637161ee54e36557f5219cbac9ad5225dba4ecc77e4466ff8a813389dc7643f1c1e0628532aca"
+        "value": "717c2da093e7d62bd6653b264cae4200a61714f2a6dbf8fec4cd8417cee092b65d1c6c951ec5c1d4753010c402fbc7b3891402ee2bb2ec1af388acb4d39f8368"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.36/system_milady-neoforge-1.21.1-0.1.0-alpha.36.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.37/system_milady-neoforge-1.21.1-0.1.0-alpha.37.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "system-milady-crowd",
       "name": "System Milady Crowd",
-      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.36.jar",
+      "dest": "mods/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.37.jar",
       "side": "server",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "549e09d46f802a991e8ab5aa124cbff95fe236f6d991f84deab13124f2b3e4e9c102c84376dd9502614bd26a67babdae195add0b16ff8176ddb0efb9a44021ee"
+        "value": "6c4626dbf51a690cbc8ae88208fc2f8c424b3d3d3a729d77b724bf45b7b4a459b6c082f02fc544980ec77d4369bc87ce6e1f4231209824f93a4f46b20c1a0fa7"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.36/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.36.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/system-milady-0.1.0-alpha.37/system_milady_crowd-neoforge-1.21.1-0.1.0-alpha.37.jar"
       ],
       "distribution": "direct"
     },
@@ -3655,9 +3669,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "cdb2fe43be2af8555043cfe576d03cbd406b974b2c4f4d62e8a630f38ff0ac91",
-    "size": 13954195,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/cdb2fe43be2af8555043cfe576d03cbd406b974b2c4f4d62e8a630f38ff0ac91.zip"
+    "sha256": "03bd49ad0304ae41ff9d2731f421d1a06e43df71f142d7eea31125bcc007d10b",
+    "size": 13959429,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/03bd49ad0304ae41ff9d2731f421d1a06e43df71f142d7eea31125bcc007d10b.zip"
   },
   "override_files": [
     {
@@ -3853,6 +3867,13 @@
       "path": "config/netspi_extras.json",
       "sha256": "3a9c7a557a01bb21b59549f5c50f6aea2afe16d2778b4fb5aae98c74a55eb333",
       "size": 735,
+      "side": "both",
+      "policy": "track"
+    },
+    {
+      "path": "config/netspi_extras/datapacks/milady-library-data.zip",
+      "sha256": "5915c5d0527068fc52f1bd85e08cf1dd15e2d26f8095320ac4ba031230fd8946",
+      "size": 5964,
       "side": "both",
       "policy": "track"
     },

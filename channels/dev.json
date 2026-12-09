@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 67,
-  "published_at": "2026-12-09T23:28:44.965409+00:00",
-  "pack_version": "1.6.63-ball+dev.ace984c",
-  "manifest_sha256": "0a6b980b5696a7b28fa6faa7ec77ee3f3d8820a2c099cca532a6e5beb297f78a",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/0a6b980b5696a7b28fa6faa7ec77ee3f3d8820a2c099cca532a6e5beb297f78a.json",
+  "seq": 68,
+  "published_at": "2026-12-09T23:32:50.132699600+00:00",
+  "pack_version": "1.6.64-ball+dev.d75c85b",
+  "manifest_sha256": "fb758cd436e6e118a9556f2db3eebccf2c5a774fc20a9f1cb0f1dfadd04f08c1",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/fb758cd436e6e118a9556f2db3eebccf2c5a774fc20a9f1cb0f1dfadd04f08c1.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.19: unified role model with first-class event-date bypass role and streamlined operator commands (1.6.63-ball)"
+  "changelog_summary": "1.6.64-ball: System Milady 0.1.0-alpha.37, Milady Atelier 0.1.0-alpha.9, Milady Library 1.0.0"
 }

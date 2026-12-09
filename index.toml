@@ -113,12 +113,21 @@ file = "config/netspi_extras.json"
 hash = "3a9c7a557a01bb21b59549f5c50f6aea2afe16d2778b4fb5aae98c74a55eb333"
 
 [[files]]
+file = "config/netspi_extras/datapacks/milady-library-data.zip"
+hash = "5915c5d0527068fc52f1bd85e08cf1dd15e2d26f8095320ac4ba031230fd8946"
+
+[[files]]
 file = "config/netspi_extras/datapacks/miladycraft-overrides.zip"
 hash = "ea42428f2917307b156d11d003460152c36a96ef2beef4b6936e715f714750a2"
 
 [[files]]
 file = "config/netspi_extras/resourcepacks/Slightly-Improved-Font-1.1.5.zip"
 hash = "b991537dd86f7dee818d8d059b8beb21d17d606ae797865e0c71b8cc9918c1de"
+
+[[files]]
+file = "config/netspi_extras/resourcepacks/milady-library-assets.pw.toml"
+hash = "42062fbb0c830bcb6922162ca5036ddb7a7bd6fe92c331e06c3e52af7a536754"
+metafile = true
 
 [[files]]
 file = "config/netspi_extras/resourcepacks/netspi.zip"
@@ -911,7 +920,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-atelier.pw.toml"
-hash = "b8315d342bbe1cc8b210925075b935ee4b16e61c51a14e9b54e0d65d20f0f29b"
+hash = "0d5777ddd876f7011033bced3f5d3384c78ce2766bb2305e61b971affdf5194b"
 metafile = true
 
 [[files]]
@@ -1316,12 +1325,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "fbaa431c9212f7501dfb11a4e5983748096644201c4104ec6bb0c6456d0deece"
+hash = "82b9d766dbbf957d4b79cde1b20591d8801ecd249a5a87986661f6be5f5308b1"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "8a734033d342d39fc316c28bcd14c9d2346b1e19970e16d3f1e8ca2c7582cc77"
+hash = "e32d4d34e91fe8bf711401672329054135ab4215222a88bf2dbc3c99b5f73da1"
 metafile = true
 
 [[files]]
