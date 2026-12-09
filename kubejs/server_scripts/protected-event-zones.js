@@ -57,55 +57,107 @@ const $PlayerLoggedIn = Java.loadClass('net.neoforged.neoforge.event.entity.play
 const $PlayerLoggedOut = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerLoggedOutEvent')
 const $PlayerChangedDimension = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerChangedDimensionEvent')
 const $PlayerRespawn = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerRespawnEvent')
+const $ServerChat = Java.loadClass('net.neoforged.neoforge.event.ServerChatEvent')
 
-const $GunShoot = Java.loadClass('com.tacz.guns.api.event.common.GunShootEvent')
-const $GunFire = Java.loadClass('com.tacz.guns.api.event.common.GunFireEvent')
-const $SpellPreCast = Java.loadClass('io.redspace.ironsspellbooks.api.events.SpellPreCastEvent')
+function tryLoadClass(name) {
+  try {
+    return Java.loadClass(name)
+  } catch (err) {
+    return null
+  }
+}
 
-const $BoomboxItem = Java.loadClass('gg.moonflower.etched.common.item.BoomboxItem')
-const $EtchedComponents = Java.loadClass('gg.moonflower.etched.core.registry.EtchedComponents')
-const $PausedComponent = Java.loadClass('gg.moonflower.etched.common.component.PausedComponent')
+const $GunShoot = tryLoadClass('com.tacz.guns.api.event.common.GunShootEvent')
+const $GunFire = tryLoadClass('com.tacz.guns.api.event.common.GunFireEvent')
+const $SpellPreCast = tryLoadClass('io.redspace.ironsspellbooks.api.events.SpellPreCastEvent')
+const $SystemMiladyGovernance = tryLoadClass('dev.virtualonno.systemmilady.neoforge.governance.Governance')
+
+const $BoomboxItem = tryLoadClass('gg.moonflower.etched.common.item.BoomboxItem')
+const $EtchedComponents = tryLoadClass('gg.moonflower.etched.core.registry.EtchedComponents')
+const $PausedComponent = tryLoadClass('gg.moonflower.etched.common.component.PausedComponent')
+const HAS_ETCHED_BOOMBOX = $BoomboxItem != null && $EtchedComponents != null && $PausedComponent != null
 
 const PROTECTED_TEAM_IDS = new Set([
   '9ac96e28-57c1-465b-9d9a-41d584f01c1a'
 ])
+const PROTECTED_DIMENSIONS = new Set([
+  'miladycraft:manor'
+])
+const INLINE_CHAT_SYNTAX = /\[(entity|item|mod|face|tex|show):[^\]]+\]/i
 const BLOCKED_ITEM_NAMESPACES = new Set([
+  'cataclysm',
   'etched',
+  'gamediscs',
   'irons_spellbooks',
   'tacz'
 ])
 const BLOCKED_ITEM_IDS = new Set([
   'another_furniture:service_bell',
+  'gateways:gate_pearl',
+  'horseman:copper_horn',
   'immersive_aircraft:bomb_bay',
   'immersive_aircraft:heavy_crossbow',
   'immersive_aircraft:rotary_cannon',
+  'industrialforegoing:infinity_hammer',
+  'industrialforegoing:infinity_launcher',
+  'industrialforegoing:infinity_nuke',
+  'industrialforegoing:infinity_trident',
+  'industrialforegoing:mycelial_rocket',
+  'mekanism:electric_bow',
+  'mekanism:flamethrower',
   'minecraft:end_crystal',
   'minecraft:respawn_anchor',
   'minecraft:tnt',
   'minecraft:tnt_minecart',
+  'railcraft:whistle_tuner',
   'refurbished_furniture:doorbell',
   'supplementaries:cannonball',
   'supplementaries:flute',
   'supplementaries:slingshot',
-  'supplementaries:spring_launcher'
+  'supplementaries:spring_launcher',
+  'touhou_little_maid:red_fox_scroll',
+  'touhou_little_maid:servant_bell',
+  'touhou_little_maid:white_fox_scroll'
 ])
 const BLOCKED_ITEM_PREFIXES = [
   'supplementaries:bomb',
   'supplementaries:cannon'
 ]
-const BLOCKED_BLOCK_NAMESPACES = new Set(['etched'])
+const BLOCKED_BLOCK_NAMESPACES = new Set([
+  'etched',
+  'gamediscs',
+  'kaleidoscope_doll',
+  'plushies'
+])
 const BLOCKED_BLOCK_IDS = new Set([
   'another_furniture:service_bell',
+  'cc_mb:music_box_block',
+  'computercraft:speaker',
+  'framedblocks:framed_glow_item_frame',
+  'framedblocks:framed_item_frame',
+  'milady_drinks:cocaine_plate',
+  'milady_drinks:drink_display',
   'minecraft:bell',
   'minecraft:jukebox',
   'minecraft:note_block',
   'minecraft:respawn_anchor',
+  'moyai:moyai',
+  'plonk:placed_items',
   'refurbished_furniture:doorbell',
+  'refurbished_furniture:electricity_generator',
+  'refurbished_furniture:lightswitch',
+  'refurbished_furniture:post_box',
+  'refurbished_furniture:television',
+  'refurbished_furniture:toilet',
+  'supplementaries:blackboard',
   'supplementaries:cannon',
-  'supplementaries:speaker_block'
+  'supplementaries:notice_board',
+  'supplementaries:safe',
+  'supplementaries:speaker_block',
+  'supplementaries:spring_launcher'
 ])
-const DISRUPTIVE_ENTITY_NAMESPACES = new Set(['irons_spellbooks', 'tacz'])
-const BLOCKED_DAMAGE_NAMESPACES = new Set(['irons_spellbooks', 'tacz'])
+const DISRUPTIVE_ENTITY_NAMESPACES = new Set(['cataclysm', 'irons_spellbooks', 'tacz'])
+const BLOCKED_DAMAGE_NAMESPACES = new Set(['cataclysm', 'irons_spellbooks', 'tacz'])
 const BLOCKED_DAMAGE_IDS = new Set([
   'minecraft:dragon_breath',
   'minecraft:indirect_magic',
@@ -137,7 +189,39 @@ function isProtectedTeam(team) {
   return team != null && (team.isServerTeam() || PROTECTED_TEAM_IDS.has(String(team.getId())))
 }
 
+function isProtectedRealmDimension(dimensionId) {
+  if (!PROTECTED_DIMENSIONS.has(dimensionId)) {
+    return false
+  }
+  if ($SystemMiladyGovernance == null) {
+    return true
+  }
+  try {
+    const policy = $SystemMiladyGovernance.policy()
+    if (policy == null) {
+      return true
+    }
+    const realmName = policy.realmOf(dimensionId)
+    if (realmName == null || String(realmName) === 'main') {
+      return true
+    }
+    const realm = policy.realm(realmName)
+    if (realm == null) {
+      return true
+    }
+    const rules = realm.rules()
+    // When an operator switches the realm to vanilla (rules == null) or enables PvP for
+    // the Ball finale carnage, lift dimension-wide event-zone protection automatically.
+    return rules != null && !rules.pvp()
+  } catch (err) {
+    return true
+  }
+}
+
 function claimedByProtectedTeam(pos) {
+  if (pos != null && isProtectedRealmDimension(String(pos.dimension().location()))) {
+    return true
+  }
   const api = $FTBChunksAPI.api()
   if (!api.isManagerLoaded()) {
     return false
@@ -378,7 +462,7 @@ function protectExplosion(event) {
 }
 
 function pauseBoombox(stack) {
-  if (itemId(stack) !== BOOMBOX_ID || !$BoomboxItem.hasRecord(stack)) {
+  if (!HAS_ETCHED_BOOMBOX || itemId(stack) !== BOOMBOX_ID || !$BoomboxItem.hasRecord(stack)) {
     return false
   }
 
@@ -392,7 +476,7 @@ function pauseBoombox(stack) {
 }
 
 function pausePlayerBoomboxes(player) {
-  if (!isServerPlayer(player) || hasOperatorBypass(player)) {
+  if (!HAS_ETCHED_BOOMBOX || !isServerPlayer(player) || hasOperatorBypass(player)) {
     return false
   }
 
@@ -427,7 +511,7 @@ function handleProtectedArrival(entity, protectedChunk) {
   } else if (isServerPlayer(entity)) {
     pausePlayerBoomboxes(entity)
     removeHarmfulEffects(entity)
-  } else if (entity instanceof $ItemEntity) {
+  } else if (HAS_ETCHED_BOOMBOX && entity instanceof $ItemEntity) {
     const stack = entity.getItem()
     if (pauseBoombox(stack)) {
       entity.setItem(stack)
@@ -456,7 +540,7 @@ function reconcileLoadedEntities(server) {
         pausePlayerBoomboxes(entity)
         removeHarmfulEffects(entity)
         players++
-      } else if (entity instanceof $ItemEntity) {
+      } else if (HAS_ETCHED_BOOMBOX && entity instanceof $ItemEntity) {
         const stack = entity.getItem()
         if (pauseBoombox(stack)) {
           entity.setItem(stack)
@@ -469,7 +553,7 @@ function reconcileLoadedEntities(server) {
 
 function isRelevantArrival(entity) {
   return isHostile(entity) || isDisruptiveEntity(entity) || isServerPlayer(entity) ||
-    (entity instanceof $ItemEntity && itemId(entity.getItem()) === BOOMBOX_ID)
+    (HAS_ETCHED_BOOMBOX && entity instanceof $ItemEntity && itemId(entity.getItem()) === BOOMBOX_ID)
 }
 
 NativeEvents.onEvent($RightClickItem, event => {
@@ -507,17 +591,23 @@ NativeEvents.onEvent($AttackEntity, event => {
   denyBlockedItem(attackPlayer, attackPlayer.getMainHandItem(), event, false)
 })
 
-NativeEvents.onEvent($GunShoot, event => {
-  denyModAction(event.getShooter(), event)
-})
+if ($GunShoot != null) {
+  NativeEvents.onEvent($GunShoot, event => {
+    denyModAction(event.getShooter(), event)
+  })
+}
 
-NativeEvents.onEvent($GunFire, event => {
-  denyModAction(event.getShooter(), event)
-})
+if ($GunFire != null) {
+  NativeEvents.onEvent($GunFire, event => {
+    denyModAction(event.getShooter(), event)
+  })
+}
 
-NativeEvents.onEvent($SpellPreCast, event => {
-  denyModAction(event.getEntity(), event)
-})
+if ($SpellPreCast != null) {
+  NativeEvents.onEvent($SpellPreCast, event => {
+    denyModAction(event.getEntity(), event)
+  })
+}
 
 NativeEvents.onEvent($IncomingDamage, event => {
   var damageVictim = event.getEntity()
@@ -558,7 +648,7 @@ NativeEvents.onEvent($EntityJoinLevel, event => {
   var joinedEntity = event.getEntity()
   if ((isHostile(joinedEntity) || shouldBlockDisruptiveEntity(joinedEntity)) && isProtectedEntity(joinedEntity)) {
     event.setCanceled(true)
-  } else if (joinedEntity instanceof $ItemEntity &&
+  } else if (HAS_ETCHED_BOOMBOX && joinedEntity instanceof $ItemEntity &&
       itemId(joinedEntity.getItem()) === BOOMBOX_ID && isProtectedEntity(joinedEntity)) {
     var joinedStack = joinedEntity.getItem()
     if (pauseBoombox(joinedStack)) {
@@ -609,8 +699,20 @@ NativeEvents.onEvent($PlayerRespawn, event => {
   }
 })
 
+NativeEvents.onEvent($ServerChat, event => {
+  var chatPlayer = event.getPlayer()
+  if (chatPlayer == null || hasOperatorBypass(chatPlayer)) {
+    return
+  }
+  var raw = event.getRawText()
+  if (raw != null && INLINE_CHAT_SYNTAX.test(String(raw)) && isProtectedEntity(chatPlayer)) {
+    event.setCanceled(true)
+    notifyBlocked(chatPlayer)
+  }
+})
+
 ServerEvents.commandRegistry(event => {
-  event.register($Commands.literal('minetiger_event_zone_reconcile')
+  event.register($Commands.literal('smoothstone_event_zone_reconcile')
     .requires(source => source.hasPermission(4))
     .executes(context => {
       var reconcileSource = context.getSource()

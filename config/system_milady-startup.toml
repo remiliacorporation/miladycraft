@@ -204,6 +204,12 @@
 	#Permanent default datapack function governance rules applied on server start whenever a world's
 	#<world>/systemmilady/governance.json does not explicitly override that pattern.
 	defaultFunctionRules = ["incendium:* = when-dimension-occupied minecraft:the_nether"]
+	#Default claim-mod governance rules used as a read-only fallback beneath <world>/systemmilady/governance.json.
+	defaultClaimRules = ["realm:manor = claiming=deny,force-loading=deny,mods=ftbchunks,admin-bypass=true"]
+	#Allow players to eat food and consumables even when their hunger bar is full (roleplay).
+	infiniteEating = true
+	#Disable hunger drain altogether so players can sprint infinitely without starving.
+	disableHunger = true
 
 #Day/night cycle length and complex weather controls (replaces BetterDays without client sky flicker).
 #Miladycraft default: 2x day length (20 min) + 1x night length (10 min) = 2/3 day, 1/3 night.

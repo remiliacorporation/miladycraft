@@ -27,7 +27,7 @@
 	# Setting this to 0 disables long-range tracking.
 	# Default: 20
 	# Range: 0 ~ 2147483647
-	long_range_tracker_interval: 20
+	long_range_tracker_interval: 0
 	
 	# Requires you to claim chunks in order to edit and interact with blocks
 	# Default: false
@@ -58,7 +58,7 @@
 	claiming: {
 		# Dimension ID's where chunks may not be claimed. Add "minecraft:the_end" to this list if you want to disable chunk claiming in The End, or "othermod:*" to disable chunk claiming in *all* dimensions added by "othermod"
 		# Default: []
-		claim_dimension_blacklist: [ ]
+		claim_dimension_blacklist: ["miladycraft:manor"]
 		
 		# Dimension ID's where chunks may be claimed. If non-empty, chunks may be claimed *only* in these dimensions (and the dimension is not in "claim_dimension_blacklist"). Same syntax as for "claim_dimension_blacklist".
 		# Default: []
@@ -206,6 +206,6 @@
 		
 		# Allow players to share waypoints with the entire server.
 		# Default: true
-		waypoint_sharing_server: true
+		waypoint_sharing_server: false
 	}
 }
