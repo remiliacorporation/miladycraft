@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 54,
-  "published_at": "2026-12-09T21:53:51.157225+00:00",
-  "pack_version": "1.6.54-ball",
-  "manifest_sha256": "20ca8a7d478e97bc25af7e61dfe99ee758a6f28aaf3cbc308883c6cd81923fa0",
-  "manifest_url": "https://update.miladycraft.net/manifests/20ca8a7d478e97bc25af7e61dfe99ee758a6f28aaf3cbc308883c6cd81923fa0.json",
+  "seq": 55,
+  "published_at": "2026-12-09T21:56:24.462281400+00:00",
+  "pack_version": "1.6.55-ball",
+  "manifest_sha256": "8d41be2eb99694e39bc41328c0563586e7754cc6e9cf2bcdeba96b64b07bfd33",
+  "manifest_url": "https://update.miladycraft.net/manifests/8d41be2eb99694e39bc41328c0563586e7754cc6e9cf2bcdeba96b64b07bfd33.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.17 (Ball gate refinements, Staff and Admin link bypass alignment, System Milady live dashboard integration, and operator command cleanup) and System Milady to 0.1.0-alpha.34 (active profile and realm routing in /symi) (1.6.54-ball)"
+  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.36: outline-free JAPPA 1.21 redesign of Candyflip, Kittyflip, Crossfade, Speedball, Overdrive, diagonal-crayon Wax Chroma, and tapered turned-tip Weed Joint (1.6.55-ball)"
 }
