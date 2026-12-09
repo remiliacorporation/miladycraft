@@ -1038,7 +1038,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "b8aff5853da7b3ada887ad6243e18a7e6981fe13b573828e52a97fec23f00896"
+hash = "4ce64abba4d7547cd1b9577e8572b12b45866ac88ba143e54cfe53bf3a257948"
 metafile = true
 
 [[files]]
@@ -1268,7 +1268,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "a5766d3a608eb8bc6b9fd60bb136bb89bde7c28a3590a6159095327c5194b19e"
+hash = "92813b364aa36db8b37fc6f21b40a7cf11b767fcc63bcec244d16b177e26ba84"
 metafile = true
 
 [[files]]
