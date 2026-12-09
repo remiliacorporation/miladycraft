@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 33,
-  "published_at": "2026-12-09T16:48:12.100682300+00:00",
-  "pack_version": "1.6.33-ball",
-  "manifest_sha256": "5adeb119e126cbe7f92c46b5745501ab2a1bec70dfcbcddcaf1dd55f7812d6fe",
-  "manifest_url": "https://update.miladycraft.net/manifests/5adeb119e126cbe7f92c46b5745501ab2a1bec70dfcbcddcaf1dd55f7812d6fe.json",
+  "seq": 34,
+  "published_at": "2026-12-09T16:50:47.731556400+00:00",
+  "pack_version": "1.6.34-ball",
+  "manifest_sha256": "96b1a2ef805dac7104559884ea5325143d24486d1f46b86472a3d072877d76d6",
+  "manifest_url": "https://update.miladycraft.net/manifests/96b1a2ef805dac7104559884ea5325143d24486d1f46b86472a3d072877d76d6.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Scale Milady Move and Milady Musings to 0.1.0-alpha.3 for 500-player Ball Event with continuous real-life typing speed scaling and 2-pass batched overlays (1.6.33-ball)"
+  "changelog_summary": "Ship Netspi 1.21.1 UI resource pack, 443 Milady Tips, and Netspi Extras 0.1.0 replacing Polytone (1.6.34-ball)"
 }
