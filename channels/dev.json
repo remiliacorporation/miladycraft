@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 68,
-  "published_at": "2026-12-09T23:32:50.132699600+00:00",
-  "pack_version": "1.6.64-ball+dev.d75c85b",
-  "manifest_sha256": "fb758cd436e6e118a9556f2db3eebccf2c5a774fc20a9f1cb0f1dfadd04f08c1",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/fb758cd436e6e118a9556f2db3eebccf2c5a774fc20a9f1cb0f1dfadd04f08c1.json",
+  "seq": 69,
+  "published_at": "2026-12-09T23:34:29.287404300+00:00",
+  "pack_version": "1.6.65-ball+dev.0b0ff9d",
+  "manifest_sha256": "5e8fe070641cd6b3e12cd742e30b6b6260988fe0fef5f94c74e6897705ea1389",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/5e8fe070641cd6b3e12cd742e30b6b6260988fe0fef5f94c74e6897705ea1389.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.64-ball: System Milady 0.1.0-alpha.37, Milady Atelier 0.1.0-alpha.9, Milady Library 1.0.0"
+  "changelog_summary": "1.6.65-ball: Milady Drinks 0.1.0-alpha.41 (redesigned sapphire-gold shrinking pill & smiley Euro-press mdma)"
 }
