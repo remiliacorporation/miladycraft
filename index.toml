@@ -782,6 +782,11 @@ hash = "b6ee52c4a7eaa1ad846c4dcce729db45bfc158fb278b6e0d14620122e93dea6b"
 metafile = true
 
 [[files]]
+file = "mods/fragged.pw.toml"
+hash = "567dc07068f2bd65d07958b682aa90b564631c0426bc98ca7716cf530d71899d"
+metafile = true
+
+[[files]]
 file = "mods/framedblocks.pw.toml"
 hash = "be4d309355c854d8b20aa36276f134270a5c4c1abe6cac955b41deabf83cecb3"
 metafile = true

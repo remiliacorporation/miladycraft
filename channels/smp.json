@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 31,
-  "published_at": "2026-12-09T15:50:27.139153400+00:00",
-  "pack_version": "1.6.31-ball",
-  "manifest_sha256": "a0370163de56df5b017fbb5368b99be9ce236f5fd2b1764df94c34eda177a321",
-  "manifest_url": "https://update.miladycraft.net/manifests/a0370163de56df5b017fbb5368b99be9ce236f5fd2b1764df94c34eda177a321.json",
+  "seq": 32,
+  "published_at": "2026-12-09T15:54:02.063543500+00:00",
+  "pack_version": "1.6.32-ball",
+  "manifest_sha256": "889570bade4e6e54546a4da30f882d0704ae2cb91e5a7d441631fb09bd020f8c",
+  "manifest_url": "https://update.miladycraft.net/manifests/889570bade4e6e54546a4da30f882d0704ae2cb91e5a7d441631fb09bd020f8c.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Musings to 0.1.0-alpha.2 (eye-height translucent Vanilla GUIs & reactive chat box, zero overhead icons, upright AFK doze variants with blue Minecraft-font Z particles) (1.6.31-ball)"
+  "changelog_summary": "Add Fragged 2.0.0 (Quake-style TaCZ 1.2.0 gun kill messages, collateral/trade/arena callouts, and /fragged gun-game commands) (1.6.32-ball)"
 }
