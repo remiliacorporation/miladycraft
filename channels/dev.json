@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 61,
-  "published_at": "2026-12-09T22:04:29.811411900+00:00",
-  "pack_version": "1.6.57-ball+dev.57e3697",
-  "manifest_sha256": "cb665b03013b7a12e1dfb1b04fc3d24a36ad4ebf75a32c929d51b82ece131b3d",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/cb665b03013b7a12e1dfb1b04fc3d24a36ad4ebf75a32c929d51b82ece131b3d.json",
+  "seq": 62,
+  "published_at": "2026-12-09T22:25:15.849166700+00:00",
+  "pack_version": "1.6.58-ball+dev.09f6393",
+  "manifest_sha256": "38c5e98ee4761acbebf9c187d071f17e7b33c176d1af3699865028a6739b27ca",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/38c5e98ee4761acbebf9c187d071f17e7b33c176d1af3699865028a6739b27ca.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.37: restore electric-vortex Overdrive icon, align Kittyflip with Dissociative Float orb-and-band sentiment in rose-gold chrome, and boost parent-palette contrast across Candyflip, Speedball, Crossfade, and Wax Chroma (1.6.57-ball)"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.12: 1:1 Java JAPPA 64x64 decks and 32x32 held models, redesigned Netspi Cyber, Carbon Stealth, and Royal Gold decks, and pure vanilla HUD without REG/FWD pills (1.6.58-ball)"
 }
