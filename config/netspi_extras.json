@@ -1,0 +1,23 @@
+{
+  "load_resource_packs": true,
+  "load_data_packs": true,
+  "resource_pack_dirs": [
+    "config/netspi_extras/resourcepacks",
+    "config/openloader/packs"
+  ],
+  "data_pack_dirs": [
+    "config/netspi_extras/datapacks",
+    "config/paxi/datapacks"
+  ],
+  "pack_order": [
+    "miladycraft-title.zip",
+    "Slightly-Improved-Font-1.1.5.zip",
+    "netspi.zip"
+  ],
+  "optional_packs": [],
+  "disabled_packs": [],
+  "create_default_dirs": true,
+  "enable_chat_colors": true,
+  "enable_custom_loading_screen": true,
+  "enable_splash_wrapping": true
+}

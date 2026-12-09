@@ -109,20 +109,20 @@ file = "config/neruina.json"
 hash = "e5d4786d307a7b2de37d94893bc3106207cd8012da8222ce91edfd4de45523e6"
 
 [[files]]
-file = "config/openloader/options.json"
-hash = "2edc0a631f0369e7e30a949421855c70d14df6adddd6d4b5c7107e44e5fda955"
+file = "config/netspi_extras.json"
+hash = "dd8ea092d6e61dcd6e4d733cfa36dbddf433e69d91803777407704cd5f4b3f7a"
 
 [[files]]
-file = "config/openloader/packs/Slightly-Improved-Font-1.1.5.zip"
+file = "config/netspi_extras/resourcepacks/Slightly-Improved-Font-1.1.5.zip"
 hash = "b991537dd86f7dee818d8d059b8beb21d17d606ae797865e0c71b8cc9918c1de"
 
 [[files]]
-file = "config/openloader/packs/miladycraft-title.zip"
+file = "config/netspi_extras/resourcepacks/miladycraft-title.zip"
 hash = "f0b08e1a18331af32b924a1f2088964252167843a9d1a66bebbcee73291981e6"
 
 [[files]]
-file = "config/openloader/packs/netspi.zip"
-hash = "af98a0c608ed538bd6a3db1673db0ec0f901c80f04b656b04f566b2fb2ec7cbe"
+file = "config/netspi_extras/resourcepacks/netspi.zip"
+hash = "58d8f7a9507fa5a08b085d3f8a634f7f8f009b3b510693a9b3c112877c99fa33"
 
 [[files]]
 file = "config/recolouredtooltips.json"
@@ -1164,7 +1164,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-extras.pw.toml"
-hash = "4d6c1cdb820b5e4ee3b3c5bbca064f04edfe3b716bdc13d1d728eb39d4641c57"
+hash = "bf70eb22d213aa065efd54267dab1c937b071a7cb38e6f05b943116f5df40829"
 metafile = true
 
 [[files]]
@@ -1215,11 +1215,6 @@ metafile = true
 [[files]]
 file = "mods/octo-lib.pw.toml"
 hash = "4f38a1932a493c7b100f13356c65bf1cc4d43e4cb3430d428202452d1d5800a0"
-metafile = true
-
-[[files]]
-file = "mods/open-loader.pw.toml"
-hash = "a1d44e226b57ca9d8dc4129d1e9c4a3def96bf677c432f9b6d897085030e434f"
 metafile = true
 
 [[files]]
