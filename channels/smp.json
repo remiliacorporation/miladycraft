@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 63,
-  "published_at": "2026-12-09T23:28:43.647835+00:00",
-  "pack_version": "1.6.63-ball",
-  "manifest_sha256": "d5624223d226545f8e5209050c31ce9d4df8fc2491d104e3eee7f00d60a28771",
-  "manifest_url": "https://update.miladycraft.net/manifests/d5624223d226545f8e5209050c31ce9d4df8fc2491d104e3eee7f00d60a28771.json",
+  "seq": 64,
+  "published_at": "2026-12-09T23:35:49.121727400+00:00",
+  "pack_version": "1.6.65-ball",
+  "manifest_sha256": "288bff46d5e7d75ec502e7aa31dcc9aa8b1620acf025bc73f254b59143afbb98",
+  "manifest_url": "https://update.miladycraft.net/manifests/288bff46d5e7d75ec502e7aa31dcc9aa8b1620acf025bc73f254b59143afbb98.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.19: unified role model with first-class event-date bypass role and streamlined operator commands (1.6.63-ball)"
+  "changelog_summary": "1.6.65-ball: Milady Drinks 0.1.0-alpha.41 (redesigned sapphire-gold shrinking pill & smiley Euro-press mdma), System Milady 0.1.0-alpha.37, Milady Atelier 0.1.0-alpha.9, Milady Library 1.0.0, RemiNET Connect 0.1.0-alpha.19"
 }
