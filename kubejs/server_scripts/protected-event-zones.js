@@ -72,6 +72,14 @@ const $GunFire = tryLoadClass('com.tacz.guns.api.event.common.GunFireEvent')
 const $SpellPreCast = tryLoadClass('io.redspace.ironsspellbooks.api.events.SpellPreCastEvent')
 const $SystemMiladyGovernance = tryLoadClass('dev.virtualonno.systemmilady.neoforge.governance.Governance')
 
+const CARNAGE_DAMAGE_IDS = new Set([
+  'milady_atelier:nuclear_blast',
+  'milady_atelier:radiation_sickness'
+])
+const CARNAGE_EFFECT_IDS = new Set([
+  'milady_atelier:irradiated'
+])
+
 const $BoomboxItem = tryLoadClass('gg.moonflower.etched.common.item.BoomboxItem')
 const $EtchedComponents = tryLoadClass('gg.moonflower.etched.core.registry.EtchedComponents')
 const $PausedComponent = tryLoadClass('gg.moonflower.etched.common.component.PausedComponent')
@@ -87,7 +95,6 @@ const INLINE_CHAT_SYNTAX = /\[(entity|item|mod|face|tex|show):[^\]]+\]/i
 const BLOCKED_ITEM_NAMESPACES = new Set([
   'cataclysm',
   'etched',
-  'gamediscs',
   'irons_spellbooks',
   'tacz'
 ])
@@ -114,47 +121,29 @@ const BLOCKED_ITEM_IDS = new Set([
   'supplementaries:cannonball',
   'supplementaries:flute',
   'supplementaries:slingshot',
-  'supplementaries:spring_launcher',
   'touhou_little_maid:red_fox_scroll',
   'touhou_little_maid:servant_bell',
   'touhou_little_maid:white_fox_scroll'
 ])
 const BLOCKED_ITEM_PREFIXES = [
-  'supplementaries:bomb',
-  'supplementaries:cannon'
+  'supplementaries:bomb'
 ]
 const BLOCKED_BLOCK_NAMESPACES = new Set([
-  'etched',
-  'gamediscs',
-  'kaleidoscope_doll',
-  'plushies'
+  'etched'
 ])
 const BLOCKED_BLOCK_IDS = new Set([
   'another_furniture:service_bell',
   'cc_mb:music_box_block',
   'computercraft:speaker',
-  'framedblocks:framed_glow_item_frame',
-  'framedblocks:framed_item_frame',
-  'milady_drinks:cocaine_plate',
-  'milady_drinks:drink_display',
   'minecraft:bell',
   'minecraft:jukebox',
   'minecraft:note_block',
   'minecraft:respawn_anchor',
-  'moyai:moyai',
-  'plonk:placed_items',
   'refurbished_furniture:doorbell',
   'refurbished_furniture:electricity_generator',
   'refurbished_furniture:lightswitch',
   'refurbished_furniture:post_box',
-  'refurbished_furniture:television',
-  'refurbished_furniture:toilet',
-  'supplementaries:blackboard',
-  'supplementaries:cannon',
-  'supplementaries:notice_board',
-  'supplementaries:safe',
-  'supplementaries:speaker_block',
-  'supplementaries:spring_launcher'
+  'supplementaries:speaker_block'
 ])
 const DISRUPTIVE_ENTITY_NAMESPACES = new Set(['cataclysm', 'irons_spellbooks', 'tacz'])
 const BLOCKED_DAMAGE_NAMESPACES = new Set(['cataclysm', 'irons_spellbooks', 'tacz'])
@@ -343,9 +332,31 @@ function denyBlockedItem(player, stack, event, hasCancellationResult) {
   notifyBlocked(player)
 }
 
+function isLiveAllowedBySystemMilady(level, blockIdText) {
+  if ($SystemMiladyGovernance == null || level == null || !blockIdText) {
+    return false
+  }
+  try {
+    const policy = $SystemMiladyGovernance.policy()
+    if (policy == null) {
+      return false
+    }
+    const realmName = policy.realmOf(String(level.dimension.location()))
+    const realm = realmName != null ? policy.realm(realmName) : null
+    const rules = realm != null ? realm.rules() : null
+    return rules != null && rules.matchesBlockAllow(blockIdText)
+  } catch (err) {
+    return false
+  }
+}
+
 function denyBlockedBlock(player, level, pos, event) {
   // As with items, avoid the claim lookup for nearly all block interactions.
   if (!isBlockedBlock(level, pos) || hasOperatorBypass(player) || !isProtectedEntity(player)) {
+    return
+  }
+  const blockIdText = $BuiltInRegistries.BLOCK.getKey(level.getBlockState(pos).getBlock()).toString()
+  if (isLiveAllowedBySystemMilady(level, blockIdText)) {
     return
   }
 
@@ -401,8 +412,17 @@ function shouldBlockDisruptiveEntity(entity) {
   return isDisruptiveEntity(entity) && !hasOperatorBypass(disruptiveEntityOwner(entity))
 }
 
+function isCarnageEffect(instance) {
+  if (instance == null) {
+    return false
+  }
+  const key = instance.getEffect().unwrapKey()
+  return key.isPresent() && CARNAGE_EFFECT_IDS.has(key.get().location().toString())
+}
+
 function isHarmfulEffect(instance) {
-  return instance != null && instance.getEffect().value().getCategory() === $MobEffectCategory.HARMFUL
+  return instance != null && !isCarnageEffect(instance) &&
+    instance.getEffect().value().getCategory() === $MobEffectCategory.HARMFUL
 }
 
 function removeHarmfulEffects(player) {
@@ -616,6 +636,10 @@ NativeEvents.onEvent($IncomingDamage, event => {
   }
 
   var damageSource = event.getSource()
+  var dmgId = damageTypeId(damageSource)
+  if (dmgId != null && CARNAGE_DAMAGE_IDS.has(dmgId.toString())) {
+    return
+  }
   var damageAttacker = damageSource.getActual()
   var damagePlayer = damagingPlayer(damageSource)
   var protectedDamageVictim = isProtectedEntity(damageVictim)
