@@ -19,5 +19,13 @@
   "create_default_dirs": true,
   "enable_chat_colors": true,
   "enable_custom_loading_screen": true,
-  "enable_splash_wrapping": true
+  "enable_splash_wrapping": true,
+  "resolution_scaler": {
+    "enabled": true,
+    "render_scale": 1.0,
+    "upscale_filter": "linear",
+    "retina_mode": "smart_world_scale",
+    "hires_screenshot_scale": 2.0,
+    "show_options_button": true
+  }
 }

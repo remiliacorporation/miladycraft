@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.45-ball+dev.d02e45e",
+  "version": "1.6.46-ball+dev.9879849",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2175,14 +2175,14 @@
     {
       "id": "milady-dance",
       "name": "Milady Dance",
-      "dest": "mods/milady_dance-neoforge-1.21.1-0.1.0-alpha.20.jar",
+      "dest": "mods/milady_dance-neoforge-1.21.1-0.1.0-alpha.21.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "729302052d443e172f9fa43c4cd7e17b52516e2635235078a6b5751d74eaa6cec24fbff1f7bca1ad1c614471b98df93b305e789e99c6a79da9ba0983e4a0e5df"
+        "value": "2697736178387c6272110afc192683da1b93391bcd5115ce16d75f465ad454f3cc3c50ebd3e74c957d8e57b12ac1333dc3b62511a500dcec4564aff5c3bcae24"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-dance-v0.1.0-alpha.20/milady_dance-neoforge-1.21.1-0.1.0-alpha.20.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-dance-v0.1.0-alpha.21/milady_dance-neoforge-1.21.1-0.1.0-alpha.21.jar"
       ],
       "distribution": "direct"
     },
@@ -2217,14 +2217,14 @@
     {
       "id": "milady-musings",
       "name": "Milady Musings",
-      "dest": "mods/milady_musings-neoforge-1.21.1-0.1.0-alpha.6.jar",
+      "dest": "mods/milady_musings-neoforge-1.21.1-0.1.0-alpha.7.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "e54aea9950d147cd5b787c4076100f2a01155f380bf3fa1deba632b2b04e9fb95cb9c1145d144fdae84993bc62814323a78c7cf7d6ebf4982b3ae112dd82a067"
+        "value": "0c8a9835822185e24182bbc6f253aaff09e944d3e235d694c7cf793bd782234761a2e63c268cf0b448162a487595629063e481e049c134c094fd0dc7e3577115"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.6/milady_musings-neoforge-1.21.1-0.1.0-alpha.6.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.7/milady_musings-neoforge-1.21.1-0.1.0-alpha.7.jar"
       ],
       "distribution": "direct"
     },
@@ -2495,14 +2495,14 @@
     {
       "id": "netspi-extras",
       "name": "Netspi Extras",
-      "dest": "mods/netspi_extras-neoforge-1.21.1-0.2.0.jar",
+      "dest": "mods/netspi_extras-neoforge-1.21.1-0.3.0.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "b7f281566fb45587ead2cc765e48e30b9acb48808904500ade95a310eb0227d69411ecdd4bc12f3fa80209c1b681cef49d732ac585cb61d7c50946d374ecbf63"
+        "value": "a835ffbbe6ef128ac3258061e730addd9cda01b941b7e493b0e5366b22f309d67609e99535f662213d1a5095e78898ec592f3e06fc25a0486822053595d2e863"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.2.0/netspi_extras-neoforge-1.21.1-0.2.0.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.3.0/netspi_extras-neoforge-1.21.1-0.3.0.jar"
       ],
       "distribution": "direct"
     },
@@ -3715,9 +3715,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "6fba9efa4ea38b21de39a26b7ae8ea4fc9032fdfda9007fad4d9a4630c0a0566",
-    "size": 13972528,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/6fba9efa4ea38b21de39a26b7ae8ea4fc9032fdfda9007fad4d9a4630c0a0566.zip"
+    "sha256": "81424f5bbb23d667a074bccc7430b56780a7bb1bc5f71b443b1a1070f6390a68",
+    "size": 13973666,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/81424f5bbb23d667a074bccc7430b56780a7bb1bc5f71b443b1a1070f6390a68.zip"
   },
   "override_files": [
     {
@@ -3911,8 +3911,8 @@
     },
     {
       "path": "config/netspi_extras.json",
-      "sha256": "dd8ea092d6e61dcd6e4d733cfa36dbddf433e69d91803777407704cd5f4b3f7a",
-      "size": 549,
+      "sha256": "2d2b49c6b8b78613c72376769520c3d5ce48ee125bd489c450eaacf8fef5d38c",
+      "size": 764,
       "side": "both",
       "policy": "track"
     },
@@ -3932,8 +3932,8 @@
     },
     {
       "path": "config/netspi_extras/resourcepacks/netspi.zip",
-      "sha256": "58d8f7a9507fa5a08b085d3f8a634f7f8f009b3b510693a9b3c112877c99fa33",
-      "size": 2021516,
+      "sha256": "95eb9efc53924908b8a2d91b4bb8a3856a483a6eb0ddbb5c608cf8a394dff5c3",
+      "size": 2024976,
       "side": "both",
       "policy": "track"
     },

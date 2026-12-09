@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 49,
-  "published_at": "2026-12-09T19:34:25.100452400+00:00",
-  "pack_version": "1.6.45-ball+dev.d02e45e",
-  "manifest_sha256": "ef394fa968f1cd4410b8c5362a9ce46ca8617d708c35e039956b2fa2ae012bea",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/ef394fa968f1cd4410b8c5362a9ce46ca8617d708c35e039956b2fa2ae012bea.json",
+  "seq": 50,
+  "published_at": "2026-12-09T19:37:43.512698400+00:00",
+  "pack_version": "1.6.46-ball+dev.9879849",
+  "manifest_sha256": "cd1fddf5ee3d415ef15acb11a7122ede33bbece354ffe3c54aa3e28d496a4ed1",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/cd1fddf5ee3d415ef15acb11a7122ede33bbece354ffe3c54aa3e28d496a4ed1.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.32: studio + Nano Banana 3 art synthesis for mdma, shrinking_pill, giant_growth_potion (2D + crystal Florence 3D flask), depressant_drift, and nitrite_rush (1.6.45-ball)"
+  "changelog_summary": "Update Netspi Extras to 0.3.0 (decoupled 3D resolution scaler with macOS Retina HiDPI support), Milady Dance to 0.1.0-alpha.21 (resource-pack-driven emote wheel + 9-slice dropdown), Milady Musings to 0.1.0-alpha.7 (textured 9-slice chat bar), and refreshed netspi.zip (1.6.46-ball)"
 }
