@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 58,
-  "published_at": "2026-12-09T21:39:54.195877+00:00",
-  "pack_version": "1.6.54-ball+dev.ea39cde",
-  "manifest_sha256": "bd39ac1e2fd7e210a0b701f997db22350a3f4c6a6af284b7d807c10c09a9b7fe",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/bd39ac1e2fd7e210a0b701f997db22350a3f4c6a6af284b7d807c10c09a9b7fe.json",
+  "seq": 59,
+  "published_at": "2026-12-09T21:53:52.378400+00:00",
+  "pack_version": "1.6.54-ball+dev.ee1cd89",
+  "manifest_sha256": "a1baee9cbdd0df024922b3d3a10f81017ae36124b553ffe16765a2d3fe0ea7fa",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/a1baee9cbdd0df024922b3d3a10f81017ae36124b553ffe16765a2d3fe0ea7fa.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.16 (Ball singles role rendered grey across chat, tab, and nameplates; canonical 4-phase event state machine off/dates/singles/strict; Staff & Admin link bypass fix; System Milady bridge; aligned operator commands) and System Milady to 0.1.0-alpha.34 (active profile & realm routing in /symi) (1.6.54-ball)"
+  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.17 (Ball gate refinements, Staff and Admin link bypass alignment, System Milady live dashboard integration, and operator command cleanup) and System Milady to 0.1.0-alpha.34 (active profile and realm routing in /symi) (1.6.54-ball)"
 }
