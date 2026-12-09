@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 26,
-  "published_at": "2026-12-09T01:15:04.505149+00:00",
-  "pack_version": "1.6.26-ball",
-  "manifest_sha256": "7b7795ff644bb696bb03a9d70134c9036a30793f81be2ba10116c97a9accfe08",
-  "manifest_url": "https://update.miladycraft.net/manifests/7b7795ff644bb696bb03a9d70134c9036a30793f81be2ba10116c97a9accfe08.json",
+  "seq": 27,
+  "published_at": "2026-12-09T01:19:18.616544+00:00",
+  "pack_version": "1.6.27-ball",
+  "manifest_sha256": "51b6764847f6d16439ce7adfd8c78dec336db5375d2fad844a8a3eb08ba2f63a",
+  "manifest_url": "https://update.miladycraft.net/manifests/51b6764847f6d16439ce7adfd8c78dec336db5375d2fad844a8a3eb08ba2f63a.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Atelier to 0.1.0-alpha.5 (Remilia Smiley outline firework, zero-bloat nuclear bomb setup, and 6-face Detonator Attachment + Remote Detonator redstone/detonation trigger) (1.6.26-ball)"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.3 (authentic 1:1 Java Edition 16px/block skateboard model & entity textures, bold 15x15 hotbar icon, and nonintrusive /xtreme weekly & all-time combo leaderboard) (1.6.27-ball)"
 }
