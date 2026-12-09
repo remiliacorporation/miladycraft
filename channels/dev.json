@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 56,
-  "published_at": "2026-12-09T21:30:32.163877800+00:00",
-  "pack_version": "1.6.52-ball+dev.36e1c20",
-  "manifest_sha256": "334de0bb5fedfd9eb9307e0c700040271122ab88e9c3e9ee10298ea4dc985be8",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/334de0bb5fedfd9eb9307e0c700040271122ab88e9c3e9ee10298ea4dc985be8.json",
+  "seq": 57,
+  "published_at": "2026-12-09T21:35:45.546617+00:00",
+  "pack_version": "1.6.52-ball+dev.reminet16",
+  "manifest_sha256": "28ec3cfab8faf81629f6a5f0719dbb612df44f22900ebb0043a52f83fcb335c1",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/28ec3cfab8faf81629f6a5f0719dbb612df44f22900ebb0043a52f83fcb335c1.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.10: per-style 16x16 icons and 128x128 deck/skate textures, 3D beveled Skate Wax, physically modeled spatial audio across 34 clips, redesigned Trick Book UI with live style cards, HUD spin spotter & balance bands (1.6.52-ball)"
+  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.16 (Ball singles role in grey across chat/tab/nameplates, canonical 4-phase event state machine, Staff/Admin link bypass fix, System Milady bridge, aligned commands) and System Milady to 0.1.0-alpha.34 (profile & realm routing in /symi)"
 }
