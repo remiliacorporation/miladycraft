@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 51,
-  "published_at": "2026-12-09T20:14:14.893695700+00:00",
-  "pack_version": "1.6.47-ball+dev.9d8f755",
-  "manifest_sha256": "39a7052ab7a4fb86ad36e39258dac23b2ce3b23eb255209b5162015ce9f94a96",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/39a7052ab7a4fb86ad36e39258dac23b2ce3b23eb255209b5162015ce9f94a96.json",
+  "seq": 52,
+  "published_at": "2026-12-09T20:15:34.202507600+00:00",
+  "pack_version": "1.6.48-ball+dev.9297abd",
+  "manifest_sha256": "795898f4ec989e17111262a7ce27a5db83b351a3c798092fd7b24f8a1eed114c",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/795898f4ec989e17111262a7ce27a5db83b351a3c798092fd7b24f8a1eed114c.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Remove KubeJS, KubeJS Tweaks, Rhino, and Too Fast; migrate data overrides to Netspi Extras global datapack and scripts/movement allowance into System Milady 0.1.0-alpha.33; update RemiNET Connect (alpha.15), Milady Replay (alpha.7), Xtremesports (alpha.9), NPCs (alpha.7), Fairy Lights (alpha.5), and Netspi Lights (alpha.9) (1.6.47-ball)"
+  "changelog_summary": "Update Netspi Extras to 0.3.1: native Resolution tab in Embeddium Video Settings, reworked clean config screen (Mods -> Config), zero-config macOS Retina fullscreen support, and zero-allocation per-frame scaler caching (1.6.48-ball)"
 }

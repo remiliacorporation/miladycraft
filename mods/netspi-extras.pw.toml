@@ -1,8 +1,8 @@
 name = "Netspi Extras"
-filename = "netspi_extras-neoforge-1.21.1-0.3.0.jar"
+filename = "netspi_extras-neoforge-1.21.1-0.3.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.3.0/netspi_extras-neoforge-1.21.1-0.3.0.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.3.1/netspi_extras-neoforge-1.21.1-0.3.1.jar"
 hash-format = "sha512"
-hash = "a835ffbbe6ef128ac3258061e730addd9cda01b941b7e493b0e5366b22f309d67609e99535f662213d1a5095e78898ec592f3e06fc25a0486822053595d2e863"
+hash = "0c5925eff79b2590d49b72ef0fa0a9e8c279512b7f1de10fcec436f05b1c2cb87e87c4b4c5f7d02b96948058cd88aefd85c8e1ff27cebc382ab7c91c8f6ebdca"

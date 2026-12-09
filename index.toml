@@ -1030,7 +1030,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-extras.pw.toml"
-hash = "a0eeb84bd4fa7f3eb357e44f61e049012a55843365e8fdd5855ced9ceae4bcce"
+hash = "325489a045625a27ce4813bd499af8d9e75f3422692de9691e42a953e2b6a6bc"
 metafile = true
 
 [[files]]
