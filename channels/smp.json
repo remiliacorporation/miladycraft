@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 59,
-  "published_at": "2026-12-09T22:38:30.876738900+00:00",
-  "pack_version": "1.6.59-ball",
-  "manifest_sha256": "285e8e99a920e3a160f71e67be186b2bb9eb3ca8f9df04a8628293f09818c54f",
-  "manifest_url": "https://update.miladycraft.net/manifests/285e8e99a920e3a160f71e67be186b2bb9eb3ca8f9df04a8628293f09818c54f.json",
+  "seq": 60,
+  "published_at": "2026-12-09T22:56:44.690008700+00:00",
+  "pack_version": "1.6.60-ball",
+  "manifest_sha256": "29c54d598eec02bec162bb9bd0b933bcf5d9023e9c4e3b82ea0067182bcb48ee",
+  "manifest_url": "https://update.miladycraft.net/manifests/29c54d598eec02bec162bb9bd0b933bcf5d9023e9c4e3b82ea0067182bcb48ee.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.13: simplify skateboard and ice skate item/style titles (Classic, Checker, Cyber, Sakura, Black, Royal Gold; Figure, Hockey, Crimson) (1.6.59-ball)"
+  "changelog_summary": "Grand Ball hardening release (1.6.60-ball): MiladyVoice alpha.19, Milady Drinks alpha.39, RemiNET Connect alpha.18, System Milady alpha.35, Milady Replay alpha.8, Milady Musings alpha.8, Milady NPCs alpha.8, Milady Move alpha.7, MoonEdit alpha.11, Milady Atelier alpha.8"
 }
