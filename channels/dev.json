@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 64,
-  "published_at": "2026-12-09T22:54:26.398199800+00:00",
-  "pack_version": "1.6.60-ball+dev.997112e",
-  "manifest_sha256": "fcb0157ba44eb9dbd89c86c5d64bff9927bb04c22c3e38108ecbdd662be98d8d",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/fcb0157ba44eb9dbd89c86c5d64bff9927bb04c22c3e38108ecbdd662be98d8d.json",
+  "seq": 65,
+  "published_at": "2026-12-09T22:58:05.178035600+00:00",
+  "pack_version": "1.6.61-ball+dev.43e44fb",
+  "manifest_sha256": "dc7fc11663eb3fa9d3a54f02c68c5a291a03e42f2b84b0e89638a605f0bde24a",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/dc7fc11663eb3fa9d3a54f02c68c5a291a03e42f2b84b0e89638a605f0bde24a.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Grand Ball hardening release (1.6.60-ball): MiladyVoice alpha.19, Milady Drinks alpha.39, RemiNET Connect alpha.18, System Milady alpha.35, Milady Replay alpha.8, Milady Musings alpha.8, Milady NPCs alpha.8, Milady Move alpha.7, MoonEdit alpha.11, Milady Atelier alpha.8"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.14: purge legacy style keys, aliases, old model/texture names, and compat shims cleanly before live play (1.6.61-ball)"
 }
