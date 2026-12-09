@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 20,
-  "published_at": "2026-12-08T23:51:37.178178800+00:00",
-  "pack_version": "1.6.20-ball",
-  "manifest_sha256": "324d41384b6939080fc2a46e9a94781f1154b377d2af513dc18c76c9cfa06947",
-  "manifest_url": "https://update.miladycraft.net/manifests/324d41384b6939080fc2a46e9a94781f1154b377d2af513dc18c76c9cfa06947.json",
+  "seq": 21,
+  "published_at": "2026-12-09T00:09:52.7386901+00:00",
+  "pack_version": "1.6.21-ball",
+  "manifest_sha256": "2f37f5fda936735f5389d977b0d8152e685ca0f98cbfc64810579dd7c74dd59b",
+  "manifest_url": "https://update.miladycraft.net/manifests/2f37f5fda936735f5389d977b0d8152e685ca0f98cbfc64810579dd7c74dd59b.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Atelier to 0.1.0-alpha.2 (configurable nuclear ordnance, warning siren, remote detonator, fallout effect, redstone Fireworks Console with 8 built-in shows & 16-step sequencer, and 20 data-driven firework effects across 18 patterns) (1.6.20-ball)"
+  "changelog_summary": "Update Netspi Patches to 0.1.1 (fixes Embeddium + Monocle shadow shader ordering bug by keeping entity_classify.glsl preprocessor-only, guards BIOME_ICE_CAVES on Complementary r5.10, invalidates cache on config toggles, cleans migrated old .txt/temp files, and handles Iris .properties escapes) (1.6.21-ball)"
 }

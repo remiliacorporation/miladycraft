@@ -1138,7 +1138,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-patches.pw.toml"
-hash = "cc70e672425ec47a8f610e409f7dfac5e1e2c9cb64d7e1f8a2246b2c3d57114e"
+hash = "db6ae8e82fd1259091528146e912493cc6d600bcacc93a8bc942145b54707808"
 metafile = true
 
 [[files]]
