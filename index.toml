@@ -1089,7 +1089,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-xtremesports.pw.toml"
-hash = "87e40e34b91f223063b7c158802a20f78496caed839b73f7caf432215157924a"
+hash = "7a88c824f0b1209b75f422b5c7c7470e424b6c38125d90119833784d3b177dc0"
 metafile = true
 
 [[files]]
@@ -1174,7 +1174,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-patches.pw.toml"
-hash = "db6ae8e82fd1259091528146e912493cc6d600bcacc93a8bc942145b54707808"
+hash = "9a1f30a07b5e6500c912e93aae3389cdeed27a60e1a8fc5107d445e8404d1212"
 metafile = true
 
 [[files]]
