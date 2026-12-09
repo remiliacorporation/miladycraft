@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 30,
-  "published_at": "2026-12-09T01:19:21.176577+00:00",
-  "pack_version": "1.6.27-ball+dev.d7a1879",
-  "manifest_sha256": "c55eef66992ab637dbc251a5785d3c1c85c7a22bd4439166d1c6b39d9fb72f9e",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/c55eef66992ab637dbc251a5785d3c1c85c7a22bd4439166d1c6b39d9fb72f9e.json",
+  "seq": 31,
+  "published_at": "2026-12-09T01:48:11.524637+00:00",
+  "pack_version": "1.6.28-ball+dev.5825c3a",
+  "manifest_sha256": "7a853973b7e0e133e9068fa10d3f4afb155af3fc7c0c1bcb3ec4953fe2fc3308",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/7a853973b7e0e133e9068fa10d3f4afb155af3fc7c0c1bcb3ec4953fe2fc3308.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.3 (authentic 1:1 Java Edition 16px/block skateboard model & entity textures, bold 15x15 hotbar icon, and nonintrusive /xtreme weekly & all-time combo leaderboard) (1.6.27-ball+dev.d7a1879)"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.4 (Skate 3 transition & carve pumping, quarterpipe vert air-back, Regular/Switch/Nollie/Fakie stances, Double/Laser flips, Boneless/Christ Air/Method/Benihana grabs, upside-down Darkslide & Smith/Feeble/Bluntslide grinds, Sketchy-save landings, and Olympic Ice Crossovers/Salchow) (1.6.28-ball+dev.5825c3a)"
 }
