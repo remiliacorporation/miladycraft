@@ -1,0 +1,4 @@
+# Miladycraft protected event zones (migrated from KubeJS protected-event-zones.js).
+# Protects miladycraft:manor (lifted automatically when realm rules enable PvP for Ball finale),
+# FTB Teams server teams, and configured stable team UUIDs using O(1) native NeoForge events.
+zone-preset protected-event-zones

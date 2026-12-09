@@ -1,0 +1,3 @@
+# Miladycraft server startup gamerule defaults (migrated from KubeJS serverStartup.js).
+gamerule naturalRegeneration true
+gamerule playersSleepingPercentage 50

@@ -10,7 +10,7 @@ hash = "9166b45a5668376c3641a69450ab504afcc57411ab9e7a018801dc5e02278317"
 
 [[files]]
 file = "mods/milady-replay.pw.toml"
-hash = "fd73655caf12c990ddedbe653661b9b5760a8096efa246b4b7d524025e7a0951"
+hash = "326b9893ae961d9f2cdc15b6661f4a54aedbd49fbf94eec9f59c45914278d3ca"
 metafile = true
 
 [[files]]
