@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 35,
-  "published_at": "2026-12-09T17:25:05.688569800+00:00",
-  "pack_version": "1.6.35-ball",
-  "manifest_sha256": "f187992b9691debe245a1473dfdebea18e1a45390ca67e958d4a5a6e17743f79",
-  "manifest_url": "https://update.miladycraft.net/manifests/f187992b9691debe245a1473dfdebea18e1a45390ca67e958d4a5a6e17743f79.json",
+  "seq": 36,
+  "published_at": "2026-12-09T17:35:05.877190800+00:00",
+  "pack_version": "1.6.36-ball",
+  "manifest_sha256": "67168831c2294e43723a0cc07b29fe8b60f4a405d0d05771d0ddcfda28609350",
+  "manifest_url": "https://update.miladycraft.net/manifests/67168831c2294e43723a0cc07b29fe8b60f4a405d0d05771d0ddcfda28609350.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update System Milady (claim governance, MoonEdit live snapshots & rollback, hardened realm rules), MoonEdit, 13 custom mods, and Ball security configs (1.6.35-ball)"
+  "changelog_summary": "Update Milady Xtremesports (0.1.0-alpha.7: 500-player scaling, Skate 3 1x-3x line scoring, 999M leaderboard) and Netspi Patches (0.2.1: entity shader fix & r5.8/low-preset fallbacks) (1.6.36-ball)"
 }
