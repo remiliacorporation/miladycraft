@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 35,
-  "published_at": "2026-12-09T15:48:33.905238700+00:00",
-  "pack_version": "1.6.32-ball+dev.4059322",
-  "manifest_sha256": "a2041fb99c1f562a1b4af04e2d8672ebcf7ace70e95d0b8dbc923317469e0453",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/a2041fb99c1f562a1b4af04e2d8672ebcf7ace70e95d0b8dbc923317469e0453.json",
+  "seq": 36,
+  "published_at": "2026-12-09T15:50:29.727115400+00:00",
+  "pack_version": "1.6.31-ball+dev.622862e",
+  "manifest_sha256": "7f516a33d3985f8e7c959bc41fe9ff408f67a62870276091dcf6143cb9d8b26c",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/7f516a33d3985f8e7c959bc41fe9ff408f67a62870276091dcf6143cb9d8b26c.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Musings to 0.1.0-alpha.2 (1.6.32-ball+dev.4059322)"
+  "changelog_summary": "Update Milady Musings to 0.1.0-alpha.2 (1.6.31-ball+dev.622862e)"
 }
