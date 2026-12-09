@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 58,
-  "published_at": "2026-12-09T22:27:16.052209200+00:00",
-  "pack_version": "1.6.58-ball",
-  "manifest_sha256": "973748dbf11c83481c6b7e0330851b13794ca5f17ec14eaff0be08fea0ddd033",
-  "manifest_url": "https://update.miladycraft.net/manifests/973748dbf11c83481c6b7e0330851b13794ca5f17ec14eaff0be08fea0ddd033.json",
+  "seq": 59,
+  "published_at": "2026-12-09T22:38:30.876738900+00:00",
+  "pack_version": "1.6.59-ball",
+  "manifest_sha256": "285e8e99a920e3a160f71e67be186b2bb9eb3ca8f9df04a8628293f09818c54f",
+  "manifest_url": "https://update.miladycraft.net/manifests/285e8e99a920e3a160f71e67be186b2bb9eb3ca8f9df04a8628293f09818c54f.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.12: 1:1 Java JAPPA 64x64 decks and 32x32 held models, redesigned Netspi Cyber, Carbon Stealth, and Royal Gold decks, and pure vanilla HUD without REG/FWD pills (1.6.58-ball)"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.13: simplify skateboard and ice skate item/style titles (Classic, Checker, Cyber, Sakura, Black, Royal Gold; Figure, Hockey, Crimson) (1.6.59-ball)"
 }
