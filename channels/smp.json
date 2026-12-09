@@ -2,13 +2,13 @@
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
   "seq": 47,
-  "published_at": "2026-12-09T20:03:08.238825500+00:00",
+  "published_at": "2026-12-09T20:15:06.845551700+00:00",
   "pack_version": "1.6.47-ball",
-  "manifest_sha256": "d6619a9e013b76c69e8fd8c2c36fe486b348ef2d750534ddd3cd5bd5fe54c08a",
-  "manifest_url": "https://update.miladycraft.net/manifests/d6619a9e013b76c69e8fd8c2c36fe486b348ef2d750534ddd3cd5bd5fe54c08a.json",
+  "manifest_sha256": "5e809e0b829081374f551b24e13c8a5735ee4cee93b9f1120539be430eeefd84",
+  "manifest_url": "https://update.miladycraft.net/manifests/5e809e0b829081374f551b24e13c8a5735ee4cee93b9f1120539be430eeefd84.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.33 (calibrated 8.5u giant growth flask 1P/3P/tabletop scale, redesigned dissociative_float and depressant_drift icons, and reworked surface-hugging 6-item tabletop placements)"
+  "changelog_summary": "Remove KubeJS, KubeJS Tweaks, Rhino, and Too Fast; migrate data overrides to Netspi Extras global datapack and scripts/movement allowance into System Milady 0.1.0-alpha.33; update RemiNET Connect (alpha.15), Milady Replay (alpha.7), Xtremesports (alpha.9), NPCs (alpha.7), Fairy Lights (alpha.5), and Netspi Lights (alpha.9) (1.6.47-ball)"
 }
