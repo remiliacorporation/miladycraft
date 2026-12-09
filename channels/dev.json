@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 28,
-  "published_at": "2026-12-09T00:48:03.783682100+00:00",
-  "pack_version": "1.6.25-ball+dev.3cc8384",
-  "manifest_sha256": "72790daac7a839cf011f302a599271e3eda8bde5a19f8a6e3b175c1b7d11b146",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/72790daac7a839cf011f302a599271e3eda8bde5a19f8a6e3b175c1b7d11b146.json",
+  "seq": 29,
+  "published_at": "2026-12-09T01:15:08.271946400+00:00",
+  "pack_version": "1.6.26-ball+dev.c7aef49",
+  "manifest_sha256": "9373ac448dde52dfd2d71ab0e27224155b57321f0b64b23dcca993b46c95d1f2",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/9373ac448dde52dfd2d71ab0e27224155b57321f0b64b23dcca993b46c95d1f2.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Fix client startup crashes: update RemiNET Connect to 0.1.0-alpha.13 (rebuilt with full client classes and ClientSuggestionProviderMixin) and Milady Drinks to 0.1.0-alpha.24 (move SmoothArmBlend out of mixin package) (1.6.25-ball+dev.3cc8384)"
+  "changelog_summary": "Update Milady Atelier to 0.1.0-alpha.5 (Remilia Smiley outline firework, zero-bloat nuclear bomb setup, and 6-face Detonator Attachment + Remote Detonator redstone/detonation trigger) (1.6.26-ball+dev.c7aef49)"
 }
