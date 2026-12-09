@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 59,
-  "published_at": "2026-12-09T21:54:01.258272100+00:00",
-  "pack_version": "1.6.55-ball+dev.54b97d0",
-  "manifest_sha256": "f3c254b2b2c344f72a94ee7fd90086c4b5af52b31feb991df96e44f81ef6747a",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/f3c254b2b2c344f72a94ee7fd90086c4b5af52b31feb991df96e44f81ef6747a.json",
+  "seq": 60,
+  "published_at": "2026-12-09T22:00:05.182554900+00:00",
+  "pack_version": "1.6.56-ball+dev.c722512",
+  "manifest_sha256": "2588d52db6c75e359f6395a4aeb2bd932a23d786e1ea2a11362731545b66da38",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/2588d52db6c75e359f6395a4aeb2bd932a23d786e1ea2a11362731545b66da38.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Drinks to 0.1.0-alpha.36: outline-free JAPPA 1.21 redesign of Candyflip, Kittyflip, Crossfade, Speedball, Overdrive, diagonal-crayon Wax Chroma, and tapered turned-tip Weed Joint (1.6.55-ball)"
+  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.11: authentic vanilla Minecraft classic-container Trick Book, redesigned 2:1 isometric JAPPA 16x16 skateboard icons, individual style item names, unboxed HUD stance, and Skate Wax removal (1.6.56-ball)"
 }
