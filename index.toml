@@ -1033,17 +1033,22 @@ metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "cb85623e35fea3fe088e60d88fa1299e6dcbec052c24924eea39c39cbd225567"
+hash = "cdb10308733fba0c40d5d9302c51cde5e6a79e3e17dbbed467fd4e992e5e2ae3"
 metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "4ce64abba4d7547cd1b9577e8572b12b45866ac88ba143e54cfe53bf3a257948"
+hash = "7e141c5d825c22995e55b0aaf7d601c0038fb6081138ee7b1a8f36aaac8e5984"
+metafile = true
+
+[[files]]
+file = "mods/milady-move.pw.toml"
+hash = "e3a7a497195e32b9619b68044c0dcd5e2f581dd987655b84d73481d21e57c4f0"
 metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "6cc60c9a7399bf9326aa26d6d8046cd3aded54a67528b78b4bc4062f91b87488"
+hash = "6ea9b7da4a579fcd2ea61fc8df66a0fcf8a15881810c2b81a1ecc8386e85555d"
 metafile = true
 
 [[files]]
@@ -1053,12 +1058,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-replay.pw.toml"
-hash = "d46231f4beb576e51cb4e2fdf37021d014f8d8de33c1550cedc7c4d8c4f6e4eb"
+hash = "fd73655caf12c990ddedbe653661b9b5760a8096efa246b4b7d524025e7a0951"
 metafile = true
 
 [[files]]
 file = "mods/milady-xtremesports.pw.toml"
-hash = "46a082c255c761abf281384b0c45cdfe3d4e91a0e824ed251d5df26a62ad3e1e"
+hash = "5d564c23c1ce3de06bfbeddeb0a371b45b091886f5da3c7c841b26e69c932041"
 metafile = true
 
 [[files]]

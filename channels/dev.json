@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 31,
-  "published_at": "2026-12-09T01:48:11.524637+00:00",
-  "pack_version": "1.6.28-ball+dev.5825c3a",
-  "manifest_sha256": "7a853973b7e0e133e9068fa10d3f4afb155af3fc7c0c1bcb3ec4953fe2fc3308",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/7a853973b7e0e133e9068fa10d3f4afb155af3fc7c0c1bcb3ec4953fe2fc3308.json",
+  "seq": 1,
+  "published_at": "2026-12-09T13:52:06.426759200+00:00",
+  "pack_version": "1.6.29-ball+dev.69e92a6",
+  "manifest_sha256": "17c8650f224baf7ee5ab659e1998ac0837443cab20cb3eff437e40b27b8b2cde",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/17c8650f224baf7ee5ab659e1998ac0837443cab20cb3eff437e40b27b8b2cde.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Xtremesports to 0.1.0-alpha.4 (Skate 3 transition & carve pumping, quarterpipe vert air-back, Regular/Switch/Nollie/Fakie stances, Double/Laser flips, Boneless/Christ Air/Method/Benihana grabs, upside-down Darkslide & Smith/Feeble/Bluntslide grinds, Sketchy-save landings, and Olympic Ice Crossovers/Salchow) (1.6.28-ball+dev.5825c3a)"
+  "changelog_summary": "Add Milady Move 0.1.0-alpha.1 central SO(3) animation library and update Milady Dance (0.1.0-alpha.18), Milady Drinks (0.1.0-alpha.25), Milady Xtremesports (0.1.0-alpha.5), Milady NPCs (0.1.0-alpha.5), and Milady Replay (0.1.0-alpha.5) (1.6.29-ball+dev.69e92a6)"
 }
