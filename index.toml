@@ -1151,7 +1151,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "22a95d96031978c5d7cb89ed88d60cea7bdce73722eebda2b1df260ec7e7629d"
+hash = "05fcfb58e906027923b273da7c3aac3ee7a6ffd9de95e873d3d0461f5dd4eed1"
 metafile = true
 
 [[files]]

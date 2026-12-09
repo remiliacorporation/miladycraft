@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.62-ball+dev.7ab27ee",
+  "version": "1.6.63-ball+dev.ace984c",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -1831,7 +1831,7 @@
     },
     {
       "id": "jade",
-      "name": "Jade 🔍",
+      "name": "Jade \ud83d\udd0d",
       "dest": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "side": "both",
       "upstream_hash": {
@@ -1951,7 +1951,7 @@
     },
     {
       "id": "kiwi",
-      "name": "Kiwi 🥝 (Neo/Forge)",
+      "name": "Kiwi \ud83e\udd5d (Neo/Forge)",
       "dest": "mods/Kiwi-1.21.1-NeoForge-15.8.7.jar",
       "side": "both",
       "upstream_hash": {
@@ -2434,7 +2434,7 @@
     },
     {
       "id": "neo-blahaj",
-      "name": "Neo-Blåhaj",
+      "name": "Neo-Bl\u00e5haj",
       "dest": "mods/blahaj-neoforge-1.21.1-2.0.2.jar",
       "side": "both",
       "upstream_hash": {
@@ -2836,14 +2836,14 @@
     {
       "id": "reminet-connect",
       "name": "RemiNET Connect",
-      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.18.jar",
+      "dest": "mods/reminet_connect-neoforge-1.21.1-0.1.0-alpha.19.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "d33914e63f62290a5760694afc1cce50ac8a06484de59d5508f1d75312588379b80ef51f2976f510c4c96578bfbddf524ec167e08e3eaa02e79d72a8050cb491"
+        "value": "739d37e7674c147265b21437266fcbbc1eb2eb1761ebca1371ef8a42de38ca1c9624a44a8d6ec915e58a7270800b0bd27d8897daa48461fd84a73d2869ce67a4"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.18/reminet_connect-neoforge-1.21.1-0.1.0-alpha.18.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/reminet-connect-0.1.0-alpha.19/reminet_connect-neoforge-1.21.1-0.1.0-alpha.19.jar"
       ],
       "distribution": "direct"
     },
@@ -2968,7 +2968,7 @@
     },
     {
       "id": "seasonal-decorations",
-      "name": "[🎄] Seasonal Decorations",
+      "name": "[\ud83c\udf84] Seasonal Decorations",
       "dest": "mods/seasonal_decorations-1.0612-neoforge-1.21.1.jar",
       "side": "both",
       "upstream_hash": {
@@ -3118,7 +3118,7 @@
     },
     {
       "id": "snow-real-magic",
-      "name": "Snow! Real Magic! ⛄ (Neo/Forge)",
+      "name": "Snow! Real Magic! \u26c4 (Neo/Forge)",
       "dest": "mods/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar",
       "side": "both",
       "upstream_hash": {

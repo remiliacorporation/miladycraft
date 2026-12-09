@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 66,
-  "published_at": "2026-12-09T23:06:06.044807500+00:00",
-  "pack_version": "1.6.62-ball+dev.7ab27ee",
-  "manifest_sha256": "a7a70b4566b7d472a4bad989be21640f5e458d798374ae6140afed76f64ddff5",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/a7a70b4566b7d472a4bad989be21640f5e458d798374ae6140afed76f64ddff5.json",
+  "seq": 67,
+  "published_at": "2026-12-09T23:28:44.965409+00:00",
+  "pack_version": "1.6.63-ball+dev.ace984c",
+  "manifest_sha256": "0a6b980b5696a7b28fa6faa7ec77ee3f3d8820a2c099cca532a6e5beb297f78a",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/0a6b980b5696a7b28fa6faa7ec77ee3f3d8820a2c099cca532a6e5beb297f78a.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.62-ball: Milady Drinks 0.1.0-alpha.40, Netspi Patches 0.2.8, Milady Move 0.1.0-alpha.8, System Milady 0.1.0-alpha.36"
+  "changelog_summary": "Update RemiNET Connect to 0.1.0-alpha.19: unified role model with first-class event-date bypass role and streamlined operator commands (1.6.63-ball)"
 }
