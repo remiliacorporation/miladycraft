@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 30,
-  "published_at": "2026-12-09T15:13:31.150707900+00:00",
-  "pack_version": "1.6.30-ball",
-  "manifest_sha256": "cc40132ff31771627b3bd68ddd1be9efedfac63b4a8ceb0e7d76783f945e4392",
-  "manifest_url": "https://update.miladycraft.net/manifests/cc40132ff31771627b3bd68ddd1be9efedfac63b4a8ceb0e7d76783f945e4392.json",
+  "seq": 31,
+  "published_at": "2026-12-09T15:50:27.139153400+00:00",
+  "pack_version": "1.6.31-ball",
+  "manifest_sha256": "a0370163de56df5b017fbb5368b99be9ce236f5fd2b1764df94c34eda177a321",
+  "manifest_url": "https://update.miladycraft.net/manifests/a0370163de56df5b017fbb5368b99be9ce236f5fd2b1764df94c34eda177a321.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Move (0.1.0-alpha.2) and Milady Dance (0.1.0-alpha.19, 13 partner emotes + 2P/3P silhouettes + fixed RPS/invite cues), add Milady Musings (0.1.0-alpha.1, straight-arm vanilla animations + WATUT micro-GUIs/typing/AFK), and remove Not Enough Animations (1.6.30-ball)"
+  "changelog_summary": "Update Milady Musings to 0.1.0-alpha.2 (eye-height translucent Vanilla GUIs & reactive chat box, zero overhead icons, upright AFK doze variants with blue Minecraft-font Z particles) (1.6.31-ball)"
 }
