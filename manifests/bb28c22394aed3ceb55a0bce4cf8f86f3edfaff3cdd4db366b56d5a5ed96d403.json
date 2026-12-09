@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.31-ball+dev.622862e",
+  "version": "1.6.32-ball+dev.7eb7c5d",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -1410,6 +1410,20 @@
         "https://edge.forgecdn.net/files/8328/486/foodeffecttooltips%2Bneoforge-1.21.1-1.6.0.jar"
       ],
       "distribution": "open"
+    },
+    {
+      "id": "fragged",
+      "name": "Fragged",
+      "dest": "mods/fragged-neoforge-1.21.1-2.0.0.jar",
+      "side": "both",
+      "upstream_hash": {
+        "algorithm": "sha512",
+        "value": "0ec74a89b9f81e10cab17311dc02076f9b84667308ab918e6f9e2b2561bb3121a8c12df415940b36ef79a4b04f02e858b0299835f9b6b2061c3274098677996c"
+      },
+      "sources": [
+        "https://github.com/remiliacorporation/miladycraft/releases/download/fragged-v2.0.0/fragged-neoforge-1.21.1-2.0.0.jar"
+      ],
+      "distribution": "direct"
     },
     {
       "id": "framedblocks",

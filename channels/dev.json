@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 36,
-  "published_at": "2026-12-09T15:50:29.727115400+00:00",
-  "pack_version": "1.6.31-ball+dev.622862e",
-  "manifest_sha256": "7f516a33d3985f8e7c959bc41fe9ff408f67a62870276091dcf6143cb9d8b26c",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/7f516a33d3985f8e7c959bc41fe9ff408f67a62870276091dcf6143cb9d8b26c.json",
+  "seq": 37,
+  "published_at": "2026-12-09T15:54:05.988379800+00:00",
+  "pack_version": "1.6.32-ball+dev.7eb7c5d",
+  "manifest_sha256": "bb28c22394aed3ceb55a0bce4cf8f86f3edfaff3cdd4db366b56d5a5ed96d403",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/bb28c22394aed3ceb55a0bce4cf8f86f3edfaff3cdd4db366b56d5a5ed96d403.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "Update Milady Musings to 0.1.0-alpha.2 (1.6.31-ball+dev.622862e)"
+  "changelog_summary": "Add Fragged 2.0.0 (Quake-style TaCZ 1.2.0 gun kill messages, collateral/trade/arena callouts, and /fragged gun-game commands) (1.6.32-ball+dev.7eb7c5d)"
 }
