@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.50-ball+dev.f77c3f2",
+  "version": "1.6.51-ball+dev.15f2b2c",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2159,28 +2159,28 @@
     {
       "id": "milady-drinks",
       "name": "Milady Drinks",
-      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.33.jar",
+      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.34.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "94506b6c9bfedc58c2064ed61e520cd765be521aba24c2322c67bd137d40d34495df542a51a2ef303b1c0e2eab1a7c655127f7848156105903751bad139d796d"
+        "value": "eb4aad3065686cfb9b14f7b612cc186aa9c689d3473fe72c0b3b73489b50903d58f28701c27c04abd9a4ad3725ae1c6abd7de6c65d63976babdf32113885872a"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.33/milady_drinks-neoforge-1.21.1-0.1.0-alpha.33.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.34/milady_drinks-neoforge-1.21.1-0.1.0-alpha.34.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-move",
       "name": "Milady Move",
-      "dest": "mods/milady_move-neoforge-1.21.1-0.1.0-alpha.5.jar",
+      "dest": "mods/milady_move-neoforge-1.21.1-0.1.0-alpha.6.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "e74922e961c47821c8e7b90a1c3dcc6a797028c84f15a265508c17d5517c838c5e7792b2d478f7139eaf24002ef521f88aceb774e957138979c996fc39bd60a4"
+        "value": "05a5c619b924adf96d48dbadd135bf2e43ff11013145809be4b5a72e475f1fc5f467959ece3d1ba71fac014fd3685cf4e278a8bb37850c0a41a8becd0366e43e"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.5/milady_move-neoforge-1.21.1-0.1.0-alpha.5.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.6/milady_move-neoforge-1.21.1-0.1.0-alpha.6.jar"
       ],
       "distribution": "direct"
     },
@@ -2493,14 +2493,14 @@
     {
       "id": "netspi-patches",
       "name": "Netspi Patches",
-      "dest": "mods/netspi_patches-neoforge-1.21.1-0.2.5.jar",
+      "dest": "mods/netspi_patches-neoforge-1.21.1-0.2.6.jar",
       "side": "client",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "e708d5bd878e6f88ac758f7635751c54cb46050cffaf2868c992a3e55b1e31fcf042aec503c77076e966f57b9950c2162df1357cb035334944e04c2603ab9611"
+        "value": "49a39b2125f7ef30ab9d2e90c4bb4453765e10c601ab0e418904a623be5c612bce0e2061fdf12109e343dfa2b2a624e49111408db104ba28e1cfcbebf6193ba4"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-patches-0.2.5/netspi_patches-neoforge-1.21.1-0.2.5.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-patches-0.2.6/netspi_patches-neoforge-1.21.1-0.2.6.jar"
       ],
       "distribution": "direct"
     },
