@@ -1,8 +1,8 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 1,
-  "published_at": "2026-12-09T13:52:06.426759200+00:00",
+  "seq": 32,
+  "published_at": "2026-12-09T13:52:21.515446300+00:00",
   "pack_version": "1.6.29-ball+dev.69e92a6",
   "manifest_sha256": "17c8650f224baf7ee5ab659e1998ac0837443cab20cb3eff437e40b27b8b2cde",
   "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/17c8650f224baf7ee5ab659e1998ac0837443cab20cb3eff437e40b27b8b2cde.json",
