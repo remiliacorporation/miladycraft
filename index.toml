@@ -46,7 +46,7 @@ hash = "b69c35cdf58ef542c3f1785f65d25a79e578e3c806ae2fa81fdd880d247858d2"
 
 [[files]]
 file = "config/fml.toml"
-hash = "07c546de707ca14a8e3e0f3ae2de289ba0e52f486af6f627d098ceb044b72173"
+hash = "77d8ba00b381c96e953567eb4b8ae8aa8ba296c7b498dccf14745cae5e9cd1dc"
 
 [[files]]
 file = "config/foodeffecttooltips-client.toml"
@@ -119,7 +119,7 @@ metafile = true
 
 [[files]]
 file = "config/netspi_extras/resourcepacks/netspi.zip"
-hash = "6f30e745a716b8f04c2f38051538b3e750f39ae41ae02246835d8e123f83fa46"
+hash = "e845ee8ce2a8cf08559c8770b6c8d8e6a640859b9e0047ad991b69829340a1b5"
 
 [[files]]
 file = "config/recolouredtooltips.json"
@@ -329,11 +329,6 @@ metafile = true
 [[files]]
 file = "mods/better-snowy-leaves.pw.toml"
 hash = "1361094e980215d91bafee38975c39b16ff819df36575ae0676b600f38678d6f"
-metafile = true
-
-[[files]]
-file = "mods/better-title-screen.pw.toml"
-hash = "2b1c1051ef634b20c409b69494c44f2ced60cf19a1f98c74c8b436ef971fa54c"
 metafile = true
 
 [[files]]
@@ -908,7 +903,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-atelier.pw.toml"
-hash = "951b32e554b2425099681113f0400839cd9fccd75acd445a9b398b01131d9eff"
+hash = "863cad1b7a49269d18be652c72490ab5f5411f0350058f4a5db14ab134614757"
 metafile = true
 
 [[files]]
@@ -918,12 +913,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "139982d407485d059783a2f176778dae2181341ed430f1acec74ad9f7a374b2b"
+hash = "65bb8101953354a4e26847f33a7b1154f8c23b4f18a3d7d8f8bdc457e7db1ca4"
 metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "1b2bc8e5a7e7c2fe371a45bc681468e2b2f966fe10e963b62a94b088516f5e79"
+hash = "26f518a7e49853021f08f3fced7de8feb2e106ddb88f1e48c8cd71bcf6e76a45"
 metafile = true
 
 [[files]]
@@ -933,17 +928,17 @@ metafile = true
 
 [[files]]
 file = "mods/milady-move.pw.toml"
-hash = "182bf2ee8e64a51fcfca44be267c2bd41f231ffd2557970b6d85ce02c1b7b6e4"
+hash = "d45687c9070b38ab06fffe8371c95dd0a4de3b6feaf66549ffb7d4e889c5bc61"
 metafile = true
 
 [[files]]
 file = "mods/milady-musings.pw.toml"
-hash = "b854edf3baafd6e2f5e5629db8d1fbef836c106ca1c28dbc847e0a669b396938"
+hash = "20f0a653239d7a55b23c6c460d13e4e873e0f8603c6d7963ca5d73c032c1adc5"
 metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "4aafda87f97ce96c71faaa5e2567295c97a1298cf82107eb3abb31a19f629155"
+hash = "bacdf9fb6d9b720901cd16e92b79d2bf82304ee2bf24b7e77772198aa3f09ae0"
 metafile = true
 
 [[files]]
@@ -958,7 +953,7 @@ metafile = true
 
 [[files]]
 file = "mods/milady-xtremesports.pw.toml"
-hash = "0c9724206b80157580d9913ce36bb5672d1ae568a6bc9032bfd1efb78595bd44"
+hash = "3b60a7332b7a4cfd58ed93e14e8504a8a46a0fb8bd7f26f4465da6983a3bf19f"
 metafile = true
 
 [[files]]
@@ -1033,7 +1028,7 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-extras.pw.toml"
-hash = "44d702a01d524dd2fb0bda58f1177e449052758bd4fbae41866ce90fe9c4eb94"
+hash = "ab80e5d89270485b99c4534c67fc9882ad402e9375313ada77d8ff1e31ba39fe"
 metafile = true
 
 [[files]]

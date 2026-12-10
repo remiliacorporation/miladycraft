@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 66,
-  "published_at": "2026-12-10T00:54:32.798334700+00:00",
-  "pack_version": "1.6.67-ball",
-  "manifest_sha256": "d4a3b16209226365adb839190ef4c7133779223f349b0b26c7cd5f93b7547fbf",
-  "manifest_url": "https://update.miladycraft.net/manifests/d4a3b16209226365adb839190ef4c7133779223f349b0b26c7cd5f93b7547fbf.json",
+  "seq": 67,
+  "published_at": "2026-12-10T02:17:09.213965800+00:00",
+  "pack_version": "1.6.68-ball",
+  "manifest_sha256": "6c4d6345eb8ae1ffa6330232323b82c506099940155814748756136251dda327",
+  "manifest_url": "https://update.miladycraft.net/manifests/6c4d6345eb8ae1ffa6330232323b82c506099940155814748756136251dda327.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.67-ball: Add tactile shutter click and viewfinder flash to Miladycraft Camera 0.3.2"
+  "changelog_summary": "1.6.68-ball: Grand Ball pre-doors polish - Milady Dance partner/emote/sprite/camera overhaul, Milady Drinks sway/tooltips/scales/sniff/flint/coke, Milady Musings/Move fixes, Xtremesports auto-3P & grounded skate kinematics, Netspi frame-1 boot & Tips Replace policy, Grand Ball NPC roster, Atelier finale/apocalypse hardening, remove Better Title Screen"
 }

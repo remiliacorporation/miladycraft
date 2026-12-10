@@ -1,8 +1,8 @@
 name = "Milady Atelier"
-filename = "milady_atelier-neoforge-1.21.1-0.1.0-alpha.10.jar"
+filename = "milady_atelier-neoforge-1.21.1-0.1.0-alpha.11.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.10/milady_atelier-neoforge-1.21.1-0.1.0-alpha.10.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.11/milady_atelier-neoforge-1.21.1-0.1.0-alpha.11.jar"
 hash-format = "sha512"
-hash = "2bd871299b03383014c2608736e8832552e055d65aa5d93b529cec3a9dba735f7d78cbd85ef5f933c0d59afaa8d849dadb6b425624abd05ebd338808c11c7bab"
+hash = "2eb6f393822e34286c302e643fbf1c939f354a36fd31abbe70ff250dd9e2b8c9f594025c9110c1326a89020a1b97b5a0f8bbde243aef9ea3bd3c8f3d16aa1476"
