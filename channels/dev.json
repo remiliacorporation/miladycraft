@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 74,
-  "published_at": "2026-12-10T02:17:11.738233+00:00",
-  "pack_version": "1.6.68-ball+dev.02b771d",
-  "manifest_sha256": "1ae3c60d346b8e5ecebf32b09bae9465272c7201d9e80b2b9ce8e49267ee6c2f",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/1ae3c60d346b8e5ecebf32b09bae9465272c7201d9e80b2b9ce8e49267ee6c2f.json",
+  "seq": 75,
+  "published_at": "2026-12-10T02:54:51.116093100+00:00",
+  "pack_version": "1.6.69-ball+dev.3530105",
+  "manifest_sha256": "7305584f2ccd40ceff9a6b9104496755f6be8822042db19d29659513e39df8bf",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/7305584f2ccd40ceff9a6b9104496755f6be8822042db19d29659513e39df8bf.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.68-ball DEV: Grand Ball pre-doors polish, NPC roster, Dance/Drinks/Musings/Xtremesports/Netspi/Atelier updates"
+  "changelog_summary": "1.6.69-ball DEV: Vanilla firework sounds and vanilla Phireworks Endless Mix"
 }

@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.68-ball+dev.02b771d",
+  "version": "1.6.69-ball+dev.3530105",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2116,14 +2116,14 @@
     {
       "id": "milady-atelier",
       "name": "Milady Atelier",
-      "dest": "mods/milady_atelier-neoforge-1.21.1-0.1.0-alpha.11.jar",
+      "dest": "mods/milady_atelier-neoforge-1.21.1-0.1.0-alpha.12.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "2eb6f393822e34286c302e643fbf1c939f354a36fd31abbe70ff250dd9e2b8c9f594025c9110c1326a89020a1b97b5a0f8bbde243aef9ea3bd3c8f3d16aa1476"
+        "value": "c889bee821a5d0157c3ba710cca7317b00c25ad9203caad762e42a48e8f8d1408a0ca052f0cdd4c599533d0a129a00de40168267ea242d2707ed645955d5b78e"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.11/milady_atelier-neoforge-1.21.1-0.1.0-alpha.11.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.12/milady_atelier-neoforge-1.21.1-0.1.0-alpha.12.jar"
       ],
       "distribution": "direct"
     },
