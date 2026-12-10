@@ -28,7 +28,7 @@
 	#Capture block-breaking crack animations in recorded regions.
 	captureBlockDestruction = true
 	#CustomPayload ResourceLocation prefixes excluded from replay capture (session-private/internal channels).
-	ignoredPayloadPrefixes = ["milady_replay:", "miladyvoice:voice_handshake", "miladyvoice:voice_fallback", "miladyvoice:slot_roster", "miladyvoice:config_update", "system_milady:", "minecraft:brand"]
+	ignoredPayloadPrefixes = ["milady_replay:", "miladyvoice:", "milady_on_air:server_media_", "milady_camera:", "reminet_connect:player_handles", "system_milady:", "minecraft:brand"]
 
 [performance]
 	#Enable lean 500-player Ballroom optimizations (staggered movement/metadata polling, rotation deadband, player velocity elision, deduplicated ChunkStore).

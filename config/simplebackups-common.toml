@@ -1,5 +1,7 @@
 #If set false, no backups are being made.
-enabled = true
+# Disabled in favor of Smoothstone's off-peak systemd backup timer (11:15 UTC) so in-JVM
+# save-all/zip pauses never interrupt 500-player live events.
+enabled = false
 #Experimental setting available, look at 'simplebackups-common-experimental.toml' to help testing
 #Defines the backup type.
 #- FULL_BACKUPS - always creates full backups

@@ -1,8 +1,8 @@
 name = "Fragged"
-filename = "fragged-neoforge-1.21.1-2.0.0.jar"
+filename = "fragged-neoforge-1.21.1-2.0.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/fragged-v2.0.0/fragged-neoforge-1.21.1-2.0.0.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/fragged-v2.0.1/fragged-neoforge-1.21.1-2.0.1.jar"
 hash-format = "sha512"
-hash = "0ec74a89b9f81e10cab17311dc02076f9b84667308ab918e6f9e2b2561bb3121a8c12df415940b36ef79a4b04f02e858b0299835f9b6b2061c3274098677996c"
+hash = "06e391b702e59f741c29545ffa942736ae0455e7c52a4a43163f4ab7be735eb11c2f5cf3d18e60920f86b244ffde2c7dc524339d984bd568a95d16c437fe6f02"
