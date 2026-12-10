@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.66-ball+dev.43df08f",
+  "version": "1.6.66-ball+dev.d9c4218",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2271,14 +2271,14 @@
     {
       "id": "milady-replay",
       "name": "Milady Replay",
-      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.8.jar",
+      "dest": "mods/milady_replay-neoforge-1.21.1-0.1.0-alpha.9.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "075e7ff9aea9cf82d34b967d7975f3aa8aaeac90fe2febc5c4ebcb3a24174622fbbd7422e9e6b8497d27add7306688c82f20da9aa6886acd1dc671a45113dc4d"
+        "value": "1fc0a34bd7cf314e456ef033ecc7b583c5b3ddc36cdfe975a8b4aaa57b77ae8ab56a4f3dcf4be1e5788a847df3cc43642f36762dc209889cb7e94a58bdcc052c"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.8/milady_replay-neoforge-1.21.1-0.1.0-alpha.8.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-replay-0.1.0-alpha.9/milady_replay-neoforge-1.21.1-0.1.0-alpha.9.jar"
       ],
       "distribution": "direct"
     },
