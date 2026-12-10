@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 65,
-  "published_at": "2026-12-10T00:44:48.293704100+00:00",
-  "pack_version": "1.6.66-ball",
-  "manifest_sha256": "3d43b8443af6b6490e97f07c3e346b2491850af7fbd2df90ac8c2be0ec6badbb",
-  "manifest_url": "https://update.miladycraft.net/manifests/3d43b8443af6b6490e97f07c3e346b2491850af7fbd2df90ac8c2be0ec6badbb.json",
+  "seq": 66,
+  "published_at": "2026-12-10T00:54:32.798334700+00:00",
+  "pack_version": "1.6.67-ball",
+  "manifest_sha256": "d4a3b16209226365adb839190ef4c7133779223f349b0b26c7cd5f93b7547fbf",
+  "manifest_url": "https://update.miladycraft.net/manifests/d4a3b16209226365adb839190ef4c7133779223f349b0b26c7cd5f93b7547fbf.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.66-ball: Pre-Ball overhaul — Minkcast natives + On-Air 0.1.0-alpha.20, MiladyVoice 0.1.0-alpha.20, RemiNET 0.1.0-alpha.20, System Milady 0.1.0-alpha.38, Replay 0.1.0-alpha.9, Atelier 0.1.0-alpha.10, Fragged 2.0.1, Miladycraft Hats 1.1.0, Miladycraft Camera 0.3.1, Dance/Drinks/Xtremesports/NPCs/Move/Musings/Lights/Extras/MoonEdit, Ballroom profile default & authoritative config sync"
+  "changelog_summary": "1.6.67-ball: Add tactile shutter click and viewfinder flash to Miladycraft Camera 0.3.2"
 }
