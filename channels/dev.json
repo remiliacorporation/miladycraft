@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 71,
-  "published_at": "2026-12-10T00:36:31.496858800+00:00",
+  "seq": 72,
+  "published_at": "2026-12-10T00:43:30.994709300+00:00",
   "pack_version": "1.6.66-ball+dev.d9c4218",
-  "manifest_sha256": "45733e64c290c75b69b009a45d5a85acabf151c581c941b5b788e7fe68458e5b",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/45733e64c290c75b69b009a45d5a85acabf151c581c941b5b788e7fe68458e5b.json",
+  "manifest_sha256": "1e5a463d53eb7f896e523552fe17afd35654335eea3884c59c007587583e7db1",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/1e5a463d53eb7f896e523552fe17afd35654335eea3884c59c007587583e7db1.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.66-ball DEV: align milady-replay 0.1.0-alpha.9"
+  "changelog_summary": "1.6.66-ball DEV: authoritative Replace policy on server configs"
 }
