@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.66-ball+dev.14d00b9",
+  "version": "1.6.66-ball+dev.43df08f",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -3697,9 +3697,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "38d39d9ea6c36c4a8a938b0b4fef5de38a8b22552448b3ecda148dd6ba68ba0c",
-    "size": 13958068,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/38d39d9ea6c36c4a8a938b0b4fef5de38a8b22552448b3ecda148dd6ba68ba0c.zip"
+    "sha256": "170ebb434492888da962c05bf5ef8c03c589bb49073f388e4deee43ad666c828",
+    "size": 13958071,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/170ebb434492888da962c05bf5ef8c03c589bb49073f388e4deee43ad666c828.zip"
   },
   "override_files": [
     {
@@ -3844,8 +3844,8 @@
     },
     {
       "path": "config/milady_replay-common.toml",
-      "sha256": "731a8bd24677a7c33b14d5e0672fb34dd650e60ddd7dfc0e57e35ac5f0be50f5",
-      "size": 3477,
+      "sha256": "a788d72cb6a412e23d28bb3a210be28c6013bda09c4416931027480156abf657",
+      "size": 3459,
       "side": "both",
       "policy": "track"
     },
