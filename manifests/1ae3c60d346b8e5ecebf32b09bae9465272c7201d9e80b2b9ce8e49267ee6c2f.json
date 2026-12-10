@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.67-ball+dev.a93f834",
+  "version": "1.6.68-ball+dev.02b771d",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -391,21 +391,6 @@
       "sources": [
         "https://mediafilez.forgecdn.net/files/8832/738/snowyleaves-1.4.3-neoforge%2B1.21.1.jar",
         "https://edge.forgecdn.net/files/8832/738/snowyleaves-1.4.3-neoforge%2B1.21.1.jar"
-      ],
-      "distribution": "open"
-    },
-    {
-      "id": "better-title-screen",
-      "name": "Better Title Screen",
-      "dest": "mods/BetterTitleScreen-neoforge-1.21-1.14.0.jar",
-      "side": "client",
-      "upstream_hash": {
-        "algorithm": "sha1",
-        "value": "b3627e0956dd4b52fdad09e200e00d282e45f58b"
-      },
-      "sources": [
-        "https://mediafilez.forgecdn.net/files/5429/697/BetterTitleScreen-neoforge-1.21-1.14.0.jar",
-        "https://edge.forgecdn.net/files/5429/697/BetterTitleScreen-neoforge-1.21-1.14.0.jar"
       ],
       "distribution": "open"
     },
@@ -2131,14 +2116,14 @@
     {
       "id": "milady-atelier",
       "name": "Milady Atelier",
-      "dest": "mods/milady_atelier-neoforge-1.21.1-0.1.0-alpha.10.jar",
+      "dest": "mods/milady_atelier-neoforge-1.21.1-0.1.0-alpha.11.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "2bd871299b03383014c2608736e8832552e055d65aa5d93b529cec3a9dba735f7d78cbd85ef5f933c0d59afaa8d849dadb6b425624abd05ebd338808c11c7bab"
+        "value": "2eb6f393822e34286c302e643fbf1c939f354a36fd31abbe70ff250dd9e2b8c9f594025c9110c1326a89020a1b97b5a0f8bbde243aef9ea3bd3c8f3d16aa1476"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.10/milady_atelier-neoforge-1.21.1-0.1.0-alpha.10.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-atelier-0.1.0-alpha.11/milady_atelier-neoforge-1.21.1-0.1.0-alpha.11.jar"
       ],
       "distribution": "direct"
     },
@@ -2159,28 +2144,28 @@
     {
       "id": "milady-dance",
       "name": "Milady Dance",
-      "dest": "mods/milady_dance-neoforge-1.21.1-0.1.0-alpha.22.jar",
+      "dest": "mods/milady_dance-neoforge-1.21.1-0.1.0-alpha.23.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "ec8bc362de7cffd041cbc148b315c729fb290e7b161b9d5acf8916f53d2b67c39b89dd9dd458d486de8ceebe94dc0d4a2be9c8e37e4395b28486b4598d24e1fd"
+        "value": "a83bf46a7c7063d79fcef6523f45c9632c213a87ddb97b3d6fd1c57b5bd38c725e32b734025cefd0f1e3f59efd5792cc601c3dcd5539a58c08c15672be939178"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-dance-v0.1.0-alpha.22/milady_dance-neoforge-1.21.1-0.1.0-alpha.22.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-dance-v0.1.0-alpha.23/milady_dance-neoforge-1.21.1-0.1.0-alpha.23.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-drinks",
       "name": "Milady Drinks",
-      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.42.jar",
+      "dest": "mods/milady_drinks-neoforge-1.21.1-0.1.0-alpha.43.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "9dd3f2e7e8deae20a9f89621076a50ee853e20716e8303992ca88a5e4d3d5aa3cd13c0416197c93d7c538c50b4d6b9c38d27e94d39d21f7b7cba09724f51905b"
+        "value": "cc761d0a51b8b16160ed5a5c7cb698db69cd97d447f62d039da6b8886881b0426c2c77637122d0efd685f07dd3d546b20831ba103513ece2baa29363d9d44b50"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.42/milady_drinks-neoforge-1.21.1-0.1.0-alpha.42.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-drinks-0.1.0-alpha.43/milady_drinks-neoforge-1.21.1-0.1.0-alpha.43.jar"
       ],
       "distribution": "direct"
     },
@@ -2215,42 +2200,42 @@
     {
       "id": "milady-move",
       "name": "Milady Move",
-      "dest": "mods/milady_move-neoforge-1.21.1-0.1.0-alpha.9.jar",
+      "dest": "mods/milady_move-neoforge-1.21.1-0.1.0-alpha.10.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "c75b588dae9b2edccd28202da96e6ae4052499df1bfc7ab8f50fb3833d677e68d6edd17b87f272f7e5c24da731b6a5928676471195abc2d70a34c9e3751ec29e"
+        "value": "4945cae56b5d2c77c262426996aa7b972f7722d66887e73912ad96e154fbc44b1878d1720d36f69628d088746d794b43cf0eed692447e7bed7d2924461153c83"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.9/milady_move-neoforge-1.21.1-0.1.0-alpha.9.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-move-v0.1.0-alpha.10/milady_move-neoforge-1.21.1-0.1.0-alpha.10.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-musings",
       "name": "Milady Musings",
-      "dest": "mods/milady_musings-neoforge-1.21.1-0.1.0-alpha.9.jar",
+      "dest": "mods/milady_musings-neoforge-1.21.1-0.1.0-alpha.10.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "6ede2fc7482fcd192a30c9c84723035b71c77e8af3085d5221522d9deffd7ce65abcf0a3fe215699b18b74c0ec0028ee21185179534efeed464e8980128a1312"
+        "value": "1644da91a948232772ba33334a508a4bf65f35f499d7fb48e23eaa2826bcabac358b2ae4fc631ec9591ce1aa2911cfba6e67bf69ec7ba826ae3fe76c96507097"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.9/milady_musings-neoforge-1.21.1-0.1.0-alpha.9.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-musings-v0.1.0-alpha.10/milady_musings-neoforge-1.21.1-0.1.0-alpha.10.jar"
       ],
       "distribution": "direct"
     },
     {
       "id": "milady-npcs",
       "name": "Milady NPCs",
-      "dest": "mods/milady_npcs-neoforge-1.21.1-0.1.0-alpha.9.jar",
+      "dest": "mods/milady_npcs-neoforge-1.21.1-0.1.0-alpha.10.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "2c48ffe170a75e8eea695e958b76083a09ed32156d8a091a2a9a2387e772a1cad763f9b555f2f246d5f30eb99ec81a424ddcff33416d6135e27f3440fc266070"
+        "value": "32704bf1dcac2d8a6720d0ca2da5b6a4344d6823d1e20c17688c0459813647eeefe38dc6ca2f0e752ecf94e7eb6f7fe63fbe171a5b3f0e4b10da3c0f42115482"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-npcs-0.1.0-alpha.9/milady_npcs-neoforge-1.21.1-0.1.0-alpha.9.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-npcs-0.1.0-alpha.10/milady_npcs-neoforge-1.21.1-0.1.0-alpha.10.jar"
       ],
       "distribution": "direct"
     },
@@ -2285,14 +2270,14 @@
     {
       "id": "milady-xtremesports",
       "name": "Milady Xtremesports",
-      "dest": "mods/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.15.jar",
+      "dest": "mods/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.16.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "ce15ba263e4587d2c8f9520e695d4a766afee7ffa973e382f01d6e4ad494faf73176467934f4f30f8082fd9b6a2c46c77d7b5488b25c7357ec3062aed649a5fe"
+        "value": "659cc5fc16a7e5e01767575c1ae844ce3ce3c4c792e7582f516d3fc29d250901190b7dacec874bc5f913388dbbda09abe06b9195fad167faea50b6b6d6b7fe79"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-xtremesports-0.1.0-alpha.15/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.15.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-xtremesports-0.1.0-alpha.16/milady_xtremesports-neoforge-1.21.1-0.1.0-alpha.16.jar"
       ],
       "distribution": "direct"
     },
@@ -2507,14 +2492,14 @@
     {
       "id": "netspi-extras",
       "name": "Netspi Extras",
-      "dest": "mods/netspi_extras-neoforge-1.21.1-0.3.2.jar",
+      "dest": "mods/netspi_extras-neoforge-1.21.1-0.3.3.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "8926f83baf6c00edc82195a681ebbc567492619b8adca62cf91e2409261b8d641605d568599dd60cce641e24fc3207c7ed6150c2b6bde856322959731bd1073a"
+        "value": "2bb07547a81eda66c0a8487638c646f934a35833939b1fb4c0d3a22bb9d947d13f052eece7dcb2b9e6159d3bf102b72d4bae7835c2e45f1814627ad4ea9ffc80"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.3.2/netspi_extras-neoforge-1.21.1-0.3.2.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/netspi-extras-0.3.3/netspi_extras-neoforge-1.21.1-0.3.3.jar"
       ],
       "distribution": "direct"
     },
@@ -3697,9 +3682,9 @@
     }
   ],
   "overrides_bundle": {
-    "sha256": "170ebb434492888da962c05bf5ef8c03c589bb49073f388e4deee43ad666c828",
-    "size": 13958071,
-    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/170ebb434492888da962c05bf5ef8c03c589bb49073f388e4deee43ad666c828.zip"
+    "sha256": "923651072a15b5ee29c14ec46af51bf4097f1724c0839ec6ca0b04f0c8b2e1ff",
+    "size": 13944576,
+    "url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/bundles/923651072a15b5ee29c14ec46af51bf4097f1724c0839ec6ca0b04f0c8b2e1ff.zip"
   },
   "override_files": [
     {
@@ -3781,10 +3766,10 @@
     },
     {
       "path": "config/fml.toml",
-      "sha256": "07c546de707ca14a8e3e0f3ae2de289ba0e52f486af6f627d098ceb044b72173",
-      "size": 1551,
+      "sha256": "77d8ba00b381c96e953567eb4b8ae8aa8ba296c7b498dccf14745cae5e9cd1dc",
+      "size": 1552,
       "side": "both",
-      "policy": "track"
+      "policy": "replace"
     },
     {
       "path": "config/foodeffecttooltips-client.toml",
@@ -3900,8 +3885,8 @@
     },
     {
       "path": "config/netspi_extras/resourcepacks/netspi.zip",
-      "sha256": "6f30e745a716b8f04c2f38051538b3e750f39ae41ae02246835d8e123f83fa46",
-      "size": 10219935,
+      "sha256": "e845ee8ce2a8cf08559c8770b6c8d8e6a640859b9e0047ad991b69829340a1b5",
+      "size": 10217710,
       "side": "both",
       "policy": "replace"
     },
@@ -3994,7 +3979,7 @@
       "sha256": "f5471df1c57e3defd6aec42551d2695e849401d6c1b506c0c4e4ade3547032d8",
       "size": 911,
       "side": "both",
-      "policy": "track"
+      "policy": "replace"
     },
     {
       "path": "config/transmog.json",

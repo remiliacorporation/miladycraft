@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 73,
-  "published_at": "2026-12-10T00:54:43.352639300+00:00",
-  "pack_version": "1.6.67-ball+dev.a93f834",
-  "manifest_sha256": "daf9956e620982202b3ac35054274f291ea5548e4a644bfe472317bbe881460d",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/daf9956e620982202b3ac35054274f291ea5548e4a644bfe472317bbe881460d.json",
+  "seq": 74,
+  "published_at": "2026-12-10T02:17:11.738233+00:00",
+  "pack_version": "1.6.68-ball+dev.02b771d",
+  "manifest_sha256": "1ae3c60d346b8e5ecebf32b09bae9465272c7201d9e80b2b9ce8e49267ee6c2f",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/1ae3c60d346b8e5ecebf32b09bae9465272c7201d9e80b2b9ce8e49267ee6c2f.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.67-ball DEV: Miladycraft Camera 0.3.2 tactile shutter feedback"
+  "changelog_summary": "1.6.68-ball DEV: Grand Ball pre-doors polish, NPC roster, Dance/Drinks/Musings/Xtremesports/Netspi/Atelier updates"
 }
