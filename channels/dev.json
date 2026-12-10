@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 69,
-  "published_at": "2026-12-09T23:34:29.287404300+00:00",
-  "pack_version": "1.6.65-ball+dev.0b0ff9d",
-  "manifest_sha256": "5e8fe070641cd6b3e12cd742e30b6b6260988fe0fef5f94c74e6897705ea1389",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/5e8fe070641cd6b3e12cd742e30b6b6260988fe0fef5f94c74e6897705ea1389.json",
+  "seq": 1,
+  "published_at": "2026-12-10T00:34:18.238930400+00:00",
+  "pack_version": "1.6.66-ball+dev.14d00b9",
+  "manifest_sha256": "3166ae5285ed1f7048dd158723dba7e920fff32c91915df7bb47362e42f99cd7",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/3166ae5285ed1f7048dd158723dba7e920fff32c91915df7bb47362e42f99cd7.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.65-ball: Milady Drinks 0.1.0-alpha.41 (redesigned sapphire-gold shrinking pill & smiley Euro-press mdma)"
+  "changelog_summary": "1.6.66-ball pre-Ball overhaul: Minkcast natives + On-Air 0.1.0-alpha.20, MiladyVoice 0.1.0-alpha.20, RemiNET 0.1.0-alpha.20, System Milady 0.1.0-alpha.38, Replay 0.1.0-alpha.9, Atelier 0.1.0-alpha.10, Fragged 2.0.1, Hats 1.1.0, Camera 0.3.1, Dance/Drinks/Xtremesports/NPCs/Move/Musings/Lights/Extras/MoonEdit"
 }

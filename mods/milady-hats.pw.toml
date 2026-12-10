@@ -1,0 +1,8 @@
+name = "Miladycraft Hats"
+filename = "miladycraft_hats-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-hats-1.1.0/miladycraft_hats-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha512"
+hash = "2600ef70a64ef8ef61b4d0c40a5b00450b8cd326f9b50e9b0b23507c608386cb3b278d6f205c33669471284e2111c266f91c0f2c93529da5f76c112f6d1eb526"

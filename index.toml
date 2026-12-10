@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/accessories.json5"
-hash = "d8ba8a9410c3fc7135cfa560db71258bf00a4419060dbca2cabcbf9b0c243cca"
-
-[[files]]
 file = "config/amendments-common.toml"
 hash = "5c7cd7901eed95719f699d58b44f557674a3860fea89748a8afdbb2b4fa7844b"
 
@@ -41,10 +37,6 @@ file = "config/desiredservers/desiredservers.json"
 hash = "3b6f73445eaaed1c6f7709a532658c9fd7acd7566d3737186857f7fe5ceccdb4"
 
 [[files]]
-file = "config/dokimobs-common.toml"
-hash = "920191d903b1263555833cd5ccb25a202cbee7d0ddafa84e2bd26ca09bb2a0cf"
-
-[[files]]
 file = "config/effecttimerplus.json"
 hash = "611e26624a5623643476375c8be77c71aac47c55900e646fd1043a2232a61ba7"
 
@@ -75,10 +67,6 @@ hash = "bdc7e0896ccf23d24b39ce625afbbbf3ab831a8d0e8b2d5039b1cd879aa2c9b7"
 [[files]]
 file = "config/inline/client-config.toml"
 hash = "e952df2b16fe516fe7c9956c542f05d31bb614287b45012db68cacf86ff8ae73"
-
-[[files]]
-file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "041adb840e91f34493844105f50ec8d2843ae452262d62fc9aaf85a4052052ec"
 
 [[files]]
 file = "config/irons_rpg_tweaks-server.toml"
@@ -143,7 +131,7 @@ hash = "f492b177c297ee8a8f1713ad898ec470616b992cbe80d2beecf21fdeeff2f25b"
 
 [[files]]
 file = "config/simplebackups-common.toml"
-hash = "b6af8c0adf33584f0e19ec926178ee5d51053ae2014f715716baf9194f6b5bb6"
+hash = "83def83f7cca1e3e1a27d24308ba0f48b80acab154444bd27b2848cb372db77c"
 
 [[files]]
 file = "config/snowrealmagic-common.yaml"
@@ -159,7 +147,7 @@ hash = "6e676d82bde12f7e98a7fdc57adaa5ea8079d4656d7082cfe74442b387169ad4"
 
 [[files]]
 file = "config/system_milady-startup.toml"
-hash = "276c8c08b6d54cf3f0ac60c9f7d4eb31cc209d15057be71afc82aeaa4714543f"
+hash = "234b7f0d75c82eb54761204e061532d4cf67c0aa9618bee04e1ca3e11824973a"
 
 [[files]]
 file = "config/system_milady/keybind-baseline.properties"
@@ -630,7 +618,7 @@ metafile = true
 
 [[files]]
 file = "mods/fairy-lights-neo.pw.toml"
-hash = "cbd1c78d9be95150bf056bf51d883abe51b649277f2f99d8af5416932277d874"
+hash = "9f060daa5e13fe5eba82f6028e28ff9212b6e3a82f02f431b565d46a50da6907"
 metafile = true
 
 [[files]]
@@ -680,7 +668,7 @@ metafile = true
 
 [[files]]
 file = "mods/fragged.pw.toml"
-hash = "567dc07068f2bd65d07958b682aa90b564631c0426bc98ca7716cf530d71899d"
+hash = "1657e33d9c6827fe305b5802ed7922d97f6b8e40418d8ec797fb3fa9814b211f"
 metafile = true
 
 [[files]]
@@ -920,37 +908,47 @@ metafile = true
 
 [[files]]
 file = "mods/milady-atelier.pw.toml"
-hash = "0d5777ddd876f7011033bced3f5d3384c78ce2766bb2305e61b971affdf5194b"
+hash = "951b32e554b2425099681113f0400839cd9fccd75acd445a9b398b01131d9eff"
+metafile = true
+
+[[files]]
+file = "mods/milady-camera.pw.toml"
+hash = "d08f40ca7c0f9ccee5fafccc256a48153ea28603d75feb3402c0538ad062d4b7"
 metafile = true
 
 [[files]]
 file = "mods/milady-dance.pw.toml"
-hash = "ff0136b709a64cbedaa276653ae000bd9069675493f5ee14eceab7af0010a9e9"
+hash = "139982d407485d059783a2f176778dae2181341ed430f1acec74ad9f7a374b2b"
 metafile = true
 
 [[files]]
 file = "mods/milady-drinks.pw.toml"
-hash = "4c57ad032b9bbc50a747ac8571b16cd66f4dd54b2a8304a58d4bdc8072e44d01"
+hash = "1b2bc8e5a7e7c2fe371a45bc681468e2b2f966fe10e963b62a94b088516f5e79"
+metafile = true
+
+[[files]]
+file = "mods/milady-hats.pw.toml"
+hash = "ba46ca3e8e6a1ce3a58e7b2cb5b75b54451ad456e514fa7d8bdb3396b189fab8"
 metafile = true
 
 [[files]]
 file = "mods/milady-move.pw.toml"
-hash = "fa62d46fdd27578e91e87aedf18587712490b33e9734a2d4cbc1a56f0c0009f0"
+hash = "182bf2ee8e64a51fcfca44be267c2bd41f231ffd2557970b6d85ce02c1b7b6e4"
 metafile = true
 
 [[files]]
 file = "mods/milady-musings.pw.toml"
-hash = "478f458b47157e4774d7b49e5e8d6ef763cd7f0859c9d5605b4793ef5ff6414a"
+hash = "b854edf3baafd6e2f5e5629db8d1fbef836c106ca1c28dbc847e0a669b396938"
 metafile = true
 
 [[files]]
 file = "mods/milady-npcs.pw.toml"
-hash = "9750d1a8c4f4818c25bc4cb003b0e8c1ff81068f7243e2765c11f494e98eaf6b"
+hash = "4aafda87f97ce96c71faaa5e2567295c97a1298cf82107eb3abb31a19f629155"
 metafile = true
 
 [[files]]
 file = "mods/milady-on-air.pw.toml"
-hash = "0817b68ee22def2612795caa34d00c4638823cdabae4a52cd2436406ddc4dfbd"
+hash = "91991de8593928e7c5b022eb666e39e785a0de9f0b2df138cb906ed189d65864"
 metafile = true
 
 [[files]]
@@ -960,12 +958,12 @@ metafile = true
 
 [[files]]
 file = "mods/milady-xtremesports.pw.toml"
-hash = "6d53c1bb06baaef6821f01194b177d39c3379195ffe1005292322559f5e6e819"
+hash = "0c9724206b80157580d9913ce36bb5672d1ae568a6bc9032bfd1efb78595bd44"
 metafile = true
 
 [[files]]
 file = "mods/miladyvoice.pw.toml"
-hash = "6a35dcb5cd06e8e985e2287aa5ec30789f02065c90078db15aea510e9e9287cf"
+hash = "cb9ad0b50609b8342254b224ec072befe29a113d17a532f4532f7cdf9ee5c5bb"
 metafile = true
 
 [[files]]
@@ -995,7 +993,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonedit.pw.toml"
-hash = "dbc5bda278cdf2b4a54b25fb1ad25b7b69d19cd975d10c809c61c16fdb8270ce"
+hash = "8291ce085bdff9e7570b9c88594d07c12291e80da6f712746c614b5dc5ebd8db"
 metafile = true
 
 [[files]]
@@ -1035,12 +1033,12 @@ metafile = true
 
 [[files]]
 file = "mods/netspi-extras.pw.toml"
-hash = "325489a045625a27ce4813bd499af8d9e75f3422692de9691e42a953e2b6a6bc"
+hash = "44d702a01d524dd2fb0bda58f1177e449052758bd4fbae41866ce90fe9c4eb94"
 metafile = true
 
 [[files]]
 file = "mods/netspi-lights.pw.toml"
-hash = "60529810b2d0e246315a31b6e9d4a52db21a2b04b46b5458e1e81dfd7db2dbaf"
+hash = "56fa2c7e4a4f9675abd490d04986f4c2829562e0845a9e33070396a66851cd17"
 metafile = true
 
 [[files]]
@@ -1160,7 +1158,7 @@ metafile = true
 
 [[files]]
 file = "mods/reminet-connect.pw.toml"
-hash = "05fcfb58e906027923b273da7c3aac3ee7a6ffd9de95e873d3d0461f5dd4eed1"
+hash = "49e10d88d73427b57364caa98c69da057c562348d285d138dcca068c551544e4"
 metafile = true
 
 [[files]]
@@ -1325,12 +1323,12 @@ metafile = true
 
 [[files]]
 file = "mods/system-milady-crowd.pw.toml"
-hash = "82b9d766dbbf957d4b79cde1b20591d8801ecd249a5a87986661f6be5f5308b1"
+hash = "fca9d38ddcf7353269debc6495e76a2541b26fa1b96e408d449220f37ad852b7"
 metafile = true
 
 [[files]]
 file = "mods/system-milady.pw.toml"
-hash = "e32d4d34e91fe8bf711401672329054135ab4215222a88bf2dbc3c99b5f73da1"
+hash = "26e0c4f1a6c2bb7ea8a4c4c28d700500a882e36e231b40181373489fa20886ba"
 metafile = true
 
 [[files]]
