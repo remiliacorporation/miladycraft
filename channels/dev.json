@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 72,
-  "published_at": "2026-12-10T00:43:30.994709300+00:00",
-  "pack_version": "1.6.66-ball+dev.d9c4218",
-  "manifest_sha256": "1e5a463d53eb7f896e523552fe17afd35654335eea3884c59c007587583e7db1",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/1e5a463d53eb7f896e523552fe17afd35654335eea3884c59c007587583e7db1.json",
+  "seq": 73,
+  "published_at": "2026-12-10T00:54:43.352639300+00:00",
+  "pack_version": "1.6.67-ball+dev.a93f834",
+  "manifest_sha256": "daf9956e620982202b3ac35054274f291ea5548e4a644bfe472317bbe881460d",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/daf9956e620982202b3ac35054274f291ea5548e4a644bfe472317bbe881460d.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.66-ball DEV: authoritative Replace policy on server configs"
+  "changelog_summary": "1.6.67-ball DEV: Miladycraft Camera 0.3.2 tactile shutter feedback"
 }

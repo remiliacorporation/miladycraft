@@ -2,7 +2,7 @@
   "schema": "smoothstone.manifest.v1",
   "pack_id": "miladycraft-dev",
   "name": "Miladycraft Dev",
-  "version": "1.6.66-ball+dev.d9c4218",
+  "version": "1.6.67-ball+dev.a93f834",
   "variant": "dev",
   "minecraft": "1.21.1",
   "loader": {
@@ -2145,14 +2145,14 @@
     {
       "id": "milady-camera",
       "name": "Miladycraft Camera",
-      "dest": "mods/milady_camera-neoforge-1.21.1-0.3.1.jar",
+      "dest": "mods/milady_camera-neoforge-1.21.1-0.3.2.jar",
       "side": "both",
       "upstream_hash": {
         "algorithm": "sha512",
-        "value": "dc6d88652546b0f1a73addac540376819ddfd50fc40a796bff99806b495ddb955ad4c46140c5411b175fc2c018c6dc20e34cb0678227a7196dd6fb164d63ab64"
+        "value": "e7314391bf2c9bef3053d7668ec933df3d7f1281dcab1bb903ea5d3fd024d8bb101f6df2f2cdcda136a54c0a8a91a87e9a1003868e9baf9ed5671f5a7c42f4b2"
       },
       "sources": [
-        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-camera-0.3.1/milady_camera-neoforge-1.21.1-0.3.1.jar"
+        "https://github.com/remiliacorporation/miladycraft/releases/download/milady-camera-0.3.2/milady_camera-neoforge-1.21.1-0.3.2.jar"
       ],
       "distribution": "direct"
     },

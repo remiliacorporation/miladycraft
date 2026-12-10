@@ -1,8 +1,8 @@
 name = "Miladycraft Camera"
-filename = "milady_camera-neoforge-1.21.1-0.3.1.jar"
+filename = "milady_camera-neoforge-1.21.1-0.3.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-camera-0.3.1/milady_camera-neoforge-1.21.1-0.3.1.jar"
+url = "https://github.com/remiliacorporation/miladycraft/releases/download/milady-camera-0.3.2/milady_camera-neoforge-1.21.1-0.3.2.jar"
 hash-format = "sha512"
-hash = "dc6d88652546b0f1a73addac540376819ddfd50fc40a796bff99806b495ddb955ad4c46140c5411b175fc2c018c6dc20e34cb0678227a7196dd6fb164d63ab64"
+hash = "e7314391bf2c9bef3053d7668ec933df3d7f1281dcab1bb903ea5d3fd024d8bb101f6df2f2cdcda136a54c0a8a91a87e9a1003868e9baf9ed5671f5a7c42f4b2"
