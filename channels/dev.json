@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "dev",
-  "seq": 75,
-  "published_at": "2026-12-10T02:54:51.116093100+00:00",
-  "pack_version": "1.6.69-ball+dev.3530105",
-  "manifest_sha256": "7305584f2ccd40ceff9a6b9104496755f6be8822042db19d29659513e39df8bf",
-  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/7305584f2ccd40ceff9a6b9104496755f6be8822042db19d29659513e39df8bf.json",
+  "seq": 1,
+  "published_at": "2026-12-11T20:06:22.893308400+00:00",
+  "pack_version": "1.6.70+dev.7a96133",
+  "manifest_sha256": "04fa3920dd37d85a9f5d914d20ff5e7ef58356a8e5be3a15bdf79f3c6a6267d4",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/04fa3920dd37d85a9f5d914d20ff5e7ef58356a8e5be3a15bdf79f3c6a6267d4.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.69-ball DEV: Vanilla firework sounds and vanilla Phireworks Endless Mix"
+  "changelog_summary": "1.6.70 DEV: Post-Ball SMP restoration verification build"
 }

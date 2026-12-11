@@ -1,0 +1,13 @@
+name = "Bank Storage"
+filename = "bankstorage-1.7.0+1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bb5540ba5d6016410a984d448389d6d48412d617"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9111450
+project-id = 916710
