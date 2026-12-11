@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 68,
-  "published_at": "2026-12-10T02:54:47.084680900+00:00",
-  "pack_version": "1.6.69-ball",
-  "manifest_sha256": "922d7461d34661a7ba362455d9219879f3af5a85169dceda873efe4c1f7b270d",
-  "manifest_url": "https://update.miladycraft.net/manifests/922d7461d34661a7ba362455d9219879f3af5a85169dceda873efe4c1f7b270d.json",
+  "seq": 69,
+  "published_at": "2026-12-11T20:06:19.123657600+00:00",
+  "pack_version": "1.6.70",
+  "manifest_sha256": "ca1a85638c90e5f14dc3f2c2d51929562a00cfb2638fa8bed2858bfbcbe4c474",
+  "manifest_url": "https://update.miladycraft.net/manifests/ca1a85638c90e5f14dc3f2c2d51929562a00cfb2638fa8bed2858bfbcbe4c474.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.69-ball: Switch Milady Atelier fireworks to vanilla sounds and vanilla firework patterns for Phireworks Endless Mix"
+  "changelog_summary": "1.6.70: Post-Ball SMP restoration - restore SMP content mods, keep core Smoothstone suite, remove Ball restrictions"
 }

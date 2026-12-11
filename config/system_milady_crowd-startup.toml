@@ -1,8 +1,0 @@
-enabled = false
-poolSize = 1000
-namePrefix = "sm."
-besidePlayers = false
-operatorsObserve = true
-invulnerable = true
-summonMinutes = 10
-crowdFrame = true

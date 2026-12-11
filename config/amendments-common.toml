@@ -24,7 +24,7 @@
 	#Allows snowballs to freeze entities on hit. Config is for how many ticks it will freeze
 	# Default: 35
 	# Range: 0 ~ 1000
-	freeze_ticks = 0
+	freeze_ticks = 35
 
 [hanging_signs]
 	#Allows placing items on hanging signs
@@ -111,7 +111,7 @@
 
 [bell]
 	#Ring a bell by clicking on a chain that's connected to it
-	chain_ringing = false
+	chain_ringing = true
 	#Max chain length that allows a bell to ring
 	# Default: 16
 	# Range: 0 ~ 256

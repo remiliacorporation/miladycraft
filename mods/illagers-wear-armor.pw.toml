@@ -1,0 +1,13 @@
+name = "Illagers Wear Armor"
+filename = "illagersweararmor-1.21.1-2.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "35317ae78bae0c306a902693352d2fc4179618f9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8255300
+project-id = 407488
