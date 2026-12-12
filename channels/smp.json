@@ -1,14 +1,14 @@
 {
   "schema": "smoothstone.channel.v1",
   "channel": "smp",
-  "seq": 69,
-  "published_at": "2026-12-11T20:06:19.123657600+00:00",
-  "pack_version": "1.6.70",
-  "manifest_sha256": "ca1a85638c90e5f14dc3f2c2d51929562a00cfb2638fa8bed2858bfbcbe4c474",
-  "manifest_url": "https://update.miladycraft.net/manifests/ca1a85638c90e5f14dc3f2c2d51929562a00cfb2638fa8bed2858bfbcbe4c474.json",
+  "seq": 70,
+  "published_at": "2026-12-12T01:34:49.031252800+00:00",
+  "pack_version": "1.6.71",
+  "manifest_sha256": "3e4ae8a48e855e85bf905970fd9d0ee926a78eb8b76efce24dcc5272b0f94e37",
+  "manifest_url": "https://update.miladycraft.net/manifests/3e4ae8a48e855e85bf905970fd9d0ee926a78eb8b76efce24dcc5272b0f94e37.json",
   "requires": [
     "manifest.v1",
     "patch.v1"
   ],
-  "changelog_summary": "1.6.70: Post-Ball SMP restoration - restore SMP content mods, keep core Smoothstone suite, remove Ball restrictions"
+  "changelog_summary": "1.6.71: Upgrade System Milady to 0.1.0-alpha.39 with chunk/entity/POI/SavedData integrity shield, startup registry baseline, and read-only dimension lock"
 }
