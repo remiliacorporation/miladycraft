@@ -1,0 +1,14 @@
+{
+  "schema": "smoothstone.channel.v1",
+  "channel": "dev",
+  "seq": 1,
+  "published_at": "2026-12-12T01:34:55.043366200+00:00",
+  "pack_version": "1.6.71+dev.8519c77",
+  "manifest_sha256": "dc0161abf70f1875ae60c691e825d7b5238865114248aa860c037b7860d0a37f",
+  "manifest_url": "https://raw.githubusercontent.com/remiliacorporation/miladycraft/miladycraft-dev/manifests/dc0161abf70f1875ae60c691e825d7b5238865114248aa860c037b7860d0a37f.json",
+  "requires": [
+    "manifest.v1",
+    "patch.v1"
+  ],
+  "changelog_summary": "1.6.71+dev: System Milady 0.1.0-alpha.39"
+}
